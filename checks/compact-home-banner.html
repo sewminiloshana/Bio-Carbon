@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>Compact banner check</title><pre id="result">RUNNING</pre><iframe src="../index.html" style="width:1440px;height:1000px"></iframe><script>
+document.querySelector('iframe').addEventListener('load',async event=>{
+ const frame=event.target,doc=frame.contentDocument,out=document.querySelector('#result'),reports=[];
+ try{for(const width of [1440,909,390]){frame.style.width=width+'px';await new Promise(resolve=>setTimeout(resolve,100));const banner=doc.querySelector('#contact.home-contact-banner'),outer=banner.getBoundingClientRect();for(const node of banner.querySelectorAll('h2,p,a')){const box=node.getBoundingClientRect();if(box.left<outer.left-1||box.right>outer.right+1||box.bottom>outer.bottom+1)throw new Error('Clipped text at '+width);}if(outer.height>(width>760?200:330))throw new Error('Banner too tall at '+width+': '+outer.height);reports.push(width+'px viewport: '+Math.round(outer.height)+'px banner height');}out.textContent='PASS '+reports.join('; ');}catch(error){out.textContent='FAIL '+error.message;}
+});
+</script>

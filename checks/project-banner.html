@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Project banner check</title><pre id="result">RUNNING</pre><iframe src="../index.html" style="width:1340px;height:1000px"></iframe><script>
+document.querySelector('iframe').addEventListener('load',async event=>{
+ const frame=event.target,win=frame.contentWindow,doc=win.document,out=document.querySelector('#result');
+ const assert=(value,message)=>{if(!value)throw new Error(message);};
+ try{
+  const section=doc.querySelector('.live-project-banner');section.dispatchEvent(new win.Event('mouseenter'));
+  assert(section.querySelectorAll('h2').length===2,'Missing HTML headings');
+  assert(section.querySelectorAll('a[href*="/projects/"]').length===2,'Missing working project links');
+  section.querySelector('[data-project-next]').click();section.dispatchEvent(new win.Event('mouseenter'));
+  assert(section.querySelectorAll('.project-banner-slide')[1].classList.contains('is-active'),'Next slide failed');
+  assert(section.querySelectorAll('.project-banner-slide')[0].inert,'Hidden slide remains interactive');
+  for(const width of [1340,820,390]){
+   frame.style.width=width+'px';await new Promise(resolve=>setTimeout(resolve,100));
+   const slide=section.querySelector('.is-active'),box=slide.getBoundingClientRect(),copy=slide.querySelector('.project-slide-copy').getBoundingClientRect();
+   assert(copy.left>=box.left&&copy.right<=box.right+1&&copy.bottom<=box.bottom,'Clipped copy at '+width);
+   assert(win.getComputedStyle(section).borderRadius==='26px','Rounded corners missing');
+   assert(doc.documentElement.scrollWidth<=width,'Page overflow at '+width);
+   const partnership=doc.querySelector('.home-partnership'),contact=doc.querySelector('.home-contact-banner');
+   assert(section.nextElementSibling===partnership&&partnership.nextElementSibling===contact,'Incorrect homepage section order');
+   for(const card of [partnership,contact]){const outer=card.getBoundingClientRect();for(const element of card.querySelectorAll('h2,p,a')){const inner=element.getBoundingClientRect();assert(inner.left>=outer.left-1&&inner.right<=outer.right+1&&inner.bottom<=outer.bottom+1,'Invitation text clipped at '+width);}}
+  }
+  out.textContent='PASS: HTML headings, project links, slide controls, hidden slide focus, rounded corners, unclipped text and no page overflow at 1340, 820 and 390px.';
+ }catch(error){out.textContent='FAIL: '+error.message;}
+});
+</script>

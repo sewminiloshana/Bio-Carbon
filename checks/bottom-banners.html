@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>Bottom banner checks</title><pre id="results">RUNNING</pre><iframe style="width:1340px;height:1000px"></iframe><script>
+(async()=>{
+ const frame=document.querySelector('iframe'),out=document.querySelector('#results');const reports=[];
+ try{for(const route of ['','about','technology','products','projects','partnerships','contact','privacy']){
+  await new Promise(resolve=>{frame.onload=resolve;frame.src='../'+(route?route+'/':'')+'index.html';});
+  const doc=frame.contentDocument,win=frame.contentWindow,banner=doc.querySelector('.home-contact-banner');
+  if(!banner)throw new Error('Missing banner: '+route);
+  const img=banner.querySelector('img');if(!img.complete)await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;});
+  if(!img.naturalWidth)throw new Error('Missing image: '+route);
+  if(doc.querySelector('main').textContent.includes('{{CTA'))throw new Error('Unresolved template');
+  for(const width of [1340,390]){frame.style.width=width+'px';await new Promise(resolve=>setTimeout(resolve,80));const outer=banner.getBoundingClientRect();for(const node of banner.querySelectorAll('h2,p,a')){const box=node.getBoundingClientRect();if(box.left<outer.left-1||box.right>outer.right+1||box.bottom>outer.bottom+1)throw new Error('Clipped text: '+route+' at '+width);}if(doc.documentElement.scrollWidth>width)throw new Error('Overflow: '+route+' at '+width);if(win.getComputedStyle(banner).minHeight!=='0px')throw new Error('Forced banner height: '+route);if(route===''){const text=banner.querySelector('.home-contact-copy>p:not(.eyebrow)').getBoundingClientRect(),buttons=banner.querySelector('.actions').getBoundingClientRect();if(buttons.top<text.bottom)throw new Error('Homepage buttons are not below text');}}
+  reports.push('PASS '+(route||'home')+': image loaded; compact desktop banner; unclipped desktop/mobile text');
+ }out.textContent=reports.join('\n');}catch(error){out.textContent=reports.join('\n')+'\nFAIL '+error.message;}
+})();
+</script>

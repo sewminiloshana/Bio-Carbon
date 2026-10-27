@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Product tab checks</title><pre id="results">RUNNING</pre><iframe src="../products/index.html#recovered-gas" style="width:1340px;height:1000px"></iframe><script>
+document.querySelector('iframe').addEventListener('load',async event=>{
+ const frame=event.target,doc=frame.contentDocument,win=frame.contentWindow,out=document.querySelector('#results');
+ const assert=(value,message)=>{if(!value)throw new Error(message);};
+ try{
+  const tabs=[...doc.querySelectorAll('.resource-tabs a')],panels=[...doc.querySelectorAll('.resource-panel')];
+  assert(tabs.length===3&&panels.length===3,'Three products required');assert(!panels[1].hidden,'Gas fragment did not select gas');
+  for(let i=0;i<3;i++){tabs[i].click();assert(panels.filter(panel=>!panel.hidden).length===1&&!panels[i].hidden,'Wrong product panel');assert(tabs[i].getAttribute('aria-selected')==='true','Tab state incorrect');assert(win.location.hash==='#'+panels[i].id,'Product fragment incorrect');}
+  tabs[2].dispatchEvent(new win.KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true,cancelable:true}));assert(!panels[0].hidden&&doc.activeElement===tabs[0],'Keyboard wrap failed');
+  const video=panels[2].querySelector('video');assert(video&&!video.controls&&video.muted&&video.loop,'Char video configuration missing');
+  tabs[2].click();await new Promise((resolve,reject)=>{if(video.readyState>=1)return resolve();video.addEventListener('loadedmetadata',resolve,{once:true});video.addEventListener('error',()=>reject(new Error('Char video failed to load')),{once:true});});assert(video.duration>0,'Char video duration missing');
+  tabs[0].click();assert(video.paused,'Hidden char video still playing');
+  for(let i=0;i<3;i++){tabs[i].click();const media=panels[i].querySelector('video');assert(media&&!media.controls&&media.muted&&media.loop,'Product video setup incorrect');await new Promise((resolve,reject)=>{if(media.readyState>=1)return resolve();media.addEventListener('loadedmetadata',resolve,{once:true});media.addEventListener('error',()=>reject(new Error('Product video failed to load')),{once:true});});assert(media.duration>0,'Product video metadata missing');assert(panels[i].textContent.includes('Application considerations'),'Missing application details');}
+  for(const width of [1340,820,390]){frame.style.width=width+'px';await new Promise(resolve=>setTimeout(resolve,100));for(let i=0;i<3;i++){tabs[i].click();const panel=panels[i],outer=panel.getBoundingClientRect();for(const node of panel.querySelectorAll('h2,p,dd,a')){const box=node.getBoundingClientRect();assert(box.left>=outer.left-1&&box.right<=outer.right+1&&box.bottom<=outer.bottom+1,'Clipped product text at '+width);}}assert(doc.documentElement.scrollWidth<=width,'Overflow at '+width);}
+  out.textContent='PASS: three product tabs, direct gas link, click selection, keyboard navigation, matching fragments, no clipped text or overflow at desktop, tablet and mobile widths.';
+ }catch(error){out.textContent='FAIL: '+error.message;}
+});
+</script>

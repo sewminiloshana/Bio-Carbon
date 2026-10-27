@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>Technology layout check</title><pre id="results">RUNNING</pre><iframe src="../technology/index.html" style="width:1340px;height:1100px"></iframe><script>
+document.querySelector('iframe').addEventListener('load',async event=>{
+ const frame=event.target,doc=frame.contentDocument,out=document.querySelector('#results');
+ const assert=(condition,message)=>{if(!condition)throw new Error(message);};
+ try{
+  const images=[...doc.querySelectorAll('main img')];images.forEach(img=>{img.loading='eager';});await new Promise((resolve,reject)=>{let attempts=0;const timer=setInterval(()=>{if(images.every(img=>img.complete&&img.naturalWidth)){clearInterval(timer);resolve();}else if(++attempts>80){clearInterval(timer);reject(new Error('Images not loaded: '+images.filter(img=>!img.naturalWidth).map(img=>img.src).join(', ')));}},100);});
+  assert(doc.querySelectorAll('.tech-stage').length===5,'Five process rows required');
+  assert(doc.querySelectorAll('.tech-faq-card').length===5,'Five FAQ cards required');
+  assert(doc.querySelector('.tech-system-figure img').getAttribute('src')==='../assets/technology.png','Incorrect system image');
+  for(const width of [1340,820,390]){frame.style.width=width+'px';await new Promise(resolve=>setTimeout(resolve,100));assert(doc.documentElement.scrollWidth<=width,'Page overflows at '+width);for(const card of doc.querySelectorAll('.tech-reference-hero,.tech-stage,.tech-faq-card,.tech-system-cards article,.tech-final-banner')){const outer=card.getBoundingClientRect();for(const node of card.querySelectorAll('h1,h2,h3,p,a')){const box=node.getBoundingClientRect();assert(box.left>=outer.left-1&&box.right<=outer.right+1&&box.bottom<=outer.bottom+1,'Clipped text at '+width);}}}
+  out.textContent='PASS: all Technology images loaded, five process rows, five FAQ cards, supplied system image, no overflow or clipped text at desktop, tablet and mobile widths.';
+ }catch(error){out.textContent='FAIL: '+error.message;}
+});
+</script>

@@ -1,0 +1,57 @@
+{
+  "mode": "illustrative",
+  "video": "assets/Create-a-SINGLE-15-second-premium-indust.mp4",
+  "overline": "OUR TRANSFORMATION PROCESS",
+  "heading": "See How Waste Becomes Value",
+  "subtitle": "Drag the marker around the circle to explore each stage of our recovery process.",
+  "stages": [
+    {
+      "heading": "Waste Input",
+      "explanation": "Discarded plastics, packaging and used tyres.",
+      "visualBrief": "Waste input — discarded plastic bottles, packaging and used tyres",
+      "images": ["assets/process/waste-input.png"]
+    },
+    {
+      "heading": "Sorting & Preparation",
+      "explanation": "Waste sorting and material preparation.",
+      "visualBrief": "Sorting and preparation — industrial waste sorting and material preparation",
+      "images": ["assets/process/sorting-preparation.png"]
+    },
+    {
+      "heading": "Shredding",
+      "explanation": "Prepared plastic waste is processed by shredding.",
+      "visualBrief": "Shredding — industrial shredding equipment processing prepared plastic waste",
+      "images": ["assets/process/shredding.png"]
+    },
+    {
+      "heading": "Thermal Conversion",
+      "explanation": "Thermal conversion of suitable prepared waste.",
+      "visualBrief": "Thermal conversion — industrial equipment illustration",
+      "images": ["assets/process/thermal-conversion.png"]
+    },
+    {
+      "heading": "Resource Recovery",
+      "explanation": "Condensation, collection and recovery of materials.",
+      "visualBrief": "Resource recovery — industrial condensation, collection and recovery equipment",
+      "images": ["assets/process/resource-recovery.png"]
+    },
+    {
+      "heading": "Valuable Outputs",
+      "explanation": "Pyrolysis oil, recovered gas and recovered char.",
+      "visualBrief": "Valuable outputs — pyrolysis oil, recovered gas and recovered char",
+      "images": ["assets/process/recovered-outputs.png"]
+    },
+    {
+      "heading": "Pyrolysis Oil",
+      "explanation": "A recovered liquid with potential industrial applications.",
+      "visualBrief": "Illustrative recovered oil application",
+      "images": ["assets/oil.png"]
+    },
+    {
+      "heading": "Gas Cooker",
+      "explanation": "An illustrative potential use of appropriately treated and approved gas.",
+      "visualBrief": "Illustrative recovered gas application",
+      "images": ["assets/gas.png"]
+    }
+  ]
+}

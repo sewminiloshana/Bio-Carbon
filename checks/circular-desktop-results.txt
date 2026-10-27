@@ -1,0 +1,9 @@
+PASS one viewer, one marker, five positions, no horizontal slider
+PASS synthetic clockwise pointer drag, track geometry, five text states, crossfade timing, final composite
+PASS reverse pointer drag and restored start
+PASS continuous motion and nearest-stage snap
+PASS synthetic touch PointerEvents and touch-action:none
+PASS keyboard Home/End/arrows and accessible stage state
+PASS responsive viewport 1424px and touch target
+PASS unverified source gate and no fixture content in homepage
+All circular mechanics checks passed. Original copy and real stage imagery remain UNVERIFIED.

@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Video timeline check</title><pre id="result">RUNNING</pre><iframe src="../index.html" style="width:1200px;height:1000px"></iframe><script>
+const result=document.querySelector('#result');
+document.querySelector('iframe').addEventListener('load',async event=>{
+ try{
+  const frame=event.target,win=frame.contentWindow,doc=win.document,control=doc.querySelector('.circular-process').circularProcess;
+  await control.ready;
+  const assert=(value,message)=>{if(!value)throw new Error(message);};
+  assert(control.loaded,'Video did not load');assert(control.video.duration>0,'No real video duration');
+  const duration=control.video.duration;
+  for(const progress of [0,.25,.5,.75,1]){control.update(progress);assert(Math.abs(control.video.currentTime-progress*duration)<.05,'Video seek does not follow ring');}
+  control.update(.25);
+  const rect=control.orbit.getBoundingClientRect();
+  control.marker.setPointerCapture=()=>{};control.marker.hasPointerCapture=()=>false;
+  const pointer=(type,x,y)=>new win.PointerEvent(type,{pointerId:99,pointerType:'mouse',button:0,clientX:x,clientY:y,bubbles:true,cancelable:true});
+  control.marker.dispatchEvent(pointer('pointerdown',rect.right,rect.top+rect.height/2));
+  control.marker.dispatchEvent(pointer('pointermove',rect.left+rect.width/2,rect.bottom));
+  control.marker.dispatchEvent(pointer('pointerup',rect.left+rect.width/2,rect.bottom));
+  assert(Math.abs(control.progress-.5)<.01,'Quarter-turn drag did not seek a quarter of the video');
+  assert(Math.abs(control.video.currentTime-duration*.5)<.05,'Drag did not seek video');
+  assert(control.chapters.children.length===8,'Missing stage buttons');
+  for(const width of [1200,390]){frame.style.width=width+'px';await new Promise(resolve=>setTimeout(resolve,100));assert(doc.documentElement.scrollWidth<=width,'Horizontal overflow at '+width);}
+  result.textContent='PASS: real video loaded, duration '+duration.toFixed(3)+'s; five timeline positions, quarter-turn drag, eight chapter buttons, desktop and mobile widths.';
+ }catch(error){result.textContent='FAIL: '+error.message;}
+});
+</script>
