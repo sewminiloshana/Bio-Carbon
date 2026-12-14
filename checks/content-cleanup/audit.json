@@ -1,0 +1,260 @@
+{
+  "about.html": {
+    "duplicates": [],
+    "notVerbatimInArchive": [
+      {
+        "tag": "p",
+        "text": "For corporate enquiries and partnership discussions, connect with BCF LANKA's leadership team."
+      }
+    ]
+  },
+  "contact.html": {
+    "duplicates": [],
+    "notVerbatimInArchive": [
+      {
+        "tag": "p",
+        "text": "Have a material, product or partnership enquiry? Tell us what you have in mind."
+      },
+      {
+        "tag": "figcaption",
+        "text": "A cleaner, brighter tomorrow starts with a conversation."
+      },
+      {
+        "tag": "p",
+        "text": "For company, product and partnership enquiries."
+      },
+      {
+        "tag": "p",
+        "text": "Contact the team to confirm project status or discuss a visit. This is not a published correspondence address."
+      },
+      {
+        "tag": "p",
+        "text": "Include your organisation, location and the materials, products or opportunity you want to discuss. Please do not include sensitive documents in your initial enquiry."
+      },
+      {
+        "tag": "p",
+        "text": "Complete the fields below to prepare an email in your email application. You can review it before sending."
+      },
+      {
+        "tag": "p",
+        "text": "If your email application did not open, copy your enquiry and email it to info@bcflanka.com ."
+      },
+      {
+        "tag": "p",
+        "text": "This form needs JavaScript to prepare an email. You can instead email info@bcflanka.com directly."
+      }
+    ]
+  },
+  "home.html": {
+    "duplicates": [],
+    "notVerbatimInArchive": [
+      {
+        "tag": "p",
+        "text": "Recovering suitable waste streams for useful fuels and materials."
+      },
+      {
+        "tag": "p",
+        "text": "Creating value from recovered fuels and materials."
+      },
+      {
+        "tag": "p",
+        "text": "Building the partnerships needed for careful project development."
+      },
+      {
+        "tag": "h2",
+        "text": "Local challenges. Lasting opportunity."
+      },
+      {
+        "tag": "p",
+        "text": "Our project development focus starts with Sri Lanka's industrial waste streams and the energy needs of local industry."
+      },
+      {
+        "tag": "p",
+        "text": "A proposed pyrolysis project with an environmental recommendation dated September 2025, subject to specified conditions."
+      }
+    ]
+  },
+  "impact.html": {
+    "duplicates": [],
+    "notVerbatimInArchive": [
+      {
+        "tag": "h1",
+        "text": "A cleaner future. A shared ambition."
+      },
+      {
+        "tag": "p",
+        "text": "Working towards cleaner communities, more useful resources and local economic opportunity."
+      },
+      {
+        "tag": "figcaption",
+        "text": "Intended benefits. Responsible progress."
+      },
+      {
+        "tag": "p",
+        "text": "The following are environmental and economic goals. They are not reported, independently verified outcomes or quantified performance claims."
+      },
+      {
+        "tag": "p",
+        "text": "Recovering value from suitable non-recyclable waste could help reduce reliance on landfills and open burning. That ambition depends on appropriate collection, material selection and responsible facility operation."
+      },
+      {
+        "tag": "h3",
+        "text": "Potential carbon-footprint improvements"
+      },
+      {
+        "tag": "p",
+        "text": "Recovered fuels may displace some conventional fuel use. The net climate effect depends on feedstock, process energy, emissions, transport and the displaced alternative; it cannot be inferred from recovery alone."
+      },
+      {
+        "tag": "p",
+        "text": "Returning useful oil, gas and char to suitable applications supports a more circular approach. Recovery complements the need to prevent waste and keep recyclable materials in appropriate recycling pathways."
+      },
+      {
+        "tag": "p",
+        "text": "Project development may create opportunities in collection, preparation, technical operations and industrial supply. These are potential opportunities rather than confirmed employment or investment outcomes."
+      },
+      {
+        "tag": "h2",
+        "text": "Goals today. Evidence as we progress."
+      },
+      {
+        "tag": "p",
+        "text": "Environmental performance should be assessed against a clear baseline and the full system involved. Useful evidence may include material flows, product destinations, energy consumption and measured emissions."
+      },
+      {
+        "tag": "p",
+        "text": "This website does not publish verified carbon savings, waste-diversion totals or completed impact assessments. Contact the team for available project-specific information and the basis for any assessment."
+      }
+    ]
+  },
+  "partnerships.html": {
+    "duplicates": [],
+    "notVerbatimInArchive": [
+      {
+        "tag": "figcaption",
+        "text": "CONNECTING PEOPLE, RESOURCES AND OPPORTUNITY."
+      }
+    ]
+  },
+  "privacy.html": {
+    "duplicates": [],
+    "notVerbatimInArchive": [
+      {
+        "tag": "p",
+        "text": "How this website handles information and what happens when you make an enquiry."
+      },
+      {
+        "tag": "p",
+        "text": "You can browse this website without creating an account. The website does not ask for personal information unless you choose to complete an enquiry or contact BCF LANKA."
+      },
+      {
+        "tag": "p",
+        "text": "The contact form prepares an email using the name, email address, organisation, topic and message you enter. Preparation happens in your browser. The form does not submit this information to a website database or an online form-processing service."
+      },
+      {
+        "tag": "p",
+        "text": "Your email application opens with a draft, and you decide whether to send it. When you send an email, the message and associated sender information pass through your email provider and the recipient’s email service. They are then available to BCF LANKA to respond to your enquiry."
+      },
+      {
+        "tag": "p",
+        "text": "Only include information needed for the conversation. Do not include confidential business records, identity documents or sensitive personal information in an initial enquiry."
+      },
+      {
+        "tag": "p",
+        "text": "This website’s application code does not set analytics or advertising cookies, use tracking pixels, or store enquiry details in local storage. Information typed into the form remains in the current page until navigation, although your browser may independently offer autofill or retain form state."
+      },
+      {
+        "tag": "p",
+        "text": "If you use “Copy enquiry”, the prepared message is placed on your clipboard only after you choose that action."
+      },
+      {
+        "tag": "p",
+        "text": "The hosting provider may process standard technical request information, such as an IP address, requested URL and browser information, to deliver and secure the website. Those processes depend on the hosting configuration and provider’s policies."
+      },
+      {
+        "tag": "p",
+        "text": "For questions about an enquiry you have sent, or to ask about access, correction or deletion of that information, email info@bcflanka.com . Do not send sensitive information to verify a request unless an appropriate method has been agreed."
+      },
+      {
+        "tag": "p",
+        "text": "This notice describes the website functionality provided here. Company-wide retention arrangements and any legal requirements should be confirmed directly with BCF LANKA."
+      }
+    ]
+  },
+  "products.html": {
+    "duplicates": [],
+    "notVerbatimInArchive": [
+      {
+        "tag": "p",
+        "text": "Non-condensable combustible gas that may be reused for process heating within the pyrolysis system."
+      },
+      {
+        "tag": "dd",
+        "text": "Reactor heating, with suitable collection, treatment, and safety controls."
+      },
+      {
+        "tag": "dd",
+        "text": "Gas composition, heating value, process demand, treatment needs, and safe operating arrangements."
+      },
+      {
+        "tag": "p",
+        "text": "A solid residue with potential fuel or material applications, depending on its composition and quality."
+      },
+      {
+        "tag": "dd",
+        "text": "Potential solid fuel or material input, subject to testing and application requirements."
+      },
+      {
+        "tag": "dd",
+        "text": "Carbon content, ash, contaminants, handling requirements, and suitability for the proposed use."
+      }
+    ]
+  },
+  "projects.html": {
+    "duplicates": [],
+    "notVerbatimInArchive": [
+      {
+        "tag": "figcaption",
+        "text": "A vision for resource recovery in Sri Lanka."
+      },
+      {
+        "tag": "p",
+        "text": "The Central Environmental Authority's letter records concurrence for an environmental recommendation for the proposed BCF LANKA pyrolysis project at Lanka Industrial Estate."
+      }
+    ]
+  },
+  "technology.html": {
+    "duplicates": [
+      {
+        "tag": "p",
+        "text": "An approach that begins with a Material Recovery Facility (MRF) for sorting and preparation, followed by thermal conversion and product recovery for suitable feedstock."
+      }
+    ],
+    "notVerbatimInArchive": [
+      {
+        "tag": "p",
+        "text": "Prepared material enters the enclosed reactor through controlled feeding equipment. Heat is applied while limiting oxygen in the conversion zone."
+      },
+      {
+        "tag": "p",
+        "text": "Heat breaks down suitable material into vapours, non-condensable gases, and solid residue. Process conditions influence the outputs and their characteristics."
+      },
+      {
+        "tag": "p",
+        "text": "Vapours pass through cooling and condensation stages. Condensable fractions are recovered as liquid pyrolysis oil for storage and quality assessment."
+      },
+      {
+        "tag": "p",
+        "text": "Non-condensable gas is handled for potential process heating. Char is cooled and collected. Treatment, monitoring, and product testing remain essential. Recovery pathways depend on product quality, local demand, and applicable requirements."
+      },
+      {
+        "tag": "figcaption",
+        "text": "Continuous pyrolysis system &middot; Illustrative equipment configuration"
+      },
+      {
+        "tag": "p",
+        "text": "Automated monitoring of temperature, pressure, and flow supports process control."
+      }
+    ]
+  }
+}

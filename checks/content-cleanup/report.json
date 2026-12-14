@@ -1,0 +1,42 @@
+{
+  "design": "Preserved. No stylesheets, scripts, build templates, header, footer, images, buttons, or destinations changed.",
+  "sourceFilesModified": ["pages/home.html", "pages/contact.html", "pages/privacy.html"],
+  "generatedFilesUpdated": ["index.html", "contact/index.html", "privacy/index.html"],
+  "duplicatesRemoved": [
+    "Homepage cause section: three redundant benefit cards. Their headings remain in the hero benefits; their original descriptions remain represented in the cause paragraphs.",
+    "Contact bottom banner: repeated company/product/partnership enquiry description. Contact details and CTA remain.",
+    "Privacy bottom banner: repeated email/access/correction/deletion description. Complete original notice, email link, heading and CTA remain."
+  ],
+  "previousRedesignAdditionsRemoved": [
+    "Cause photo caption: Closing the loop for a cleaner tomorrow.",
+    "Technology overview sentence: Suitable waste streams are collected, sorted and prepared.",
+    "Technology overview sentence: Prepared material is thermally converted in a low-oxygen environment.",
+    "Technology overview sentence: Recovered products are assessed for suitable industrial applications."
+  ],
+  "preserved": ["All existing images and backgrounds", "All button destinations", "Company and leadership information", "All product details", "All project details", "All partnership details", "All contact details and forms", "Original section headings and intentional CTAs", "Header, footer and navigation", "All archive-matched original text information"],
+  "protected": {
+    "technologySection": "Byte-identical HTML; identical computed styles, geometry, order and absolute top position at 1440, 834, 390 and 320 pixels.",
+    "homepageCircularProcess": "Byte-identical generated markup, dedicated CSS, JavaScript, partial and configuration.",
+    "technologyHeroDuplicate": "Retained. Removing the duplicate introduction from the core-principle aside moved the locked section at tablet width. The attempted removal was reverted; pages/technology.html is unchanged."
+  },
+  "checks": {
+    "build": "PASS: eight pages built and match sources.",
+    "static": "PASS: eight routes, unique IDs, one h1 each, 299 local references/anchors, images and CTA destinations retained, original archive-matched information retained.",
+    "browser": "PASS: eight routes at four widths, no overflow or broken images; complete footer; three homepage product cards; mobile menu and Escape; product tabs; contact required-field validation and long-draft fallback; no JavaScript exceptions.",
+    "visual": "Desktop homepage/contact/privacy and mobile homepage/Technology captures inspected. Captures for four pages at desktop and mobile saved alongside this report.",
+    "existingValidator": "FAIL, pre-existing: validate.ps1 expects two active header/footer navigation items; homepage footer intentionally has no active Home link. Validator and footer left unchanged."
+  },
+  "originalityUnverifiedAndRetained": [
+    "Archive is a comparison baseline, not proof of client approval; content/source-status.json still reports original published content unverified.",
+    "Homepage benefit descriptions and project-carousel heading/descriptions differ from archive wording.",
+    "About leadership introduction; partnership, contact, project and technology image captions differ from archive wording.",
+    "Recovered-gas and recovered-char summaries, applications and assessment criteria differ from archive wording.",
+    "Technology stage text differs from archive; locked section preserved. Process-monitoring sentence also differs.",
+    "Contact email-draft guidance and privacy notice differ from archive; retained to describe current functionality.",
+    "Project environmental-recommendation wording differs from archive; retained with original project details.",
+    "pages/impact.html is unused by the build and its original wording is unverified; left untouched.",
+    "Contact page uses info@bcflanka.com while footer uses info@bcfco.net. Existing contact details preserved as instructed."
+  ],
+  "fullRemainingTextInventory": "audit.json",
+  "browserEvidence": "browser-results.json"
+}

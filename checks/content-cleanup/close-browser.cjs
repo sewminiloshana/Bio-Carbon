@@ -1,0 +1,1 @@
+(async()=>{const tabs=await(await fetch('http://127.0.0.1:9227/json')).json();const ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);ws.onopen=()=>ws.send(JSON.stringify({id:1,method:'Browser.close'}));ws.onclose=()=>process.exit(0)})().catch(()=>process.exit(0));

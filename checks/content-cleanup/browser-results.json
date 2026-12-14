@@ -1,0 +1,334 @@
+{
+  "sourceHashes": "unchanged",
+  "consoleExceptions": [],
+  "results": [
+    {
+      "protected": {
+        "width": 1440,
+        "html": true,
+        "stylesAndGeometry": true,
+        "order": true,
+        "topBefore": 556,
+        "topAfter": 556
+      }
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 3
+    },
+    {
+      "width": 1440,
+      "route": "/about/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 1440,
+      "route": "/technology/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 1440,
+      "route": "/products/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 1440,
+      "route": "/projects/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 1440,
+      "route": "/partnerships/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 1440,
+      "route": "/contact/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 1440,
+      "route": "/privacy/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "protected": {
+        "width": 834,
+        "html": true,
+        "stylesAndGeometry": true,
+        "order": true,
+        "topBefore": 638,
+        "topAfter": 638
+      }
+    },
+    {
+      "width": 834,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 3
+    },
+    {
+      "width": 834,
+      "route": "/about/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 834,
+      "route": "/technology/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 834,
+      "route": "/products/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 834,
+      "route": "/projects/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 834,
+      "route": "/partnerships/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 834,
+      "route": "/contact/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 834,
+      "route": "/privacy/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "protected": {
+        "width": 390,
+        "html": true,
+        "stylesAndGeometry": true,
+        "order": true,
+        "topBefore": 772.96875,
+        "topAfter": 772.96875
+      }
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 3
+    },
+    {
+      "width": 390,
+      "route": "/about/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 390,
+      "route": "/technology/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 390,
+      "route": "/products/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 390,
+      "route": "/projects/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 390,
+      "route": "/partnerships/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 390,
+      "route": "/contact/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 390,
+      "route": "/privacy/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "protected": {
+        "width": 320,
+        "html": true,
+        "stylesAndGeometry": true,
+        "order": true,
+        "topBefore": 891.5625,
+        "topAfter": 891.5625
+      }
+    },
+    {
+      "width": 320,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 3
+    },
+    {
+      "width": 320,
+      "route": "/about/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 320,
+      "route": "/technology/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 320,
+      "route": "/products/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 320,
+      "route": "/projects/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 320,
+      "route": "/partnerships/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 320,
+      "route": "/contact/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    },
+    {
+      "width": 320,
+      "route": "/privacy/",
+      "overflow": false,
+      "h1": 1,
+      "broken": [],
+      "footer": true,
+      "products": 0
+    }
+  ]
+}

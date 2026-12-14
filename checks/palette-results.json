@@ -1,0 +1,261 @@
+{
+  "modifiedSource": "inner.css",
+  "unchangedSourceAndProtectedHashes": true,
+  "build": "PASS: all 8 generated pages match their sources",
+  "http": "PASS: all 8 routes and 36 asset/background requests",
+  "limitations": [
+    "validate.ps1 stops at existing active header/footer navigation count mismatch",
+    "checks/browser.html stops at existing missing image description assertion (decorative footer mark has empty alt)",
+    "checks/process-build.ps1 passes synthetic source gate tests, then stops at missing fixture MP4",
+    "Native physical touch gestures were not tested"
+  ],
+  "results": [
+    {
+      "width": 390,
+      "processElements": 258,
+      "processChanges": [],
+      "overflow": false,
+      "heading": "A new purpose\nfor waste.",
+      "sections": 8,
+      "footer": true,
+      "cta": "rgb(255, 212, 38)"
+    },
+    {
+      "width": 834,
+      "processElements": 258,
+      "processChanges": [],
+      "overflow": false,
+      "heading": "A new purpose\nfor waste.",
+      "sections": 8,
+      "footer": true,
+      "cta": "rgb(255, 212, 38)"
+    },
+    {
+      "width": 1440,
+      "processElements": 258,
+      "processChanges": [],
+      "overflow": false,
+      "heading": "A new purpose\nfor waste.",
+      "sections": 8,
+      "footer": true,
+      "cta": "rgb(255, 212, 38)"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/technology/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/products/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/partnerships/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/contact/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 834,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "width": 834,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/technology/",
+      "width": 834,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/products/",
+      "width": 834,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "width": 834,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/partnerships/",
+      "width": 834,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/contact/",
+      "width": 834,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/privacy/",
+      "width": 834,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/technology/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/products/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/partnerships/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/contact/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "footer": "block",
+      "cta": "rgb(255, 212, 38)",
+      "brokenImages": []
+    },
+    "PASS JavaScript syntax\nFAIL /: missing image description\n"
+  ]
+}
