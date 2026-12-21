@@ -233,7 +233,7 @@ body.page-contact main>.contact-hero{width:100%;max-width:100%;min-width:0}
 .page-technology .tech-hero-image{object-position:72% 50%}
 .home-page .technology-step:last-child img{object-fit:contain;object-position:center;background:#fff}
 .page-products .product-showcase::after{background:linear-gradient(90deg,#f1f8faf5 0%,#f1f8fae8 30%,#f1f8fa7a 42%,#f1f8fa00 55%)}
-.product-resources .resource-visual>.resource-char-video{object-fit:contain;object-position:center;background:#fff}
+.product-resources .resource-visual>.resource-char-video{object-fit:cover;object-position:center;background:#fff}
 .page-products .bottom-page-banner .home-contact-image{object-fit:contain;object-position:right center;background:#f8faf7}
 
 /* Restore this heading's authored lines without changing other headings. */
@@ -248,7 +248,17 @@ body.page-contact main>.contact-hero{width:100%;max-width:100%;min-width:0}
 #products #product-grid .product-card>div{background:#fff}
 #products #product-grid .product-card>img{object-fit:contain;object-position:center}
 
-/* Three visible choices, reusing the original tab and detail panel IDs. */
+/* Keep the previous desktop tabs; use the new output cards only on mobile. */
+@media(min-width:761px){
+  .product-resources .resource-selector-title,.resource-tabs .resource-tab-image,
+  .resource-tabs .resource-tab-category,.resource-tabs .resource-tab-indicator{display:none}
+  .resource-tabs .resource-tab-content{display:contents;font:inherit;color:inherit;letter-spacing:0}
+  .resource-tabs .resource-tab-name{font-size:14px;font-weight:600;color:inherit;letter-spacing:0}
+  .resource-tabs .resource-tab-number{font-size:10px;letter-spacing:1px;color:#7e927f}
+  .resource-tabs a[aria-selected=true] .resource-tab-number{color:inherit}
+}
+@media(min-width:761px) and (max-width:1100px){.resource-tabs .resource-tab-number{font-size:12px}}
+@media(max-width:760px){
 #main-content .product-resources .resource-selector-title{margin-bottom:24px;font-size:clamp(26px,3vw,34px);line-height:1.2}
 #main-content .product-resources .resource-tabs{
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:16px;
@@ -274,6 +284,7 @@ body.page-contact main>.contact-hero{width:100%;max-width:100%;min-width:0}
 .resource-tabs>a[aria-selected=true] .resource-tab-indicator svg{opacity:1}
 #main-content .product-resources .resource-tabs>a:focus-visible{outline:3px solid #092e34;outline-offset:4px}
 @media(hover:hover){#main-content .product-resources .resource-tabs>a:hover{background:#fff;border-color:#809f93;box-shadow:0 5px 16px #09343a12}}
+}
 
 .back-to-top{
   --top-offset:28px;position:fixed;right:28px;bottom:max(var(--top-offset),calc(var(--footer-overlap,0px) + 12px),var(--control-offset,0px));
