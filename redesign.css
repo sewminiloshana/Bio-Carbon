@@ -62,7 +62,7 @@
 .home-page .live-project-banner{max-width:none;border-radius:0}
 .home-page .live-project-banner .project-banner-slide{min-height:370px;padding:48px max(7.5%,calc((100vw - 1140px)/2)) 65px}
 .home-page .home-partnership.section{max-width:none;margin:0;border-radius:0;padding:46px max(7.5%,calc((100vw - 1140px)/2));background:linear-gradient(90deg,#003f38ed,#003f38aa),url('assets/project.png') center/cover;gap:70px}
-.home-page .home-partnership .eyebrow{color:#e2f0eb}
+.home-page main>.home-partnership.section:not(#circular-process) .eyebrow{color:#fff}
 .home-page .home-partnership h2{font-size:40px}
 .home-page .home-partnership-detail>p{font-size:15px;line-height:1.6}
 .home-page .contact.home-contact-banner{max-width:none;border-radius:0;margin:0;padding:48px max(7.5%,calc((100vw - 1140px)/2));min-height:310px}
