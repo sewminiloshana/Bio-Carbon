@@ -7,9 +7,12 @@
  const tabs = [...nav.querySelectorAll('a')];
  const panels = [...root.querySelectorAll('.resource-panel')];
  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+ const stackedTabs = window.matchMedia('(max-width: 760px)');
  let activeIndex = -1;
  let transition;
  nav.setAttribute('role', 'tablist');
+ const updateOrientation = () => nav.setAttribute('aria-orientation', stackedTabs.matches ? 'vertical' : 'horizontal');
+ stackedTabs.addEventListener('change', updateOrientation); updateOrientation();
  tabs.forEach((tab, index) => {
   tab.setAttribute('role', 'tab'); tab.setAttribute('aria-controls', panels[index].id);
   panels[index].setAttribute('role', 'tabpanel'); panels[index].setAttribute('aria-labelledby', tab.id); panels[index].tabIndex = 0;
@@ -32,13 +35,74 @@
  tabs.forEach((tab, index) => {
   tab.addEventListener('click', event => { event.preventDefault(); activate(index, true); });
   tab.addEventListener('keydown', event => {
-   if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
-   event.preventDefault(); const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+   const previous = stackedTabs.matches ? 'ArrowUp' : 'ArrowLeft';
+   const nextKey = stackedTabs.matches ? 'ArrowDown' : 'ArrowRight';
+   if (![previous, nextKey, 'Home', 'End'].includes(event.key)) return;
+   event.preventDefault(); const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === nextKey ? 1 : -1) + tabs.length) % tabs.length;
    activate(next, true); tabs[next].focus();
   });
  });
  window.addEventListener('hashchange', fromHash); fromHash();
+ window.addEventListener('popstate', fromHash);
+ window.addEventListener('pageshow', fromHash);
  motion.addEventListener('change', event => { if (event.matches) { transition?.cancel(); root.querySelectorAll('video').forEach(video => video.pause()); } });
+})();
+// One shared control; footer docking keeps it out of the footer's reading area.
+(() => {
+ if (document.querySelector('[data-back-to-top]')) return;
+ const button = document.createElement('button');
+ button.type = 'button'; button.className = 'back-to-top'; button.dataset.backToTop = '';
+ button.setAttribute('aria-label', 'Back to top'); button.setAttribute('aria-hidden', 'true'); button.tabIndex = -1;
+ button.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>';
+ document.body.append(button);
+ const footer = document.querySelector('.site-footer');
+ const compactFooter = window.matchMedia('(max-width: 760px)');
+ const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+ const menuToggle = document.querySelector('.menu');
+ let frame = 0;
+ const textWidth = element => { const range = document.createRange(); range.selectNodeContents(element); return range.getBoundingClientRect().width; };
+ const update = () => {
+  frame = 0;
+  if (footer) {
+   const main = footer.querySelector('.site-footer-main');
+   const email = footer.querySelector('.site-footer-email');
+   const available = main.clientWidth - parseFloat(getComputedStyle(main).columnGap || '0');
+   const longestLink = Math.max(...[...footer.querySelectorAll('.site-footer-explore nav a')].map(textWidth));
+   footer.classList.toggle('is-compact-stacked', compactFooter.matches && (textWidth(email) > available * .575 + 1 || longestLink > available * .425 + 1));
+  }
+  const footerTop = footer?.getBoundingClientRect().top ?? Infinity;
+  button.style.setProperty('--footer-overlap', Math.max(0, innerHeight - footerTop) + 'px');
+  button.style.setProperty('--control-offset', '0px');
+  const bounds = button.getBoundingClientRect(), size = bounds.width;
+  let top = innerHeight - parseFloat(getComputedStyle(button).bottom) - size;
+  if (scrollY > 300) {
+   const controls = [...document.querySelectorAll('main a, main button, .project-banner-controls')]
+    .filter(element => element.getClientRects().length && !element.closest('[hidden],[inert]'))
+    .map(element => element.getBoundingClientRect());
+   for (let attempt = 0; attempt < controls.length && top > 90; attempt++) {
+    const collisions = controls.filter(r => r.left < bounds.right + 6 && r.right > bounds.left - 6 && r.top < top + size + 6 && r.bottom > top - 6);
+    if (!collisions.length) break;
+    top = Math.min(...collisions.map(r => r.top)) - size - 12;
+   }
+   button.style.setProperty('--control-offset', Math.max(0, innerHeight - top - size) + 'px');
+  }
+  const visible = scrollY > 300 && top > 90 && footerTop > size + 100 && menuToggle?.getAttribute('aria-expanded') !== 'true';
+  button.classList.toggle('is-visible', visible); button.tabIndex = visible ? 0 : -1;
+  button.setAttribute('aria-hidden', String(!visible));
+ };
+ const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
+ button.addEventListener('click', () => window.scrollTo({ top: 0, behavior: motion.matches ? 'auto' : 'smooth' }));
+ window.addEventListener('scroll', schedule, { passive: true });
+ window.addEventListener('resize', schedule);
+ window.addEventListener('pageshow', schedule);
+ if ('ResizeObserver' in window) {
+  const resizeObserver = new ResizeObserver(schedule);
+  if (footer) resizeObserver.observe(footer);
+  const main = document.querySelector('main');
+  if (main) resizeObserver.observe(main);
+ }
+ if (menuToggle) new MutationObserver(schedule).observe(menuToggle, { attributes: true, attributeFilter: ['aria-expanded'] });
+ document.fonts?.ready.then(schedule); update();
 })();
 // Technology content reveals once, with a visible fallback and motion preference support.
 (() => {

@@ -1,0 +1,29 @@
+PASS JavaScript syntax
+PASS 390px /
+PASS 390px /about
+PASS 390px /technology
+PASS 390px /products
+PASS 390px /projects
+PASS 390px /partnerships
+PASS 390px /contact
+PASS 390px /privacy
+PASS 834px /
+PASS 834px /about
+PASS 834px /technology
+PASS 834px /products
+PASS 834px /projects
+PASS 834px /partnerships
+PASS 834px /contact
+PASS 834px /privacy
+PASS 1440px /
+PASS 1440px /about
+PASS 1440px /technology
+PASS 1440px /products
+PASS 1440px /projects
+PASS 1440px /partnerships
+PASS 1440px /contact
+PASS 1440px /privacy
+PASS contact topic, required fields, email validation and draft fallback
+PASS native page navigation, Back and Forward
+PASS unknown route 404
+All browser checks passed.

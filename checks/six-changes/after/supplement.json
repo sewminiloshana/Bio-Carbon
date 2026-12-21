@@ -1,0 +1,193 @@
+{
+  "desktop": [
+    {
+      "name": "aboutfooter-1366.png",
+      "differentPixels": 0,
+      "contentWidth": 1351,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "aboutfooter-1440.png",
+      "differentPixels": 0,
+      "contentWidth": 1425,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "aboutfooter-1920.png",
+      "differentPixels": 0,
+      "contentWidth": 1905,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "contactfooter-1366.png",
+      "differentPixels": 0,
+      "contentWidth": 1351,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "contactfooter-1440.png",
+      "differentPixels": 0,
+      "contentWidth": 1425,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "contactfooter-1920.png",
+      "differentPixels": 0,
+      "contentWidth": 1905,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "footer-1366.png",
+      "differentPixels": 0,
+      "contentWidth": 1351,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "footer-1440.png",
+      "differentPixels": 0,
+      "contentWidth": 1425,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "footer-1920.png",
+      "differentPixels": 0,
+      "contentWidth": 1905,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "partnershipsfooter-1366.png",
+      "differentPixels": 0,
+      "contentWidth": 1351,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "partnershipsfooter-1440.png",
+      "differentPixels": 0,
+      "contentWidth": 1425,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "partnershipsfooter-1920.png",
+      "differentPixels": 0,
+      "contentWidth": 1905,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "privacyfooter-1366.png",
+      "differentPixels": 0,
+      "contentWidth": 1351,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "privacyfooter-1440.png",
+      "differentPixels": 0,
+      "contentWidth": 1425,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "privacyfooter-1920.png",
+      "differentPixels": 0,
+      "contentWidth": 1905,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "productsfooter-1366.png",
+      "differentPixels": 19,
+      "contentWidth": 1351,
+      "height": 402,
+      "bounds": {
+        "minX": 113,
+        "maxX": 142,
+        "minY": 95,
+        "maxY": 102
+      }
+    },
+    {
+      "name": "productsfooter-1440.png",
+      "differentPixels": 20,
+      "contentWidth": 1425,
+      "height": 402,
+      "bounds": {
+        "minX": 150,
+        "maxX": 179,
+        "minY": 95,
+        "maxY": 102
+      }
+    },
+    {
+      "name": "productsfooter-1920.png",
+      "differentPixels": 20,
+      "contentWidth": 1905,
+      "height": 402,
+      "bounds": {
+        "minX": 390,
+        "maxX": 419,
+        "minY": 95,
+        "maxY": 102
+      }
+    },
+    {
+      "name": "projectsfooter-1366.png",
+      "differentPixels": 0,
+      "contentWidth": 1351,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "projectsfooter-1440.png",
+      "differentPixels": 0,
+      "contentWidth": 1425,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "projectsfooter-1920.png",
+      "differentPixels": 0,
+      "contentWidth": 1905,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "technologyfooter-1366.png",
+      "differentPixels": 0,
+      "contentWidth": 1351,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "technologyfooter-1440.png",
+      "differentPixels": 0,
+      "contentWidth": 1425,
+      "height": 402,
+      "bounds": null
+    },
+    {
+      "name": "technologyfooter-1920.png",
+      "differentPixels": 0,
+      "contentWidth": 1905,
+      "height": 402,
+      "bounds": null
+    }
+  ],
+  "rasterizationLimit": 0.00005,
+  "scrollPositionsChecked": 375,
+  "collisions": [],
+  "menuHides": true,
+  "smooth": true,
+  "errors": []
+}

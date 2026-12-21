@@ -1,0 +1,45 @@
+{
+  "gallery": {
+    "summary": "99 page/width cases · 40 unchanged wider-footer comparisons · 375 scroll positions checked · 0 runtime errors.",
+    "images": true
+  },
+  "enlargedFooters": [
+    {
+      "width": 320,
+      "stacked": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "stacked": true,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "stacked": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "stacked": true,
+      "overflow": false
+    },
+    {
+      "width": 414,
+      "stacked": true,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "stacked": true,
+      "overflow": false
+    }
+  ],
+  "tabFooterClear": [
+    true,
+    true,
+    true
+  ],
+  "legacy": true,
+  "errors": []
+}
