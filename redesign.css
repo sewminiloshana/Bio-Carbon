@@ -112,6 +112,7 @@
 .home-page .contact.home-contact-banner,.inner-page main>.wide{
  width:auto;max-width:none;margin-inline:0;padding-inline:var(--site-edge);border-radius:0;
 }
+.page-about main>.contact.about-final-banner{padding-inline:var(--site-edge)}
 .home-page .hero.wide{
  display:grid;grid-template-columns:minmax(var(--site-gutter),1fr) minmax(0,var(--site-content-width)) minmax(var(--site-gutter),1fr);
  max-width:none;margin-inline:0;padding-inline:0;
