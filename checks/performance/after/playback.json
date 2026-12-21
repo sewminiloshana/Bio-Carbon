@@ -1,0 +1,106 @@
+{
+  "videoResults": [
+    {
+      "product": "pyrolysis-oil",
+      "selected": "pyrolysis-oil",
+      "videos": [
+        {
+          "id": "pyrolysis-oil",
+          "quality": "480",
+          "ready": 4,
+          "paused": false,
+          "src": "http://127.0.0.1:4174/assets/optimized/rotating-glass-flask-animation-20261026124826-32cb4506993a-480.mp4",
+          "fit": "cover"
+        },
+        {
+          "id": "recovered-gas",
+          "quality": null,
+          "ready": 0,
+          "paused": true,
+          "src": "",
+          "fit": "cover"
+        },
+        {
+          "id": "recovered-char",
+          "quality": null,
+          "ready": 0,
+          "paused": true,
+          "src": "",
+          "fit": "cover"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "product": "recovered-gas",
+      "selected": "recovered-gas",
+      "videos": [
+        {
+          "id": "pyrolysis-oil",
+          "quality": "480",
+          "ready": 4,
+          "paused": true,
+          "src": "http://127.0.0.1:4174/assets/optimized/rotating-glass-flask-animation-20261026124826-32cb4506993a-480.mp4",
+          "fit": "cover"
+        },
+        {
+          "id": "recovered-gas",
+          "quality": "480",
+          "ready": 4,
+          "paused": false,
+          "src": "http://127.0.0.1:4174/assets/optimized/bcf-lanka-industrial-video-creation-20261026124317-cd7f1057a36c-480.mp4",
+          "fit": "cover"
+        },
+        {
+          "id": "recovered-char",
+          "quality": null,
+          "ready": 0,
+          "paused": true,
+          "src": "",
+          "fit": "cover"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "product": "recovered-char",
+      "selected": "recovered-char",
+      "videos": [
+        {
+          "id": "pyrolysis-oil",
+          "quality": "480",
+          "ready": 4,
+          "paused": true,
+          "src": "http://127.0.0.1:4174/assets/optimized/rotating-glass-flask-animation-20261026124826-32cb4506993a-480.mp4",
+          "fit": "cover"
+        },
+        {
+          "id": "recovered-gas",
+          "quality": "480",
+          "ready": 4,
+          "paused": true,
+          "src": "http://127.0.0.1:4174/assets/optimized/bcf-lanka-industrial-video-creation-20261026124317-cd7f1057a36c-480.mp4",
+          "fit": "cover"
+        },
+        {
+          "id": "recovered-char",
+          "quality": "480",
+          "ready": 4,
+          "paused": false,
+          "src": "http://127.0.0.1:4174/assets/optimized/carbon-char-product-video-20261026121942-920182177bdf-480.mp4",
+          "fit": "cover"
+        }
+      ],
+      "overflow": false
+    }
+  ],
+  "processResult": {
+    "loaded": true,
+    "duration": 49.25,
+    "time": 24.625,
+    "quality": "480",
+    "railImages": true,
+    "videoPaused": true
+  },
+  "errors": []
+}

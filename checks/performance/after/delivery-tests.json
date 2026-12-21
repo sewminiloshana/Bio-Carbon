@@ -1,0 +1,97 @@
+{
+  "results": [
+    {
+      "name": "Initial delivery requests at most the selected nearby video",
+      "passed": true
+    },
+    {
+      "name": "Only selected product plays and fills its box",
+      "passed": true
+    },
+    {
+      "name": "Off-screen video pauses",
+      "passed": true
+    },
+    {
+      "name": "Save-Data / 2G selects 360p",
+      "passed": true,
+      "detail": {
+        "quality": "360",
+        "saveData": true,
+        "selected": "recovered-gas"
+      }
+    },
+    {
+      "name": "Browser without Network Information API gets responsive 480p fallback",
+      "passed": true
+    },
+    {
+      "name": "Failed responsive image restores original photograph",
+      "passed": true,
+      "detail": {
+        "width": 979,
+        "fallback": "true",
+        "src": "http://127.0.0.1:4174/assets/technology-feedstock.png"
+      }
+    },
+    {
+      "name": "Failed video rendition falls back to 360p",
+      "passed": true
+    },
+    {
+      "name": "Decoded technology geometry unchanged at 390",
+      "passed": true,
+      "detail": [
+        {
+          "y": 7108,
+          "h": 586
+        },
+        {
+          "y": 7108,
+          "h": 586
+        }
+      ]
+    },
+    {
+      "name": "Decoded technology geometry unchanged at 414",
+      "passed": true,
+      "detail": [
+        {
+          "y": 6902,
+          "h": 586
+        },
+        {
+          "y": 6902,
+          "h": 586
+        }
+      ]
+    },
+    {
+      "name": "Decoded technology geometry unchanged at 430",
+      "passed": true,
+      "detail": [
+        {
+          "y": 6802,
+          "h": 586
+        },
+        {
+          "y": 6802,
+          "h": 586
+        }
+      ]
+    },
+    {
+      "name": "Existing footer enlarged-text fallback remains functional",
+      "passed": true
+    },
+    {
+      "name": "MP4 byte ranges work",
+      "passed": true
+    },
+    {
+      "name": "Optimized MIME and immutable cache headers",
+      "passed": true
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "route": "/technology/",
+    "width": 390,
+    "item": "footer",
+    "before": {
+      "x": 0,
+      "y": 6922,
+      "w": 375,
+      "h": 586
+    },
+    "after": {
+      "x": 0,
+      "y": 7108,
+      "w": 375,
+      "h": 586
+    }
+  },
+  {
+    "route": "/technology/",
+    "width": 390,
+    "item": "footerInner",
+    "before": {
+      "x": 18,
+      "y": 6946,
+      "w": 339,
+      "h": 542
+    },
+    "after": {
+      "x": 18,
+      "y": 7132,
+      "w": 339,
+      "h": 542
+    }
+  },
+  {
+    "route": "/technology/",
+    "width": 414,
+    "item": "footer",
+    "before": {
+      "x": 0,
+      "y": 6704,
+      "w": 399,
+      "h": 586
+    },
+    "after": {
+      "x": 0,
+      "y": 6902,
+      "w": 399,
+      "h": 586
+    }
+  },
+  {
+    "route": "/technology/",
+    "width": 414,
+    "item": "footerInner",
+    "before": {
+      "x": 18,
+      "y": 6728,
+      "w": 363,
+      "h": 542
+    },
+    "after": {
+      "x": 18,
+      "y": 6926,
+      "w": 363,
+      "h": 542
+    }
+  },
+  {
+    "route": "/technology/",
+    "width": 430,
+    "item": "footer",
+    "before": {
+      "x": 0,
+      "y": 6596,
+      "w": 415,
+      "h": 586
+    },
+    "after": {
+      "x": 0,
+      "y": 6802,
+      "w": 415,
+      "h": 586
+    }
+  },
+  {
+    "route": "/technology/",
+    "width": 430,
+    "item": "footerInner",
+    "before": {
+      "x": 18,
+      "y": 6620,
+      "w": 379,
+      "h": 542
+    },
+    "after": {
+      "x": 18,
+      "y": 6826,
+      "w": 379,
+      "h": 542
+    }
+  }
+]

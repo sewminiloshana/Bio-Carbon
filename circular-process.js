@@ -45,8 +45,8 @@
    this.viewer.setAttribute('aria-hidden','true'); this.layers=[]; this.copies=[];
    this.stages.forEach((stage,index)=>{
     const layer=document.createElement('div'); layer.className='process-image-layer'; layer.dataset.stage=String(index+1);
-    stage.images.forEach(source=>{
-     const img=new Image(); img.alt=''; img.decoding='async'; img.loading='eager'; img.src=source; layer.append(img);
+    if(!this.videoSource)stage.images.forEach(source=>{
+     const img=new Image(); img.alt=''; img.decoding='async'; img.loading='lazy'; if(window.BCFMedia)window.BCFMedia.image(img,source);else img.src=source; layer.append(img);
     });
     this.viewer.append(layer); this.layers.push(layer);
     const copy=document.createElement('div'); copy.className='process-copy'; copy.setAttribute('aria-hidden','true');
@@ -57,15 +57,16 @@
    });
    if(this.videoSource){
     this.root.classList.add('process-video-mode');
-    this.video=document.createElement('video');this.video.src=this.videoSource;this.video.muted=true;this.video.playsInline=true;this.video.preload='auto';this.video.poster=this.stages[0].images[0];
+    this.video=document.createElement('video');this.video.muted=true;this.video.playsInline=true;this.video.preload='none';this.video.poster=window.BCFMedia?window.BCFMedia.poster(this.stages[0].images[0]):this.stages[0].images[0];
+    if(window.BCFMedia)window.BCFMedia.registerVideo(this.video,this.videoSource,{mode:'seek'});else this.video.src=this.videoSource;
     this.viewer.replaceChildren(this.video);
-    this.timeline=document.createElement('p');this.timeline.className='process-time';this.root.append(this.timeline);
+    this.timeline=document.createElement('p');this.timeline.className='process-time';const duration=window.BCFMedia?.duration(this.videoSource);if(duration)this.timeline.textContent=`00:00 / ${String(Math.floor(duration/60)).padStart(2,'0')}:${String(Math.floor(duration%60)).padStart(2,'0')}`;this.root.append(this.timeline);
     this.chapters=document.createElement('div');this.chapters.className='process-chapters';
     this.stages.forEach((stage,index)=>{const button=document.createElement('button');button.type='button';button.textContent=stage.heading;button.addEventListener('click',()=>this.snap(index));this.chapters.append(button);});
     this.root.append(this.chapters);
     const hint=document.createElement('p');hint.className='process-drag-hint';hint.textContent='Drag the green marker clockwise or anticlockwise to move through the video.';this.root.append(hint);
     const groups=[{title:'From everyday waste to new possibilities.',label:'THE JOURNEY',items:[[0,'Waste Input'],[1,'Sorting & Preparation'],[3,'Thermal Conversion']]},{title:'Valuable resources for a cleaner future.',label:'THE OUTCOMES',items:[[5,'Recovered Char'],[6,'Pyrolysis Oil'],[7,'Recovered Gas']]}];
-    groups.forEach((group,side)=>{const rail=document.createElement('aside');rail.className='process-rail '+(side?'process-outcomes':'process-journey');const label=document.createElement('p');label.className='eyebrow';label.textContent=group.label;const heading=document.createElement('h3');heading.textContent=group.title;rail.append(label,heading);group.items.forEach(([index,title],number)=>{const stage=this.stages[index]||this.stages.at(-1);const button=document.createElement('button');button.type='button';button.dataset.stageIndex=index;const count=document.createElement('span');count.className='process-card-number';count.textContent=String(side?number+4:number+1).padStart(2,'0');const image=new Image();image.src=stage.images[0];image.alt='';const copy=document.createElement('span');const strong=document.createElement('strong');strong.textContent=title;const small=document.createElement('small');small.textContent=stage.explanation;copy.append(strong,small);button.append(count,image,copy);button.addEventListener('click',()=>this.snap(Math.min(index,this.stages.length-1)));rail.append(button);});this.root.append(rail);});
+    groups.forEach((group,side)=>{const rail=document.createElement('aside');rail.className='process-rail '+(side?'process-outcomes':'process-journey');const label=document.createElement('p');label.className='eyebrow';label.textContent=group.label;const heading=document.createElement('h3');heading.textContent=group.title;rail.append(label,heading);group.items.forEach(([index,title],number)=>{const stage=this.stages[index]||this.stages.at(-1);const button=document.createElement('button');button.type='button';button.dataset.stageIndex=index;const count=document.createElement('span');count.className='process-card-number';count.textContent=String(side?number+4:number+1).padStart(2,'0');const image=new Image();image.alt='';if(window.BCFMedia)window.BCFMedia.image(image,stage.images[0],'72px');else{image.src=stage.images[0];image.loading='lazy';}const copy=document.createElement('span');const strong=document.createElement('strong');strong.textContent=title;const small=document.createElement('small');small.textContent=stage.explanation;copy.append(strong,small);button.append(count,image,copy);button.addEventListener('click',()=>this.snap(Math.min(index,this.stages.length-1)));rail.append(button);});this.root.append(rail);});
    }
    this.orbit.append(this.viewer);
    this.marker=document.createElement('button'); this.marker.type='button'; this.marker.className='process-marker';
@@ -76,10 +77,11 @@
   }
   async preload(){
    try{
-    if(this.video){await new Promise((resolve,reject)=>{this.video.addEventListener('loadedmetadata',resolve,{once:true});this.video.addEventListener('error',()=>reject(new Error('Process video could not be loaded.')),{once:true});if(this.video.readyState>=1)resolve();});this.video.pause();}
+    if(this.video){await new Promise((resolve,reject)=>{this.video.addEventListener('loadedmetadata',resolve,{once:true});this.video.addEventListener(window.BCFMedia?'mediaerror':'error',()=>reject(new Error('Process video could not be loaded.')),{once:true});if(this.video.readyState>=1)resolve();});this.video.pause();}
     else await Promise.all([...this.viewer.querySelectorAll('img')].map(img=>img.decode()));
     this.loaded=true; this.marker.disabled=false; this.root.dataset.state='ready';this.update(this.progress);
    }catch(error){
+    this.loaded=true;this.marker.disabled=false;
     this.root.dataset.state='image-unavailable';
     this.root.dispatchEvent(new CustomEvent('processerror',{detail:error}));
    }

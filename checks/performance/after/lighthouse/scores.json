@@ -1,0 +1,162 @@
+[
+  {
+    "route": "/",
+    "desktop": false,
+    "score": 97,
+    "fcp": 1242.0012,
+    "lcp": 2107.5018000000005,
+    "cls": 0,
+    "tbt": 139.5,
+    "speedIndex": 1242.0012
+  },
+  {
+    "route": "/about/",
+    "desktop": false,
+    "score": 100,
+    "fcp": 1183.6964,
+    "lcp": 1422.1964000000003,
+    "cls": 0,
+    "tbt": 63.5,
+    "speedIndex": 1183.6964
+  },
+  {
+    "route": "/technology/",
+    "desktop": false,
+    "score": 100,
+    "fcp": 1139.6452,
+    "lcp": 1732.6452,
+    "cls": 0,
+    "tbt": 57,
+    "speedIndex": 1139.6452
+  },
+  {
+    "route": "/products/",
+    "desktop": false,
+    "score": 100,
+    "fcp": 1151.4248,
+    "lcp": 1331.9248000000002,
+    "cls": 0,
+    "tbt": 57.5,
+    "speedIndex": 1151.4248
+  },
+  {
+    "route": "/projects/",
+    "desktop": false,
+    "score": 100,
+    "fcp": 1093.92,
+    "lcp": 1508.92,
+    "cls": 0,
+    "tbt": 80,
+    "speedIndex": 1093.92
+  },
+  {
+    "route": "/partnerships/",
+    "desktop": false,
+    "score": 99,
+    "fcp": 1053.2502,
+    "lcp": 1434.2502,
+    "cls": 0,
+    "tbt": 94,
+    "speedIndex": 1053.2502
+  },
+  {
+    "route": "/contact/",
+    "desktop": false,
+    "score": 100,
+    "fcp": 1138.7125,
+    "lcp": 1247.2125,
+    "cls": 0,
+    "tbt": 45.5,
+    "speedIndex": 1138.7125
+  },
+  {
+    "route": "/privacy/",
+    "desktop": false,
+    "score": 100,
+    "fcp": 903.1025,
+    "lcp": 903.1025,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 903.1025
+  },
+  {
+    "route": "/",
+    "desktop": true,
+    "score": 100,
+    "fcp": 332.5556,
+    "lcp": 598.8334,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 397.1426115237024
+  },
+  {
+    "route": "/about/",
+    "desktop": true,
+    "score": 100,
+    "fcp": 300.06300000000005,
+    "lcp": 332.063,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 611.0764648564523
+  },
+  {
+    "route": "/technology/",
+    "desktop": true,
+    "score": 100,
+    "fcp": 249.95030000000003,
+    "lcp": 549.9503,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 321.3495823330906
+  },
+  {
+    "route": "/products/",
+    "desktop": true,
+    "score": 100,
+    "fcp": 255.34840000000003,
+    "lcp": 415.34839999999997,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 313.0035819166077
+  },
+  {
+    "route": "/projects/",
+    "desktop": true,
+    "score": 100,
+    "fcp": 304.4539,
+    "lcp": 370.4539,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 339.5000884170003
+  },
+  {
+    "route": "/partnerships/",
+    "desktop": true,
+    "score": 100,
+    "fcp": 247.96320000000003,
+    "lcp": 327.96320000000003,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 292.0935280005645
+  },
+  {
+    "route": "/contact/",
+    "desktop": true,
+    "score": 100,
+    "fcp": 308.015,
+    "lcp": 318.515,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 366.08222258295194
+  },
+  {
+    "route": "/privacy/",
+    "desktop": true,
+    "score": 100,
+    "fcp": 247.5439,
+    "lcp": 247.5439,
+    "cls": 0,
+    "tbt": 0,
+    "speedIndex": 324.5835511661676
+  }
+]

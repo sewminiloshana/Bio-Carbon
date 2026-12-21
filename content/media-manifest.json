@@ -1,0 +1,1247 @@
+{
+  "images": {
+    "assets/bcf-mark.png": {
+      "hash": "846beb3f3229",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 373400,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/bcf-mark-846beb3f3229-128.webp",
+          "avif": "assets/optimized/bcf-mark-846beb3f3229-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/bcf-mark-846beb3f3229-256.webp",
+          "avif": "assets/optimized/bcf-mark-846beb3f3229-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/bcf-mark-846beb3f3229-480.webp",
+          "avif": "assets/optimized/bcf-mark-846beb3f3229-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/bcf-mark-846beb3f3229-768.webp",
+          "avif": "assets/optimized/bcf-mark-846beb3f3229-768.avif"
+        },
+        {
+          "width": 1080,
+          "webp": "assets/optimized/bcf-mark-846beb3f3229-1080.webp",
+          "avif": "assets/optimized/bcf-mark-846beb3f3229-1080.avif"
+        }
+      ]
+    },
+    "assets/char.png": {
+      "hash": "ae045205112f",
+      "width": 600,
+      "height": 375,
+      "bytes": 158429,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/char-ae045205112f-128.webp",
+          "avif": "assets/optimized/char-ae045205112f-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/char-ae045205112f-256.webp",
+          "avif": "assets/optimized/char-ae045205112f-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/char-ae045205112f-480.webp",
+          "avif": "assets/optimized/char-ae045205112f-480.avif"
+        },
+        {
+          "width": 600,
+          "webp": "assets/optimized/char-ae045205112f-600.webp",
+          "avif": "assets/optimized/char-ae045205112f-600.avif"
+        }
+      ]
+    },
+    "assets/Aelian Gunawardene.jpg": {
+      "hash": "875f3ef52972",
+      "width": 1500,
+      "height": 1920,
+      "bytes": 472228,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/aelian-gunawardene-875f3ef52972-128.webp",
+          "avif": "assets/optimized/aelian-gunawardene-875f3ef52972-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/aelian-gunawardene-875f3ef52972-256.webp",
+          "avif": "assets/optimized/aelian-gunawardene-875f3ef52972-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/aelian-gunawardene-875f3ef52972-480.webp",
+          "avif": "assets/optimized/aelian-gunawardene-875f3ef52972-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/aelian-gunawardene-875f3ef52972-768.webp",
+          "avif": "assets/optimized/aelian-gunawardene-875f3ef52972-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/aelian-gunawardene-875f3ef52972-1280.webp",
+          "avif": "assets/optimized/aelian-gunawardene-875f3ef52972-1280.avif"
+        },
+        {
+          "width": 1500,
+          "webp": "assets/optimized/aelian-gunawardene-875f3ef52972-1500.webp",
+          "avif": "assets/optimized/aelian-gunawardene-875f3ef52972-1500.avif"
+        }
+      ]
+    },
+    "assets/Collaborative Recycling Plant Inspection.png": {
+      "hash": "d982e100e27a",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1936644,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-128.webp",
+          "avif": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-256.webp",
+          "avif": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-480.webp",
+          "avif": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-768.webp",
+          "avif": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-1280.webp",
+          "avif": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-1672.webp",
+          "avif": "assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-1672.avif"
+        }
+      ]
+    },
+    "assets/environmental-recommendation.png": {
+      "hash": "540c7b47e8db",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2036120,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/environmental-recommendation-540c7b47e8db-128.webp",
+          "avif": "assets/optimized/environmental-recommendation-540c7b47e8db-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/environmental-recommendation-540c7b47e8db-256.webp",
+          "avif": "assets/optimized/environmental-recommendation-540c7b47e8db-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/environmental-recommendation-540c7b47e8db-480.webp",
+          "avif": "assets/optimized/environmental-recommendation-540c7b47e8db-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/environmental-recommendation-540c7b47e8db-768.webp",
+          "avif": "assets/optimized/environmental-recommendation-540c7b47e8db-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/environmental-recommendation-540c7b47e8db-1280.webp",
+          "avif": "assets/optimized/environmental-recommendation-540c7b47e8db-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/environmental-recommendation-540c7b47e8db-1672.webp",
+          "avif": "assets/optimized/environmental-recommendation-540c7b47e8db-1672.avif"
+        }
+      ]
+    },
+    "assets/gas.png": {
+      "hash": "f92a57fc2a88",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1643434,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/gas-f92a57fc2a88-128.webp",
+          "avif": "assets/optimized/gas-f92a57fc2a88-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/gas-f92a57fc2a88-256.webp",
+          "avif": "assets/optimized/gas-f92a57fc2a88-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/gas-f92a57fc2a88-480.webp",
+          "avif": "assets/optimized/gas-f92a57fc2a88-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/gas-f92a57fc2a88-768.webp",
+          "avif": "assets/optimized/gas-f92a57fc2a88-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/gas-f92a57fc2a88-1280.webp",
+          "avif": "assets/optimized/gas-f92a57fc2a88-1280.avif"
+        },
+        {
+          "width": 1536,
+          "webp": "assets/optimized/gas-f92a57fc2a88-1536.webp",
+          "avif": "assets/optimized/gas-f92a57fc2a88-1536.avif"
+        }
+      ]
+    },
+    "assets/Kirby.jpg": {
+      "hash": "632dee781030",
+      "width": 1500,
+      "height": 1920,
+      "bytes": 320799,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/kirby-632dee781030-128.webp",
+          "avif": "assets/optimized/kirby-632dee781030-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/kirby-632dee781030-256.webp",
+          "avif": "assets/optimized/kirby-632dee781030-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/kirby-632dee781030-480.webp",
+          "avif": "assets/optimized/kirby-632dee781030-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/kirby-632dee781030-768.webp",
+          "avif": "assets/optimized/kirby-632dee781030-768.avif"
+        }
+      ]
+    },
+    "assets/leaves.png": {
+      "hash": "e3a5d54e0639",
+      "width": 151,
+      "height": 134,
+      "bytes": 52110,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/leaves-e3a5d54e0639-128.webp",
+          "avif": "assets/optimized/leaves-e3a5d54e0639-128.avif"
+        },
+        {
+          "width": 151,
+          "webp": "assets/optimized/leaves-e3a5d54e0639-151.webp",
+          "avif": "assets/optimized/leaves-e3a5d54e0639-151.avif"
+        }
+      ]
+    },
+    "assets/logo.png": {
+      "hash": "4018c7801239",
+      "width": 748,
+      "height": 328,
+      "bytes": 40583,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/logo-4018c7801239-128.webp",
+          "avif": "assets/optimized/logo-4018c7801239-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/logo-4018c7801239-256.webp",
+          "avif": "assets/optimized/logo-4018c7801239-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/logo-4018c7801239-480.webp",
+          "avif": "assets/optimized/logo-4018c7801239-480.avif"
+        },
+        {
+          "width": 748,
+          "webp": "assets/optimized/logo-4018c7801239-748.webp",
+          "avif": "assets/optimized/logo-4018c7801239-748.avif"
+        }
+      ]
+    },
+    "assets/hero.png": {
+      "hash": "c191d37500cd",
+      "width": 1938,
+      "height": 812,
+      "bytes": 2217580,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/hero-c191d37500cd-128.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/hero-c191d37500cd-256.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/hero-c191d37500cd-480.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/hero-c191d37500cd-768.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/hero-c191d37500cd-1280.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-1280.avif"
+        },
+        {
+          "width": 1920,
+          "webp": "assets/optimized/hero-c191d37500cd-1920.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-1920.avif"
+        }
+      ]
+    },
+    "assets/manju-haththotuwa.png": {
+      "hash": "a93c1232dd0c",
+      "width": 199,
+      "height": 200,
+      "bytes": 66857,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/manju-haththotuwa-a93c1232dd0c-128.webp",
+          "avif": "assets/optimized/manju-haththotuwa-a93c1232dd0c-128.avif"
+        },
+        {
+          "width": 199,
+          "webp": "assets/optimized/manju-haththotuwa-a93c1232dd0c-199.webp",
+          "avif": "assets/optimized/manju-haththotuwa-a93c1232dd0c-199.avif"
+        }
+      ]
+    },
+    "assets/oil.png": {
+      "hash": "dfcb99ede352",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1264401,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/oil-dfcb99ede352-128.webp",
+          "avif": "assets/optimized/oil-dfcb99ede352-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/oil-dfcb99ede352-256.webp",
+          "avif": "assets/optimized/oil-dfcb99ede352-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/oil-dfcb99ede352-480.webp",
+          "avif": "assets/optimized/oil-dfcb99ede352-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/oil-dfcb99ede352-768.webp",
+          "avif": "assets/optimized/oil-dfcb99ede352-768.avif"
+        },
+        {
+          "width": 1254,
+          "webp": "assets/optimized/oil-dfcb99ede352-1254.webp",
+          "avif": "assets/optimized/oil-dfcb99ede352-1254.avif"
+        }
+      ]
+    },
+    "assets/partnerships-meeting.png": {
+      "hash": "091e54d98dc2",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2179502,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/partnerships-meeting-091e54d98dc2-128.webp",
+          "avif": "assets/optimized/partnerships-meeting-091e54d98dc2-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/partnerships-meeting-091e54d98dc2-256.webp",
+          "avif": "assets/optimized/partnerships-meeting-091e54d98dc2-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/partnerships-meeting-091e54d98dc2-480.webp",
+          "avif": "assets/optimized/partnerships-meeting-091e54d98dc2-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/partnerships-meeting-091e54d98dc2-768.webp",
+          "avif": "assets/optimized/partnerships-meeting-091e54d98dc2-768.avif"
+        }
+      ]
+    },
+    "assets/process/recovered-outputs.png": {
+      "hash": "d82bc3fad0d3",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1980323,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/recovered-outputs-d82bc3fad0d3-128.webp",
+          "avif": "assets/optimized/recovered-outputs-d82bc3fad0d3-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/recovered-outputs-d82bc3fad0d3-256.webp",
+          "avif": "assets/optimized/recovered-outputs-d82bc3fad0d3-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/recovered-outputs-d82bc3fad0d3-480.webp",
+          "avif": "assets/optimized/recovered-outputs-d82bc3fad0d3-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/recovered-outputs-d82bc3fad0d3-768.webp",
+          "avif": "assets/optimized/recovered-outputs-d82bc3fad0d3-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/recovered-outputs-d82bc3fad0d3-1280.webp",
+          "avif": "assets/optimized/recovered-outputs-d82bc3fad0d3-1280.avif"
+        },
+        {
+          "width": 1448,
+          "webp": "assets/optimized/recovered-outputs-d82bc3fad0d3-1448.webp",
+          "avif": "assets/optimized/recovered-outputs-d82bc3fad0d3-1448.avif"
+        }
+      ]
+    },
+    "assets/process/resource-recovery.png": {
+      "hash": "4ac00d4329cf",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1937618,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/resource-recovery-4ac00d4329cf-128.webp",
+          "avif": "assets/optimized/resource-recovery-4ac00d4329cf-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/resource-recovery-4ac00d4329cf-256.webp",
+          "avif": "assets/optimized/resource-recovery-4ac00d4329cf-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/resource-recovery-4ac00d4329cf-480.webp",
+          "avif": "assets/optimized/resource-recovery-4ac00d4329cf-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/resource-recovery-4ac00d4329cf-768.webp",
+          "avif": "assets/optimized/resource-recovery-4ac00d4329cf-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/resource-recovery-4ac00d4329cf-1280.webp",
+          "avif": "assets/optimized/resource-recovery-4ac00d4329cf-1280.avif"
+        },
+        {
+          "width": 1448,
+          "webp": "assets/optimized/resource-recovery-4ac00d4329cf-1448.webp",
+          "avif": "assets/optimized/resource-recovery-4ac00d4329cf-1448.avif"
+        }
+      ]
+    },
+    "assets/process/shredding.png": {
+      "hash": "314c354d8525",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1935763,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/shredding-314c354d8525-128.webp",
+          "avif": "assets/optimized/shredding-314c354d8525-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/shredding-314c354d8525-256.webp",
+          "avif": "assets/optimized/shredding-314c354d8525-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/shredding-314c354d8525-480.webp",
+          "avif": "assets/optimized/shredding-314c354d8525-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/shredding-314c354d8525-768.webp",
+          "avif": "assets/optimized/shredding-314c354d8525-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/shredding-314c354d8525-1280.webp",
+          "avif": "assets/optimized/shredding-314c354d8525-1280.avif"
+        },
+        {
+          "width": 1448,
+          "webp": "assets/optimized/shredding-314c354d8525-1448.webp",
+          "avif": "assets/optimized/shredding-314c354d8525-1448.avif"
+        }
+      ]
+    },
+    "assets/process/sorting-preparation.png": {
+      "hash": "a7c0e5e15493",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1891279,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/sorting-preparation-a7c0e5e15493-128.webp",
+          "avif": "assets/optimized/sorting-preparation-a7c0e5e15493-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/sorting-preparation-a7c0e5e15493-256.webp",
+          "avif": "assets/optimized/sorting-preparation-a7c0e5e15493-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/sorting-preparation-a7c0e5e15493-480.webp",
+          "avif": "assets/optimized/sorting-preparation-a7c0e5e15493-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/sorting-preparation-a7c0e5e15493-768.webp",
+          "avif": "assets/optimized/sorting-preparation-a7c0e5e15493-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/sorting-preparation-a7c0e5e15493-1280.webp",
+          "avif": "assets/optimized/sorting-preparation-a7c0e5e15493-1280.avif"
+        },
+        {
+          "width": 1448,
+          "webp": "assets/optimized/sorting-preparation-a7c0e5e15493-1448.webp",
+          "avif": "assets/optimized/sorting-preparation-a7c0e5e15493-1448.avif"
+        }
+      ]
+    },
+    "assets/process/thermal-conversion.png": {
+      "hash": "e3e743817b7f",
+      "width": 1447,
+      "height": 1087,
+      "bytes": 1662773,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/thermal-conversion-e3e743817b7f-128.webp",
+          "avif": "assets/optimized/thermal-conversion-e3e743817b7f-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/thermal-conversion-e3e743817b7f-256.webp",
+          "avif": "assets/optimized/thermal-conversion-e3e743817b7f-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/thermal-conversion-e3e743817b7f-480.webp",
+          "avif": "assets/optimized/thermal-conversion-e3e743817b7f-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/thermal-conversion-e3e743817b7f-768.webp",
+          "avif": "assets/optimized/thermal-conversion-e3e743817b7f-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/thermal-conversion-e3e743817b7f-1280.webp",
+          "avif": "assets/optimized/thermal-conversion-e3e743817b7f-1280.avif"
+        },
+        {
+          "width": 1447,
+          "webp": "assets/optimized/thermal-conversion-e3e743817b7f-1447.webp",
+          "avif": "assets/optimized/thermal-conversion-e3e743817b7f-1447.avif"
+        }
+      ]
+    },
+    "assets/process/waste-input.png": {
+      "hash": "5c1a03d569e8",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 2180762,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/waste-input-5c1a03d569e8-128.webp",
+          "avif": "assets/optimized/waste-input-5c1a03d569e8-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/waste-input-5c1a03d569e8-256.webp",
+          "avif": "assets/optimized/waste-input-5c1a03d569e8-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/waste-input-5c1a03d569e8-480.webp",
+          "avif": "assets/optimized/waste-input-5c1a03d569e8-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/waste-input-5c1a03d569e8-768.webp",
+          "avif": "assets/optimized/waste-input-5c1a03d569e8-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/waste-input-5c1a03d569e8-1280.webp",
+          "avif": "assets/optimized/waste-input-5c1a03d569e8-1280.avif"
+        },
+        {
+          "width": 1448,
+          "webp": "assets/optimized/waste-input-5c1a03d569e8-1448.webp",
+          "avif": "assets/optimized/waste-input-5c1a03d569e8-1448.avif"
+        }
+      ]
+    },
+    "assets/products-hero-scene.png": {
+      "hash": "10d4cb810482",
+      "width": 1860,
+      "height": 845,
+      "bytes": 1912267,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/products-hero-scene-10d4cb810482-128.webp",
+          "avif": "assets/optimized/products-hero-scene-10d4cb810482-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/products-hero-scene-10d4cb810482-256.webp",
+          "avif": "assets/optimized/products-hero-scene-10d4cb810482-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/products-hero-scene-10d4cb810482-480.webp",
+          "avif": "assets/optimized/products-hero-scene-10d4cb810482-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/products-hero-scene-10d4cb810482-768.webp",
+          "avif": "assets/optimized/products-hero-scene-10d4cb810482-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/products-hero-scene-10d4cb810482-1280.webp",
+          "avif": "assets/optimized/products-hero-scene-10d4cb810482-1280.avif"
+        },
+        {
+          "width": 1860,
+          "webp": "assets/optimized/products-hero-scene-10d4cb810482-1860.webp",
+          "avif": "assets/optimized/products-hero-scene-10d4cb810482-1860.avif"
+        }
+      ]
+    },
+    "assets/project.png": {
+      "hash": "8b4eb11a17fe",
+      "width": 1915,
+      "height": 821,
+      "bytes": 2752561,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/project-8b4eb11a17fe-128.webp",
+          "avif": "assets/optimized/project-8b4eb11a17fe-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/project-8b4eb11a17fe-256.webp",
+          "avif": "assets/optimized/project-8b4eb11a17fe-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/project-8b4eb11a17fe-480.webp",
+          "avif": "assets/optimized/project-8b4eb11a17fe-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/project-8b4eb11a17fe-768.webp",
+          "avif": "assets/optimized/project-8b4eb11a17fe-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/project-8b4eb11a17fe-1280.webp",
+          "avif": "assets/optimized/project-8b4eb11a17fe-1280.avif"
+        },
+        {
+          "width": 1915,
+          "webp": "assets/optimized/project-8b4eb11a17fe-1915.webp",
+          "avif": "assets/optimized/project-8b4eb11a17fe-1915.avif"
+        }
+      ]
+    },
+    "assets/Pyrolysis Outputs Product Still Life.png": {
+      "hash": "d82bc3fad0d3",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1980323,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-128.webp",
+          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-256.webp",
+          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-480.webp",
+          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-768.webp",
+          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-1280.webp",
+          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-1280.avif"
+        },
+        {
+          "width": 1448,
+          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-1448.webp",
+          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-1448.avif"
+        }
+      ]
+    },
+    "assets/Sunlit charcoal office phone still life.png": {
+      "hash": "441bafe5551e",
+      "width": 2172,
+      "height": 724,
+      "bytes": 1688292,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-128.webp",
+          "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-256.webp",
+          "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-480.webp",
+          "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-768.webp",
+          "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-1280.webp",
+          "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-1280.avif"
+        },
+        {
+          "width": 1920,
+          "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-1920.webp",
+          "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-1920.avif"
+        }
+      ]
+    },
+    "assets/Richard Gunawardene.jpg": {
+      "hash": "8a54faf45d05",
+      "width": 1500,
+      "height": 1920,
+      "bytes": 330134,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-128.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-256.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-480.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-768.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-1280.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-1280.avif"
+        },
+        {
+          "width": 1500,
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-1500.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-1500.avif"
+        }
+      ]
+    },
+    "assets/Sunlit customer service desk call.png": {
+      "hash": "f3709fa74a0b",
+      "width": 2061,
+      "height": 763,
+      "bytes": 1924870,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-128.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-256.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-480.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-768.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1280.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1280.avif"
+        },
+        {
+          "width": 1920,
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1920.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1920.avif"
+        }
+      ]
+    },
+    "assets/technology-condensation.png": {
+      "hash": "0c3d04da7890",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2549795,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/technology-condensation-0c3d04da7890-128.webp",
+          "avif": "assets/optimized/technology-condensation-0c3d04da7890-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/technology-condensation-0c3d04da7890-256.webp",
+          "avif": "assets/optimized/technology-condensation-0c3d04da7890-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/technology-condensation-0c3d04da7890-480.webp",
+          "avif": "assets/optimized/technology-condensation-0c3d04da7890-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/technology-condensation-0c3d04da7890-768.webp",
+          "avif": "assets/optimized/technology-condensation-0c3d04da7890-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/technology-condensation-0c3d04da7890-1280.webp",
+          "avif": "assets/optimized/technology-condensation-0c3d04da7890-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/technology-condensation-0c3d04da7890-1672.webp",
+          "avif": "assets/optimized/technology-condensation-0c3d04da7890-1672.avif"
+        }
+      ]
+    },
+    "assets/technology-feed-and-heat.png": {
+      "hash": "2dc3c7fb94f6",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2717290,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-128.webp",
+          "avif": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-256.webp",
+          "avif": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-480.webp",
+          "avif": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-768.webp",
+          "avif": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-1280.webp",
+          "avif": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-1672.webp",
+          "avif": "assets/optimized/technology-feed-and-heat-2dc3c7fb94f6-1672.avif"
+        }
+      ]
+    },
+    "assets/technology-feedstock-banner.png": {
+      "hash": "c5988f79f520",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2371547,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/technology-feedstock-banner-c5988f79f520-128.webp",
+          "avif": "assets/optimized/technology-feedstock-banner-c5988f79f520-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/technology-feedstock-banner-c5988f79f520-256.webp",
+          "avif": "assets/optimized/technology-feedstock-banner-c5988f79f520-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/technology-feedstock-banner-c5988f79f520-480.webp",
+          "avif": "assets/optimized/technology-feedstock-banner-c5988f79f520-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/technology-feedstock-banner-c5988f79f520-768.webp",
+          "avif": "assets/optimized/technology-feedstock-banner-c5988f79f520-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/technology-feedstock-banner-c5988f79f520-1280.webp",
+          "avif": "assets/optimized/technology-feedstock-banner-c5988f79f520-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/technology-feedstock-banner-c5988f79f520-1672.webp",
+          "avif": "assets/optimized/technology-feedstock-banner-c5988f79f520-1672.avif"
+        }
+      ]
+    },
+    "assets/technology-feedstock.png": {
+      "hash": "90af1c3ac981",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2495401,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/technology-feedstock-90af1c3ac981-128.webp",
+          "avif": "assets/optimized/technology-feedstock-90af1c3ac981-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/technology-feedstock-90af1c3ac981-256.webp",
+          "avif": "assets/optimized/technology-feedstock-90af1c3ac981-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/technology-feedstock-90af1c3ac981-480.webp",
+          "avif": "assets/optimized/technology-feedstock-90af1c3ac981-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/technology-feedstock-90af1c3ac981-768.webp",
+          "avif": "assets/optimized/technology-feedstock-90af1c3ac981-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/technology-feedstock-90af1c3ac981-1280.webp",
+          "avif": "assets/optimized/technology-feedstock-90af1c3ac981-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/technology-feedstock-90af1c3ac981-1672.webp",
+          "avif": "assets/optimized/technology-feedstock-90af1c3ac981-1672.avif"
+        }
+      ]
+    },
+    "assets/technology-outputs.png": {
+      "hash": "ee2c6c768844",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1975878,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/technology-outputs-ee2c6c768844-128.webp",
+          "avif": "assets/optimized/technology-outputs-ee2c6c768844-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/technology-outputs-ee2c6c768844-256.webp",
+          "avif": "assets/optimized/technology-outputs-ee2c6c768844-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/technology-outputs-ee2c6c768844-480.webp",
+          "avif": "assets/optimized/technology-outputs-ee2c6c768844-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/technology-outputs-ee2c6c768844-768.webp",
+          "avif": "assets/optimized/technology-outputs-ee2c6c768844-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/technology-outputs-ee2c6c768844-1280.webp",
+          "avif": "assets/optimized/technology-outputs-ee2c6c768844-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/technology-outputs-ee2c6c768844-1672.webp",
+          "avif": "assets/optimized/technology-outputs-ee2c6c768844-1672.avif"
+        }
+      ]
+    },
+    "assets/technology-reactor.png": {
+      "hash": "48d886934c13",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2503450,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/technology-reactor-48d886934c13-128.webp",
+          "avif": "assets/optimized/technology-reactor-48d886934c13-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/technology-reactor-48d886934c13-256.webp",
+          "avif": "assets/optimized/technology-reactor-48d886934c13-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/technology-reactor-48d886934c13-480.webp",
+          "avif": "assets/optimized/technology-reactor-48d886934c13-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/technology-reactor-48d886934c13-768.webp",
+          "avif": "assets/optimized/technology-reactor-48d886934c13-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/technology-reactor-48d886934c13-1280.webp",
+          "avif": "assets/optimized/technology-reactor-48d886934c13-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/technology-reactor-48d886934c13-1672.webp",
+          "avif": "assets/optimized/technology-reactor-48d886934c13-1672.avif"
+        }
+      ]
+    },
+    "assets/technology.png": {
+      "hash": "6ed75b85792a",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2876710,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/technology-6ed75b85792a-128.webp",
+          "avif": "assets/optimized/technology-6ed75b85792a-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/technology-6ed75b85792a-256.webp",
+          "avif": "assets/optimized/technology-6ed75b85792a-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/technology-6ed75b85792a-480.webp",
+          "avif": "assets/optimized/technology-6ed75b85792a-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/technology-6ed75b85792a-768.webp",
+          "avif": "assets/optimized/technology-6ed75b85792a-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/technology-6ed75b85792a-1280.webp",
+          "avif": "assets/optimized/technology-6ed75b85792a-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/technology-6ed75b85792a-1672.webp",
+          "avif": "assets/optimized/technology-6ed75b85792a-1672.avif"
+        }
+      ]
+    }
+  },
+  "videos": {
+    "assets/BCF_Lanka_industrial_video_creation_20261026124317.mp4": {
+      "hash": "cd7f1057a36c",
+      "width": 1280,
+      "height": 720,
+      "duration": 8,
+      "bytes": 3730758,
+      "variants": [
+        {
+          "height": 360,
+          "src": "assets/optimized/bcf-lanka-industrial-video-creation-20261026124317-cd7f1057a36c-360.mp4",
+          "bytes": 694715
+        },
+        {
+          "height": 480,
+          "src": "assets/optimized/bcf-lanka-industrial-video-creation-20261026124317-cd7f1057a36c-480.mp4",
+          "bytes": 966532
+        },
+        {
+          "height": 720,
+          "src": "assets/optimized/bcf-lanka-industrial-video-creation-20261026124317-cd7f1057a36c-720.mp4",
+          "bytes": 1681620
+        }
+      ]
+    },
+    "assets/Carbon_char_product_video_20261026121942.mp4": {
+      "hash": "920182177bdf",
+      "width": 1280,
+      "height": 720,
+      "duration": 8,
+      "bytes": 2733959,
+      "variants": [
+        {
+          "height": 360,
+          "src": "assets/optimized/carbon-char-product-video-20261026121942-920182177bdf-360.mp4",
+          "bytes": 460780
+        },
+        {
+          "height": 480,
+          "src": "assets/optimized/carbon-char-product-video-20261026121942-920182177bdf-480.mp4",
+          "bytes": 651170
+        },
+        {
+          "height": 720,
+          "src": "assets/optimized/carbon-char-product-video-20261026121942-920182177bdf-720.mp4",
+          "bytes": 1176660
+        }
+      ]
+    },
+    "assets/Create-a-SINGLE-15-second-premium-indust.mp4": {
+      "hash": "911416c30638",
+      "width": 832,
+      "height": 480,
+      "duration": 49.25,
+      "bytes": 5220097,
+      "variants": [
+        {
+          "height": 360,
+          "src": "assets/optimized/create-a-single-15-second-premium-indust-911416c30638-360.mp4",
+          "bytes": 3294677
+        },
+        {
+          "height": 480,
+          "src": "assets/optimized/create-a-single-15-second-premium-indust-911416c30638-480.mp4",
+          "bytes": 5030950
+        }
+      ]
+    },
+    "assets/Drone_video_of_industrial_facility_20261026152526.mp4": {
+      "hash": "b94e40b963ce",
+      "width": 1280,
+      "height": 720,
+      "duration": 8,
+      "bytes": 5986351,
+      "variants": [
+        {
+          "height": 360,
+          "src": "assets/optimized/drone-video-of-industrial-facility-20261026152526-b94e40b963ce-360.mp4",
+          "bytes": 736397
+        },
+        {
+          "height": 480,
+          "src": "assets/optimized/drone-video-of-industrial-facility-20261026152526-b94e40b963ce-480.mp4",
+          "bytes": 1070337
+        },
+        {
+          "height": 720,
+          "src": "assets/optimized/drone-video-of-industrial-facility-20261026152526-b94e40b963ce-720.mp4",
+          "bytes": 2036444
+        }
+      ]
+    },
+    "assets/Rotating_glass_flask_animation_20261026124826.mp4": {
+      "hash": "32cb4506993a",
+      "width": 1280,
+      "height": 720,
+      "duration": 8,
+      "bytes": 1173792,
+      "variants": [
+        {
+          "height": 360,
+          "src": "assets/optimized/rotating-glass-flask-animation-20261026124826-32cb4506993a-360.mp4",
+          "bytes": 189253
+        },
+        {
+          "height": 480,
+          "src": "assets/optimized/rotating-glass-flask-animation-20261026124826-32cb4506993a-480.mp4",
+          "bytes": 246749
+        },
+        {
+          "height": 720,
+          "src": "assets/optimized/rotating-glass-flask-animation-20261026124826-32cb4506993a-720.mp4",
+          "bytes": 464501
+        }
+      ]
+    }
+  }
+}

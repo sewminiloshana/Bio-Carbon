@@ -25,6 +25,7 @@
    transition = panels[index].animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 420, easing: 'cubic-bezier(.22,.61,.36,1)' });
   }
   panels.forEach((panel, i) => panel.querySelectorAll('video').forEach(video => {
+   if (window.BCFMedia) { window.BCFMedia.setActive(video, i === index && !motion.matches); return; }
    if (i === index && !motion.matches) { video.muted = true; video.play().catch(() => {}); }
    else video.pause();
   }));

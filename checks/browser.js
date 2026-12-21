@@ -41,8 +41,8 @@ button.addEventListener('click', async () => {
     const active = doc.querySelector('#navigation [aria-current="page"]');
     const activePath = active ? new URL(active.href).pathname.replace(/\/$/, '') || '/' : '';
     assert(['/privacy', '/contact'].includes(route) ? !active : activePath === route, `${route}: active navigation`);
-    const sheets = [...doc.styleSheets].filter(sheet => /\/(styles|inner)\.css$/.test(sheet.href || ''));
-    assert(sheets.length === 2 && sheets.every(sheet => sheet.cssRules.length > 0), `${route}: both stylesheets loaded and parsed`);
+    const sheets = [...doc.styleSheets].filter(sheet => /\/optimized\/site(?:-home)?-[a-f0-9]+\.css$/.test(sheet.href || ''));
+    assert(sheets.length === 1 && sheets.every(sheet => sheet.cssRules.length > 0), `${route}: bundled styles loaded and parsed`);
     assert(frame.contentWindow.getComputedStyle(doc.body).fontFamily.includes('Arial'), `${route}: approved body font`);
     assert(frame.contentWindow.getComputedStyle(doc.querySelector('.header')).display === 'flex', `${route}: header layout`);
     for (const img of doc.images) {

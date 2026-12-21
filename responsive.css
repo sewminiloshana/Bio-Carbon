@@ -231,7 +231,7 @@ body.page-contact main>.contact-hero{width:100%;max-width:100%;min-width:0}
 /* Scoped media framing; photographic banners retain their existing cover fit. */
 .home-page .live-project-banner .project-banner-slide>img{object-position:68% 30%}
 .page-technology .tech-hero-image{object-position:72% 50%}
-.home-page .technology-step:last-child img{object-fit:contain;object-position:center;background:#fff}
+.home-page .technology-step img[src*="technology-outputs"]{object-fit:cover;object-position:50% 50%;background:#fff}
 .page-products .product-showcase::after{background:linear-gradient(90deg,#f1f8faf5 0%,#f1f8fae8 30%,#f1f8fa7a 42%,#f1f8fa00 55%)}
 .product-resources .resource-visual>.resource-char-video{object-fit:cover;object-position:center;background:#fff}
 .page-products .bottom-page-banner .home-contact-image{object-fit:contain;object-position:right center;background:#f8faf7}

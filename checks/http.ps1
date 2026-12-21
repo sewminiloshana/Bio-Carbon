@@ -16,7 +16,7 @@ foreach($slug in $slugs){
    $response=Invoke-WebRequest $asset.AbsoluteUri -UseBasicParsing
    if($response.StatusCode -ne 200){throw "Asset failed: $asset"}
    $extension=[System.IO.Path]::GetExtension($asset.AbsolutePath)
-   $expected=switch($extension){'.css'{'text/css'} '.js'{'text/javascript'} '.png'{'image/png'} '.jpg'{'image/jpeg'} '.jpeg'{'image/jpeg'} '.webp'{'image/webp'} '.svg'{'image/svg+xml'} '.mp4'{'video/mp4'} default{throw "Unexpected resource: $asset"}}
+   $expected=switch($extension){'.css'{'text/css'} '.js'{'text/javascript'} '.png'{'image/png'} '.jpg'{'image/jpeg'} '.jpeg'{'image/jpeg'} '.webp'{'image/webp'} '.avif'{'image/avif'} '.svg'{'image/svg+xml'} '.mp4'{'video/mp4'} default{throw "Unexpected resource: $asset"}}
    if(-not $response.Headers['Content-Type'].StartsWith($expected)){throw "Wrong MIME for $asset : $($response.Headers['Content-Type'])"}
    if($extension -eq '.css'){
     foreach($background in [regex]::Matches($response.Content,'url\([''"]?([^''")]+)')){

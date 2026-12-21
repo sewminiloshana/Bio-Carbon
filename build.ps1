@@ -48,6 +48,19 @@ foreach($route in $routes){
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="$description"><meta name="theme-color" content="#003f34"><meta property="og:type" content="website"><meta property="og:title" content="$title"><meta property="og:description" content="$description"><title>$title</title><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/inner.css"><link rel="stylesheet" href="/redesign.css"><script src="/script.js" defer></script></head><body class="$pageClass">$header<main id="main-content">$body</main>$footer</body></html>
 "@
  $html=$html.Replace('</head>',$processAssets+'<link rel="stylesheet" href="/responsive.css"></head>')
+ # Build fingerprinted delivery bundles and responsive media from the committed
+ # manifest. Encoding is an explicit maintenance task, never a page request.
+ $mediaTemp=[System.IO.Path]::GetTempFileName()
+ try {
+  [System.IO.File]::WriteAllText($mediaTemp,$html,$utf8)
+  $node=(Get-Command node -ErrorAction SilentlyContinue).Source
+  if(-not $node){$node='C:\Program Files\nodejs\node.exe'}
+  $mediaArgs=@((Join-Path $root 'tools/build-media.cjs'),$mediaTemp,$route.file)
+  if($Check){$mediaArgs+='--check'}
+  & $node @mediaArgs
+  if($LASTEXITCODE -ne 0){throw 'Media delivery build failed.'}
+  $html=[System.IO.File]::ReadAllText($mediaTemp)
+ } finally {Remove-Item -LiteralPath $mediaTemp -Force}
  # Resolve from the document, not the drive/domain root. This supports both
  # direct file previews and deployment under a directory prefix.
  $prefix=if($route.slug){'../'}else{'./'}
@@ -64,4 +77,16 @@ foreach($route in $routes){
  if($Check){if(-not(Test-Path -LiteralPath $target) -or [System.IO.File]::ReadAllText($target) -cne $html){throw "Generated page is stale: $target"}}
  else{[System.IO.Directory]::CreateDirectory([System.IO.Path]::GetDirectoryName($target)) | Out-Null;[System.IO.File]::WriteAllText($target,$html,$utf8)}
 }
-Write-Output "PASS: $($routes.Count) pages $(if($Check){'match their sources'}else{'built successfully'})."
+$errorTemp=[System.IO.Path]::GetTempFileName()
+try {
+ [System.IO.File]::WriteAllText($errorTemp,(Read-Source 'pages/404.html'),$utf8)
+ $errorArgs=@((Join-Path $root 'tools/build-media.cjs'),$errorTemp,'404')
+ if($Check){$errorArgs+='--check'}
+ & $node @errorArgs
+ if($LASTEXITCODE -ne 0){throw '404 media build failed.'}
+ $errorHtml=[System.IO.File]::ReadAllText($errorTemp)
+ $errorTarget=Join-Path $root '404.html'
+ if($Check){if([System.IO.File]::ReadAllText($errorTarget) -cne $errorHtml){throw 'Generated 404 page is stale.'}}
+ else{[System.IO.File]::WriteAllText($errorTarget,$errorHtml,$utf8)}
+} finally {Remove-Item -LiteralPath $errorTemp -Force}
+Write-Output "PASS: $($routes.Count) pages + 404 $(if($Check){'match their sources'}else{'built successfully'})."
