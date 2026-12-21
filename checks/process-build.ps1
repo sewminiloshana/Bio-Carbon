@@ -41,17 +41,24 @@ foreach($case in @('disabled','four-stages','paraphrase','wrong-order','wrong-ha
 }
 Write-Output 'All source-gate tests passed with synthetic data only; no original-company verification is implied.'
 
-# Verify the current, explicitly illustrative six-state interaction separately
+# Verify the current, explicitly illustrative interaction separately
 # from the unverified original-source content gate.
 Remove-Item -LiteralPath (Join-Path $fixtureRoot 'content/original-process.json') -ErrorAction SilentlyContinue
 $interaction=Get-Content (Join-Path $projectRoot 'content/process-interaction.json') -Raw | ConvertFrom-Json
+$interactionAssets=@($interaction.video)+@($interaction.stages|ForEach-Object {$_.images})
+foreach($asset in $interactionAssets){
+ if(-not $asset){continue}
+ $fixtureAsset=Join-Path $fixtureRoot $asset
+ [System.IO.Directory]::CreateDirectory([System.IO.Path]::GetDirectoryName($fixtureAsset))|Out-Null
+ [System.IO.File]::Copy((Join-Path $projectRoot $asset),$fixtureAsset,$true)
+}
 [System.IO.File]::WriteAllText((Join-Path $fixtureRoot 'content/process-interaction.json'),($interaction|ConvertTo-Json -Depth 10),$utf8)
 $markup=Get-VerifiedCircularProcess -ProjectRoot $fixtureRoot
 foreach($expected in @('OUR TRANSFORMATION PROCESS','See How Waste Becomes Value','Waste Input','Sorting \u0026 Preparation','Shredding','Thermal Conversion','Resource Recovery','Valuable Outputs','assets/process/waste-input.png','assets/process/sorting-preparation.png','assets/process/resource-recovery.png')){if(-not $markup.Contains($expected)){throw "Illustrative interaction missing $expected"}}
-Write-Output 'PASS: six illustrative states, exact requested section text and supplied local process photos.'
-foreach($case in @('five-states','missing-visual-brief','missing-image')){
+Write-Output 'PASS: configured illustrative states, exact section text and supplied local process media.'
+foreach($case in @('one-state','missing-visual-brief','missing-image','missing-video')){
  $interaction=Get-Content (Join-Path $projectRoot 'content/process-interaction.json') -Raw | ConvertFrom-Json
- switch($case){'five-states'{$interaction.stages=@($interaction.stages[0..4])};'missing-visual-brief'{$interaction.stages[0].visualBrief=''};'missing-image'{$interaction.stages[3].images=@('assets/missing.png')}}
+ switch($case){'one-state'{$interaction.stages=@($interaction.stages[0])};'missing-visual-brief'{$interaction.stages[0].visualBrief=''};'missing-image'{$interaction.stages[3].images=@('assets/missing.png')};'missing-video'{$interaction.video='assets/missing-video.mp4'}}
  [System.IO.File]::WriteAllText((Join-Path $fixtureRoot 'content/process-interaction.json'),($interaction|ConvertTo-Json -Depth 10),$utf8)
  $rejected=$false;try{$null=Get-VerifiedCircularProcess -ProjectRoot $fixtureRoot}catch{$rejected=$true}
  if(-not $rejected){throw "Illustrative configuration accepted invalid case $case"}

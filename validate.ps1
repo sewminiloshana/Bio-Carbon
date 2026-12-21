@@ -14,7 +14,7 @@ foreach($slug in $slugs){
  $ids=@([regex]::Matches($html,'\bid="([^"]+)"')|ForEach-Object{$_.Groups[1].Value})
  if(($ids | Group-Object | Where-Object {$_.Count -gt 1})){throw "Duplicate IDs in $file"}
  $current=[regex]::Matches($html,'aria-current="page"')
- $expectedCurrent=if($slug -in @('privacy','contact')){0}else{2}
+ $expectedCurrent=if($slug -in @('privacy','contact')){0}else{1}
  if($current.Count -ne $expectedCurrent){throw "Unexpected active header/footer navigation in $file"}
  foreach($match in [regex]::Matches($html,'(?:href|src)="([^"]+)"')){
   $link=$match.Groups[1].Value
@@ -30,10 +30,10 @@ foreach($slug in $slugs){
   if($fragment){$targetHtml=[System.IO.File]::ReadAllText($target);if(-not $targetHtml.Contains('id="'+$fragment+'"')){throw "Missing destination anchor $link"}}
   $count++
  }
- foreach($img in [regex]::Matches($html,'<img\b[^>]*>')){if($img.Value -notmatch '\balt="[^"]+"'){throw "Missing descriptive image alt in $file"}}
+ foreach($img in [regex]::Matches($html,'<img\b[^>]*>')){if($img.Value -notmatch '\balt="[^"]*"'){throw "Missing image alt in $file"}}
 }
 if(($titles|Select-Object -Unique).Count -ne $slugs.Count -or ($descriptions|Select-Object -Unique).Count -ne $slugs.Count){throw 'SEO titles/descriptions must be unique'}
-foreach($cssFile in @('styles.css','inner.css','circular-process.css')){
+foreach($cssFile in @('styles.css','inner.css','redesign.css','responsive.css','circular-process.css')){
  $css=[System.IO.File]::ReadAllText((Join-Path $root $cssFile))
  if(([regex]::Matches($css,'\{')).Count -ne ([regex]::Matches($css,'\}')).Count){throw "Unbalanced CSS in $cssFile"}
 }

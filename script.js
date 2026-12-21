@@ -74,17 +74,25 @@ if (window.location.protocol === 'file:') {
 const menu = document.querySelector('.menu');
 const navigation = document.querySelector('#navigation');
 if (menu && navigation) {
- const closeMenu = () => { navigation.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); };
+ const compactNavigation = window.matchMedia('(max-width: 1024px)');
+ const setMenu = expanded => {
+  navigation.classList.toggle('open', expanded);
+  menu.setAttribute('aria-expanded', String(expanded));
+  navigation.inert = compactNavigation.matches && !expanded;
+  if (compactNavigation.matches) navigation.setAttribute('aria-hidden', String(!expanded));
+  else navigation.removeAttribute('aria-hidden');
+ };
+ const closeMenu = () => setMenu(false);
  menu.addEventListener('click', () => {
   const expanded = menu.getAttribute('aria-expanded') !== 'true';
-  menu.setAttribute('aria-expanded', String(expanded));
-  navigation.classList.toggle('open', expanded);
+  setMenu(expanded);
  });
  navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
  document.addEventListener('keydown', event => { if (event.key === 'Escape' && navigation.classList.contains('open')) { closeMenu(); menu.focus(); } });
  document.addEventListener('click', event => { if (!event.target.closest('.header')) closeMenu(); });
- window.matchMedia('(min-width: 761px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
+ compactNavigation.addEventListener('change', closeMenu);
  window.addEventListener('pageshow', closeMenu);
+ closeMenu();
 }
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();

@@ -10,13 +10,13 @@ foreach($slug in $slugs){
   if($page.StatusCode -ne 200 -or $page.Headers['Content-Type'] -notmatch '^text/html'){throw "Bad document $url"}
   $document=$page.BaseResponse.ResponseUri
   if($slug -and -not $document.AbsolutePath.EndsWith('/')){throw "Missing directory redirect $url"}
-  foreach($match in [regex]::Matches($page.Content,'<(?:link|script|img)\b[^>]*\b(?:src|href)="([^"]+)"')){
+  foreach($match in [regex]::Matches($page.Content,'<(?:link|script|img|video)\b[^>]*\b(?:src|href)="([^"]+)"')){
    $asset=[System.Uri]::new($document,$match.Groups[1].Value)
    if($seen.ContainsKey($asset.AbsoluteUri)){continue}
    $response=Invoke-WebRequest $asset.AbsoluteUri -UseBasicParsing
    if($response.StatusCode -ne 200){throw "Asset failed: $asset"}
    $extension=[System.IO.Path]::GetExtension($asset.AbsolutePath)
-   $expected=switch($extension){'.css'{'text/css'} '.js'{'text/javascript'} '.png'{'image/png'} '.svg'{'image/svg+xml'} default{throw "Unexpected resource: $asset"}}
+   $expected=switch($extension){'.css'{'text/css'} '.js'{'text/javascript'} '.png'{'image/png'} '.jpg'{'image/jpeg'} '.jpeg'{'image/jpeg'} '.webp'{'image/webp'} '.svg'{'image/svg+xml'} '.mp4'{'video/mp4'} default{throw "Unexpected resource: $asset"}}
    if(-not $response.Headers['Content-Type'].StartsWith($expected)){throw "Wrong MIME for $asset : $($response.Headers['Content-Type'])"}
    if($extension -eq '.css'){
     foreach($background in [regex]::Matches($response.Content,'url\([''"]?([^''")]+)')){

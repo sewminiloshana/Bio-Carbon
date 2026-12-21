@@ -1,0 +1,7862 @@
+{
+  "phase": "after",
+  "origin": "http://localhost:4173",
+  "widths": [
+    320,
+    360,
+    375,
+    390,
+    414,
+    430,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "results": [
+    {
+      "route": "/",
+      "width": 320,
+      "documentWidth": 305,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 305,
+          "h": 1227
+        },
+        {
+          "element": "section#about.section",
+          "x": 20,
+          "y": 1263,
+          "w": 265,
+          "h": 846
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 2144,
+          "w": 305,
+          "h": 691
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 12,
+          "y": 2857,
+          "w": 281,
+          "h": 2434
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 20,
+          "y": 5327,
+          "w": 265,
+          "h": 1520
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 6884,
+          "w": 305,
+          "h": 490
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 7410,
+          "w": 305,
+          "h": 470
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 7916,
+          "w": 305,
+          "h": 563
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "documentWidth": 305,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 305,
+          "h": 496
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 610,
+          "w": 305,
+          "h": 743
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 1387,
+          "w": 305,
+          "h": 1103
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 2524,
+          "w": 305,
+          "h": 966
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 3524,
+          "w": 305,
+          "h": 377
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/technology/",
+      "width": 320,
+      "documentWidth": 305,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 305,
+          "h": 782
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 20,
+          "y": 898,
+          "w": 265,
+          "h": 3608
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 20,
+          "y": 4542,
+          "w": 265,
+          "h": 1414
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 5998,
+          "w": 305,
+          "h": 1816
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 7848,
+          "w": 305,
+          "h": 471
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/products/",
+      "width": 320,
+      "documentWidth": 305,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 305,
+          "h": 630
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 20,
+          "y": 746,
+          "w": 265,
+          "h": 1243
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 2025,
+          "w": 305,
+          "h": 530
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2585,
+          "w": 305,
+          "h": 503
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/projects/",
+      "width": 320,
+      "documentWidth": 305,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 305,
+          "h": 603
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 20,
+          "y": 719,
+          "w": 265,
+          "h": 1221
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1976,
+          "w": 305,
+          "h": 957
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 20,
+          "y": 2969,
+          "w": 265,
+          "h": 1258
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 4263,
+          "w": 305,
+          "h": 471
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/partnerships/",
+      "width": 320,
+      "documentWidth": 305,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 80,
+          "w": 305,
+          "h": 658
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 20,
+          "y": 774,
+          "w": 265,
+          "h": 1941
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 2751,
+          "w": 305,
+          "h": 645
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/contact/",
+      "width": 320,
+      "documentWidth": 305,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 80,
+          "w": 305,
+          "h": 468
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 20,
+          "y": 584,
+          "w": 265,
+          "h": 1812
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2432,
+          "w": 305,
+          "h": 438
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/privacy/",
+      "width": 320,
+      "documentWidth": 305,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 80,
+          "w": 305,
+          "h": 303
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 20,
+          "y": 419,
+          "w": 265,
+          "h": 2492
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2946,
+          "w": 305,
+          "h": 378
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/404.html",
+      "width": 320,
+      "documentWidth": 320,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 360,
+      "documentWidth": 345,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 345,
+          "h": 1057
+        },
+        {
+          "element": "section#about.section",
+          "x": 20,
+          "y": 1093,
+          "w": 305,
+          "h": 757
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1886,
+          "w": 345,
+          "h": 646
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 12,
+          "y": 2554,
+          "w": 321,
+          "h": 2127
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 20,
+          "y": 4716,
+          "w": 305,
+          "h": 1600
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 6353,
+          "w": 345,
+          "h": 490
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 6879,
+          "w": 345,
+          "h": 426
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 7341,
+          "w": 345,
+          "h": 505
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 360,
+      "documentWidth": 345,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 345,
+          "h": 496
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 610,
+          "w": 345,
+          "h": 632
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 1276,
+          "w": 345,
+          "h": 975
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 2284,
+          "w": 345,
+          "h": 869
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 3187,
+          "w": 345,
+          "h": 319
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/technology/",
+      "width": 360,
+      "documentWidth": 345,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 345,
+          "h": 719
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 20,
+          "y": 835,
+          "w": 305,
+          "h": 3252
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 20,
+          "y": 4123,
+          "w": 305,
+          "h": 1331
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 5496,
+          "w": 345,
+          "h": 1684
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 7215,
+          "w": 345,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/products/",
+      "width": 360,
+      "documentWidth": 345,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 345,
+          "h": 603
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 20,
+          "y": 719,
+          "w": 305,
+          "h": 1240
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1996,
+          "w": 345,
+          "h": 468
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2494,
+          "w": 345,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/projects/",
+      "width": 360,
+      "documentWidth": 345,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 345,
+          "h": 577
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 20,
+          "y": 693,
+          "w": 305,
+          "h": 1119
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1848,
+          "w": 345,
+          "h": 905
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 20,
+          "y": 2788,
+          "w": 305,
+          "h": 1127
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 3951,
+          "w": 345,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/partnerships/",
+      "width": 360,
+      "documentWidth": 345,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 80,
+          "w": 345,
+          "h": 543
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 20,
+          "y": 659,
+          "w": 305,
+          "h": 1773
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 2468,
+          "w": 345,
+          "h": 645
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/contact/",
+      "width": 360,
+      "documentWidth": 345,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 80,
+          "w": 345,
+          "h": 441
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 20,
+          "y": 557,
+          "w": 305,
+          "h": 1702
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2295,
+          "w": 345,
+          "h": 438
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/privacy/",
+      "width": 360,
+      "documentWidth": 345,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 80,
+          "w": 345,
+          "h": 276
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 20,
+          "y": 392,
+          "w": 305,
+          "h": 2206
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2635,
+          "w": 345,
+          "h": 378
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/404.html",
+      "width": 360,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 375,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 1031
+        },
+        {
+          "element": "section#about.section",
+          "x": 21,
+          "y": 1067,
+          "w": 319,
+          "h": 704
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1807,
+          "w": 360,
+          "h": 651
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 12,
+          "y": 2480,
+          "w": 336,
+          "h": 2040
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 21,
+          "y": 4555,
+          "w": 319,
+          "h": 1575
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 6167,
+          "w": 360,
+          "h": 490
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 6693,
+          "w": 360,
+          "h": 426
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 7155,
+          "w": 360,
+          "h": 505
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 375,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 360,
+          "h": 469
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 583,
+          "w": 360,
+          "h": 606
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 1223,
+          "w": 360,
+          "h": 975
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 2232,
+          "w": 360,
+          "h": 869
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 3135,
+          "w": 360,
+          "h": 319
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/technology/",
+      "width": 375,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 360,
+          "h": 667
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 21,
+          "y": 783,
+          "w": 319,
+          "h": 3135
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 21,
+          "y": 3954,
+          "w": 319,
+          "h": 1286
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 5282,
+          "w": 360,
+          "h": 1553
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 6870,
+          "w": 360,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/products/",
+      "width": 375,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 360,
+          "h": 541
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 21,
+          "y": 657,
+          "w": 319,
+          "h": 1228
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1922,
+          "w": 360,
+          "h": 442
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2394,
+          "w": 360,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/projects/",
+      "width": 375,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 360,
+          "h": 577
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 21,
+          "y": 693,
+          "w": 319,
+          "h": 1101
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1830,
+          "w": 360,
+          "h": 914
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 21,
+          "y": 2780,
+          "w": 319,
+          "h": 1127
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 3942,
+          "w": 360,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/partnerships/",
+      "width": 375,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 80,
+          "w": 360,
+          "h": 543
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 21,
+          "y": 659,
+          "w": 319,
+          "h": 1755
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 2451,
+          "w": 360,
+          "h": 619
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/contact/",
+      "width": 375,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 80,
+          "w": 360,
+          "h": 441
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 21,
+          "y": 557,
+          "w": 319,
+          "h": 1702
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2295,
+          "w": 360,
+          "h": 438
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/privacy/",
+      "width": 375,
+      "documentWidth": 360,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 80,
+          "w": 360,
+          "h": 276
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 21,
+          "y": 392,
+          "w": 319,
+          "h": 2101
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2529,
+          "w": 360,
+          "h": 378
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/404.html",
+      "width": 375,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 375,
+          "h": 1031
+        },
+        {
+          "element": "section#about.section",
+          "x": 21,
+          "y": 1067,
+          "w": 332,
+          "h": 704
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1808,
+          "w": 375,
+          "h": 655
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 12,
+          "y": 2485,
+          "w": 351,
+          "h": 2028
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 21,
+          "y": 4549,
+          "w": 332,
+          "h": 1602
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 6187,
+          "w": 375,
+          "h": 490
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 6713,
+          "w": 375,
+          "h": 400
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 7148,
+          "w": 375,
+          "h": 505
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 375,
+          "h": 433
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 547,
+          "w": 375,
+          "h": 606
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 1187,
+          "w": 375,
+          "h": 975
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 2196,
+          "w": 375,
+          "h": 869
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 3099,
+          "w": 375,
+          "h": 319
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/technology/",
+      "width": 390,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 375,
+          "h": 667
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 21,
+          "y": 783,
+          "w": 332,
+          "h": 3034
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 21,
+          "y": 3853,
+          "w": 332,
+          "h": 1249
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 5144,
+          "w": 375,
+          "h": 1469
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 6647,
+          "w": 375,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/products/",
+      "width": 390,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 375,
+          "h": 541
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 21,
+          "y": 657,
+          "w": 332,
+          "h": 1242
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1935,
+          "w": 375,
+          "h": 442
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2407,
+          "w": 375,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/projects/",
+      "width": 390,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 375,
+          "h": 577
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 21,
+          "y": 693,
+          "w": 332,
+          "h": 1074
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1803,
+          "w": 375,
+          "h": 923
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 21,
+          "y": 2762,
+          "w": 332,
+          "h": 1127
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 3925,
+          "w": 375,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/partnerships/",
+      "width": 390,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 80,
+          "w": 375,
+          "h": 543
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 21,
+          "y": 659,
+          "w": 332,
+          "h": 1729
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 2424,
+          "w": 375,
+          "h": 619
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/contact/",
+      "width": 390,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 80,
+          "w": 375,
+          "h": 441
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 21,
+          "y": 557,
+          "w": 332,
+          "h": 1670
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2264,
+          "w": 375,
+          "h": 438
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "documentWidth": 375,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 80,
+          "w": 375,
+          "h": 276
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 21,
+          "y": 392,
+          "w": 332,
+          "h": 2048
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2476,
+          "w": 375,
+          "h": 378
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/404.html",
+      "width": 390,
+      "documentWidth": 390,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 414,
+      "documentWidth": 399,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 399,
+          "h": 1010
+        },
+        {
+          "element": "section#about.section",
+          "x": 23,
+          "y": 1046,
+          "w": 353,
+          "h": 704
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1787,
+          "w": 399,
+          "h": 637
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 12,
+          "y": 2445,
+          "w": 375,
+          "h": 2027
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 23,
+          "y": 4509,
+          "w": 353,
+          "h": 1619
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 6164,
+          "w": 399,
+          "h": 490
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 6690,
+          "w": 399,
+          "h": 400
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 7126,
+          "w": 399,
+          "h": 505
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 414,
+      "documentWidth": 399,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 399,
+          "h": 433
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 547,
+          "w": 399,
+          "h": 580
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 1161,
+          "w": 399,
+          "h": 923
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 2118,
+          "w": 399,
+          "h": 870
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 3022,
+          "w": 399,
+          "h": 319
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/technology/",
+      "width": 414,
+      "documentWidth": 399,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 399,
+          "h": 667
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 23,
+          "y": 783,
+          "w": 353,
+          "h": 2915
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 23,
+          "y": 3733,
+          "w": 353,
+          "h": 1236
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 5011,
+          "w": 399,
+          "h": 1390
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 6435,
+          "w": 399,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/products/",
+      "width": 414,
+      "documentWidth": 399,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 399,
+          "h": 541
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 23,
+          "y": 657,
+          "w": 353,
+          "h": 1238
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1931,
+          "w": 399,
+          "h": 443
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2404,
+          "w": 399,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/projects/",
+      "width": 414,
+      "documentWidth": 399,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 399,
+          "h": 551
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 23,
+          "y": 667,
+          "w": 353,
+          "h": 1022
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1725,
+          "w": 399,
+          "h": 912
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 23,
+          "y": 2673,
+          "w": 353,
+          "h": 1048
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 3757,
+          "w": 399,
+          "h": 445
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/partnerships/",
+      "width": 414,
+      "documentWidth": 399,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 80,
+          "w": 399,
+          "h": 543
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 23,
+          "y": 659,
+          "w": 353,
+          "h": 1650
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 2345,
+          "w": 399,
+          "h": 593
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/contact/",
+      "width": 414,
+      "documentWidth": 399,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 80,
+          "w": 399,
+          "h": 441
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 23,
+          "y": 557,
+          "w": 353,
+          "h": 1619
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2212,
+          "w": 399,
+          "h": 406
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/privacy/",
+      "width": 414,
+      "documentWidth": 399,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 80,
+          "w": 399,
+          "h": 276
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 23,
+          "y": 392,
+          "w": 353,
+          "h": 1995
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2423,
+          "w": 399,
+          "h": 378
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/404.html",
+      "width": 414,
+      "documentWidth": 414,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 430,
+      "documentWidth": 415,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 415,
+          "h": 1014
+        },
+        {
+          "element": "section#about.section",
+          "x": 24,
+          "y": 1050,
+          "w": 368,
+          "h": 678
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1764,
+          "w": 415,
+          "h": 645
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 12,
+          "y": 2431,
+          "w": 391,
+          "h": 2046
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 24,
+          "y": 4513,
+          "w": 368,
+          "h": 1652
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 6201,
+          "w": 415,
+          "h": 490
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 6727,
+          "w": 415,
+          "h": 403
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 7166,
+          "w": 415,
+          "h": 448
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 430,
+      "documentWidth": 415,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 415,
+          "h": 435
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 549,
+          "w": 415,
+          "h": 582
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 1165,
+          "w": 415,
+          "h": 928
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 2127,
+          "w": 415,
+          "h": 872
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 3033,
+          "w": 415,
+          "h": 322
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/technology/",
+      "width": 430,
+      "documentWidth": 415,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 415,
+          "h": 643
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 24,
+          "y": 759,
+          "w": 368,
+          "h": 2866
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 24,
+          "y": 3661,
+          "w": 368,
+          "h": 1249
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 4951,
+          "w": 415,
+          "h": 1345
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 6330,
+          "w": 415,
+          "h": 448
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/products/",
+      "width": 430,
+      "documentWidth": 415,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 415,
+          "h": 544
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 24,
+          "y": 660,
+          "w": 368,
+          "h": 1207
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1903,
+          "w": 415,
+          "h": 445
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2378,
+          "w": 415,
+          "h": 448
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/projects/",
+      "width": 430,
+      "documentWidth": 415,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 415,
+          "h": 554
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 24,
+          "y": 670,
+          "w": 368,
+          "h": 967
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1674,
+          "w": 415,
+          "h": 898
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 24,
+          "y": 2607,
+          "w": 368,
+          "h": 1054
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 3697,
+          "w": 415,
+          "h": 448
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/partnerships/",
+      "width": 430,
+      "documentWidth": 415,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 80,
+          "w": 415,
+          "h": 546
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 24,
+          "y": 662,
+          "w": 368,
+          "h": 1628
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 2326,
+          "w": 415,
+          "h": 596
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/contact/",
+      "width": 430,
+      "documentWidth": 415,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 80,
+          "w": 415,
+          "h": 444
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 24,
+          "y": 560,
+          "w": 368,
+          "h": 1624
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2220,
+          "w": 415,
+          "h": 407
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/privacy/",
+      "width": 430,
+      "documentWidth": 415,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 80,
+          "w": 415,
+          "h": 279
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 24,
+          "y": 395,
+          "w": 368,
+          "h": 1910
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2341,
+          "w": 415,
+          "h": 381
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/404.html",
+      "width": 430,
+      "documentWidth": 430,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "documentWidth": 753,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 753,
+          "h": 881
+        },
+        {
+          "element": "section#about.section",
+          "x": 24,
+          "y": 919,
+          "w": 705,
+          "h": 450
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1407,
+          "w": 753,
+          "h": 589
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 20,
+          "y": 2024,
+          "w": 713,
+          "h": 1502
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 24,
+          "y": 3563,
+          "w": 705,
+          "h": 692
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 4293,
+          "w": 753,
+          "h": 470
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 4763,
+          "w": 753,
+          "h": 326
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 5090,
+          "w": 753,
+          "h": 338
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 768,
+      "documentWidth": 753,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 94,
+          "w": 753,
+          "h": 420
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 548,
+          "w": 753,
+          "h": 453
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 1035,
+          "w": 753,
+          "h": 484
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 1553,
+          "w": 753,
+          "h": 494
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 2082,
+          "w": 753,
+          "h": 163
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/technology/",
+      "width": 768,
+      "documentWidth": 753,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 94,
+          "w": 753,
+          "h": 543
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 24,
+          "y": 679,
+          "w": 705,
+          "h": 2588
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 24,
+          "y": 3313,
+          "w": 705,
+          "h": 1080
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 4439,
+          "w": 753,
+          "h": 1073
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 5547,
+          "w": 753,
+          "h": 302
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/products/",
+      "width": 768,
+      "documentWidth": 753,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 94,
+          "w": 753,
+          "h": 499
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 24,
+          "y": 633,
+          "w": 705,
+          "h": 843
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1525,
+          "w": 753,
+          "h": 378
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1941,
+          "w": 753,
+          "h": 338
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/projects/",
+      "width": 768,
+      "documentWidth": 753,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 94,
+          "w": 753,
+          "h": 420
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 24,
+          "y": 579,
+          "w": 705,
+          "h": 812
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1456,
+          "w": 753,
+          "h": 670
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 24,
+          "y": 2191,
+          "w": 705,
+          "h": 575
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2831,
+          "w": 753,
+          "h": 302
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/partnerships/",
+      "width": 768,
+      "documentWidth": 753,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 94,
+          "w": 753,
+          "h": 549
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 24,
+          "y": 708,
+          "w": 705,
+          "h": 1445
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 2218,
+          "w": 753,
+          "h": 423
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/contact/",
+      "width": 768,
+      "documentWidth": 753,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 94,
+          "w": 753,
+          "h": 420
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 24,
+          "y": 579,
+          "w": 705,
+          "h": 1392
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2036,
+          "w": 753,
+          "h": 235
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/privacy/",
+      "width": 768,
+      "documentWidth": 753,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 94,
+          "w": 753,
+          "h": 365
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 24,
+          "y": 524,
+          "w": 705,
+          "h": 1272
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1861,
+          "w": 753,
+          "h": 235
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/404.html",
+      "width": 768,
+      "documentWidth": 768,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "documentWidth": 1009,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 1009,
+          "h": 813
+        },
+        {
+          "element": "section#about.section",
+          "x": 24,
+          "y": 851,
+          "w": 961,
+          "h": 374
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1263,
+          "w": 1009,
+          "h": 492
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 20,
+          "y": 1784,
+          "w": 969,
+          "h": 1461
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 24,
+          "y": 3282,
+          "w": 961,
+          "h": 620
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 3940,
+          "w": 1009,
+          "h": 470
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 4410,
+          "w": 1009,
+          "h": 274
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 4683,
+          "w": 1009,
+          "h": 343
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/about/",
+      "width": 1024,
+      "documentWidth": 1009,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 1009,
+          "h": 420
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 534,
+          "w": 1009,
+          "h": 348
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 916,
+          "w": 1009,
+          "h": 436
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 1386,
+          "w": 1009,
+          "h": 471
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 1891,
+          "w": 1009,
+          "h": 163
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/technology/",
+      "width": 1024,
+      "documentWidth": 1009,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 80,
+          "w": 1009,
+          "h": 543
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 24,
+          "y": 665,
+          "w": 961,
+          "h": 2725
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 24,
+          "y": 3437,
+          "w": 961,
+          "h": 1135
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 4618,
+          "w": 1009,
+          "h": 972
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 5624,
+          "w": 1009,
+          "h": 343
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/products/",
+      "width": 1024,
+      "documentWidth": 1009,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 1009,
+          "h": 505
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 24,
+          "y": 625,
+          "w": 961,
+          "h": 792
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1465,
+          "w": 1009,
+          "h": 325
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1828,
+          "w": 1009,
+          "h": 343
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/projects/",
+      "width": 1024,
+      "documentWidth": 1009,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 80,
+          "w": 1009,
+          "h": 437
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 24,
+          "y": 582,
+          "w": 961,
+          "h": 828
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1475,
+          "w": 1009,
+          "h": 561
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 24,
+          "y": 2101,
+          "w": 961,
+          "h": 490
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2656,
+          "w": 1009,
+          "h": 343
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/partnerships/",
+      "width": 1024,
+      "documentWidth": 1009,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 80,
+          "w": 1009,
+          "h": 591
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 24,
+          "y": 736,
+          "w": 961,
+          "h": 1393
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 2194,
+          "w": 1009,
+          "h": 464
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/contact/",
+      "width": 1024,
+      "documentWidth": 1009,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 80,
+          "w": 1009,
+          "h": 420
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 24,
+          "y": 565,
+          "w": 961,
+          "h": 1243
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1873,
+          "w": 1009,
+          "h": 237
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/privacy/",
+      "width": 1024,
+      "documentWidth": 1009,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 80,
+          "w": 1009,
+          "h": 365
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 24,
+          "y": 510,
+          "w": 961,
+          "h": 1167
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1742,
+          "w": 1009,
+          "h": 237
+        }
+      ],
+      "menuVisible": true,
+      "font": "Arial, Helvetica, sans-serif",
+      "navigation": {
+        "open": true,
+        "links": true,
+        "escape": true,
+        "focus": true
+      }
+    },
+    {
+      "route": "/404.html",
+      "width": 1024,
+      "documentWidth": 1024,
+      "overflow": [],
+      "smallText": [],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "documentWidth": 1425,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "TWO CITY CHALLENGES. ONE SHARED PURPOSE."
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "OUR CAUSE & CALLING"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "THE SCIENCE OF POSSIBILITY"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "OUR TRANSFORMATION PROCESS"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "THE JOURNEY"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "THE OUTCOMES"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "WHAT WASTE CAN BECOME"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Rooted in Sri Lanka"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Progress through partnership"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET’S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.process-subtitle",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 497,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 555,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 612,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 726,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 800,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 870,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "button.is-active",
+          "x": 242,
+          "y": 2637,
+          "w": 92,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 341,
+          "y": 2637,
+          "w": 143,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 490,
+          "y": 2637,
+          "w": 83,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 580,
+          "y": 2637,
+          "w": 136,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 723,
+          "y": 2637,
+          "w": 133,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 864,
+          "y": 2637,
+          "w": 119,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 990,
+          "y": 2637,
+          "w": 94,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 1091,
+          "y": 2637,
+          "w": 92,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 1303,
+          "y": 3752,
+          "w": 36,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 1347,
+          "y": 3752,
+          "w": 36,
+          "h": 36
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4566,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4597,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4628,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4659,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4690,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 1425,
+          "h": 847
+        },
+        {
+          "element": "section#about.section",
+          "x": 143,
+          "y": 891,
+          "w": 1140,
+          "h": 351
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1285,
+          "w": 1425,
+          "h": 426
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 43,
+          "y": 1739,
+          "w": 1340,
+          "h": 996
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 143,
+          "y": 2780,
+          "w": 1140,
+          "h": 527
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 3352,
+          "w": 1425,
+          "h": 470
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 3822,
+          "w": 1425,
+          "h": 240
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 4062,
+          "w": 1425,
+          "h": 355
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "documentWidth": 1425,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "About BCF Lanka"
+        },
+        {
+          "element": "figcaption.",
+          "size": "10px",
+          "text": "BCF LANKA · SRI LANKA"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Our purpose"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "How we approach the work"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "01"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "02"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "03"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Leadership & partners"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "manju@bcfco.net"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET'S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 497,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 555,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 612,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 726,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 800,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 870,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 1922,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 1953,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 1984,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2015,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2046,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1425,
+          "h": 420
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 548,
+          "w": 1425,
+          "h": 282
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 864,
+          "w": 1425,
+          "h": 315
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 1213,
+          "w": 1425,
+          "h": 364
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 1610,
+          "w": 1425,
+          "h": 162
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/technology/",
+      "width": 1440,
+      "documentWidth": 1425,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Our technology"
+        },
+        {
+          "element": "p.tech-principle-label",
+          "size": "10px",
+          "text": "The core principle"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Explore the process"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "The right input matters"
+        },
+        {
+          "element": "p.tech-stage-note",
+          "size": "11px",
+          "text": "Preparation helps match the material to the conversion process."
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "Controlled feeding and heat"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "Thermal conversion"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "Cooling and condensation"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "Output recovery"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "A connected system"
+        },
+        {
+          "element": "figcaption.",
+          "size": "11px",
+          "text": "Continuous pyrolysis system · Illustrative equipment configuration"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "01 / Control"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "02 / Recovery"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "03 / Treatment"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "A closer look"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET'S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "12px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 497,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 555,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 612,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 726,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 800,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 870,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4028,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4059,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4090,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4121,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 4152,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1425,
+          "h": 420
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 143,
+          "y": 556,
+          "w": 1140,
+          "h": 1184
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 143,
+          "y": 1786,
+          "w": 1140,
+          "h": 901
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 2733,
+          "w": 1425,
+          "h": 757
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 3524,
+          "w": 1425,
+          "h": 354
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/products/",
+      "width": 1440,
+      "documentWidth": 1425,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Products & applications"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Liquid output"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Matching outputs to demand"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET'S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "dd.",
+          "size": "14px"
+        },
+        {
+          "element": "dd.",
+          "size": "14px"
+        },
+        {
+          "element": "dd.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 497,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 555,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 612,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 726,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 800,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 870,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2301,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2332,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2363,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2394,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2425,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 94,
+          "w": 1425,
+          "h": 611
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 143,
+          "y": 745,
+          "w": 1140,
+          "h": 684
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1477,
+          "w": 1425,
+          "h": 282
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1797,
+          "w": 1425,
+          "h": 354
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/projects/",
+      "width": 1440,
+      "documentWidth": 1425,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Project development"
+        },
+        {
+          "element": "figcaption.",
+          "size": "10px",
+          "text": "A vision for resource recovery in Sri Lanka."
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Proposed project"
+        },
+        {
+          "element": "dt.",
+          "size": "11px",
+          "text": "Design basis in the proposal"
+        },
+        {
+          "element": "dt.",
+          "size": "11px",
+          "text": "Primary output focus"
+        },
+        {
+          "element": "dt.",
+          "size": "11px",
+          "text": "Project approach"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "A documented milestone"
+        },
+        {
+          "element": "p.project-milestone-date",
+          "size": "11px",
+          "text": "30 September 2025"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "How we develop a project"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET'S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 497,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 555,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 612,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 726,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 800,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 870,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2751,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2782,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2813,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2844,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2875,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 94,
+          "w": 1425,
+          "h": 529
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 143,
+          "y": 688,
+          "w": 1140,
+          "h": 454
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1207,
+          "w": 1425,
+          "h": 531
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 143,
+          "y": 1803,
+          "w": 1140,
+          "h": 379
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2247,
+          "w": 1425,
+          "h": 354
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/partnerships/",
+      "width": 1440,
+      "documentWidth": 1425,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "figcaption.",
+          "size": "10px",
+          "text": "CONNECTING PEOPLE, RESOURCES AND OPPORTUNITY."
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Partnerships"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "01 / Waste generators"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "02 / Industrial customers"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "03 / Project & investment partners"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "The first conversation"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 497,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 555,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 612,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 726,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 800,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 870,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 1999,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2030,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2061,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2092,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2123,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1425,
+          "h": 612
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 143,
+          "y": 771,
+          "w": 1140,
+          "h": 570
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 1406,
+          "w": 1425,
+          "h": 444
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/contact/",
+      "width": 1440,
+      "documentWidth": 1425,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Contact BCF Lanka"
+        },
+        {
+          "element": "figcaption.",
+          "size": "10px",
+          "text": "A cleaner, brighter tomorrow starts with a conversation."
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Your enquiry"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Get in touch"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p#form-help.form-intro",
+          "size": "14px"
+        },
+        {
+          "element": "p#form-status.form-status",
+          "size": "13px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 497,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 555,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 612,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 726,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 800,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 870,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 1906,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 1937,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 1968,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 1999,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2030,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1425,
+          "h": 420
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 143,
+          "y": 579,
+          "w": 1140,
+          "h": 822
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1466,
+          "w": 1425,
+          "h": 291
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "documentWidth": 1425,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Privacy"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 497,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 555,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 612,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 726,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 800,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 870,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2253,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2284,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2315,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2346,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 676,
+          "y": 2377,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1425,
+          "h": 389
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 143,
+          "y": 548,
+          "w": 1140,
+          "h": 1198
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1811,
+          "w": 1425,
+          "h": 292
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/404.html",
+      "width": 1440,
+      "documentWidth": 1440,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "404 / Page not found"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "15px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "documentWidth": 1905,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "TWO CITY CHALLENGES. ONE SHARED PURPOSE."
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "OUR CAUSE & CALLING"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "THE SCIENCE OF POSSIBILITY"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "OUR TRANSFORMATION PROCESS"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "THE JOURNEY"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "THE OUTCOMES"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "WHAT WASTE CAN BECOME"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Rooted in Sri Lanka"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Progress through partnership"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET’S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.process-subtitle",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 730,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 791,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 851,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 968,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1045,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1118,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "button.is-active",
+          "x": 482,
+          "y": 2640,
+          "w": 92,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 581,
+          "y": 2640,
+          "w": 143,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 730,
+          "y": 2640,
+          "w": 83,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 820,
+          "y": 2640,
+          "w": 136,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 963,
+          "y": 2640,
+          "w": 133,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 1104,
+          "y": 2640,
+          "w": 119,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 1230,
+          "y": 2640,
+          "w": 94,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 1331,
+          "y": 2640,
+          "w": 92,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 1783,
+          "y": 3754,
+          "w": 36,
+          "h": 36
+        },
+        {
+          "element": "button.",
+          "x": 1827,
+          "y": 3754,
+          "w": 36,
+          "h": 36
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4569,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4600,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4631,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4662,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4693,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [
+        "Recover resources",
+        "Create industrial value",
+        "Develop local partnerships"
+      ],
+      "sectionGeometry": [
+        {
+          "element": "section#home.hero.wide",
+          "x": 0,
+          "y": 0,
+          "w": 1905,
+          "h": 849
+        },
+        {
+          "element": "section#about.section",
+          "x": 383,
+          "y": 893,
+          "w": 1140,
+          "h": 351
+        },
+        {
+          "element": "section#technology.technology.wide.panel",
+          "x": 0,
+          "y": 1288,
+          "w": 1905,
+          "h": 426
+        },
+        {
+          "element": "section#circular-process.circular-process.wide.process-video-mode",
+          "x": 283,
+          "y": 1741,
+          "w": 1340,
+          "h": 996
+        },
+        {
+          "element": "section#products.section.products",
+          "x": 383,
+          "y": 2783,
+          "w": 1140,
+          "h": 527
+        },
+        {
+          "element": "section#projects.project.panel.wide.project-banner.live-project-banner",
+          "x": 0,
+          "y": 3354,
+          "w": 1905,
+          "h": 470
+        },
+        {
+          "element": "section.section.home-partnership",
+          "x": 0,
+          "y": 3824,
+          "w": 1905,
+          "h": 240
+        },
+        {
+          "element": "section#contact.contact.wide.home-contact-banner",
+          "x": 0,
+          "y": 4064,
+          "w": 1905,
+          "h": 355
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/about/",
+      "width": 1920,
+      "documentWidth": 1905,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "About BCF Lanka"
+        },
+        {
+          "element": "figcaption.",
+          "size": "10px",
+          "text": "BCF LANKA · SRI LANKA"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Our purpose"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "How we approach the work"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "01"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "02"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "03"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Leadership & partners"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "manju@bcfco.net"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET'S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 730,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 791,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 851,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 968,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1045,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1118,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 1922,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 1953,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 1984,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2015,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2046,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.about-showcase.about-reference-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1905,
+          "h": 420
+        },
+        {
+          "element": "section.wide.about-purpose",
+          "x": 0,
+          "y": 548,
+          "w": 1905,
+          "h": 282
+        },
+        {
+          "element": "section.wide.about-foundations",
+          "x": 0,
+          "y": 864,
+          "w": 1905,
+          "h": 315
+        },
+        {
+          "element": "section.wide.about-leadership",
+          "x": 0,
+          "y": 1213,
+          "w": 1905,
+          "h": 364
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.about-final-banner",
+          "x": 0,
+          "y": 1610,
+          "w": 1905,
+          "h": 162
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/technology/",
+      "width": 1920,
+      "documentWidth": 1905,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Our technology"
+        },
+        {
+          "element": "p.tech-principle-label",
+          "size": "10px",
+          "text": "The core principle"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Explore the process"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "The right input matters"
+        },
+        {
+          "element": "p.tech-stage-note",
+          "size": "11px",
+          "text": "Preparation helps match the material to the conversion process."
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "Controlled feeding and heat"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "Thermal conversion"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "Cooling and condensation"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "Output recovery"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "A connected system"
+        },
+        {
+          "element": "figcaption.",
+          "size": "11px",
+          "text": "Continuous pyrolysis system · Illustrative equipment configuration"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "01 / Control"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "02 / Recovery"
+        },
+        {
+          "element": "p.tech-stage-label",
+          "size": "10px",
+          "text": "03 / Treatment"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "A closer look"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET'S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "12px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 730,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 791,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 851,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 968,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1045,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1118,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4028,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4059,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4090,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4121,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 4152,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.wide.tech-reference-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1905,
+          "h": 420
+        },
+        {
+          "element": "section.section.tech-process-section",
+          "x": 383,
+          "y": 556,
+          "w": 1140,
+          "h": 1184
+        },
+        {
+          "element": "section.section.tech-system",
+          "x": 383,
+          "y": 1786,
+          "w": 1140,
+          "h": 901
+        },
+        {
+          "element": "section.wide.tech-faq",
+          "x": 0,
+          "y": 2733,
+          "w": 1905,
+          "h": 757
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.tech-final-banner",
+          "x": 0,
+          "y": 3524,
+          "w": 1905,
+          "h": 354
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/products/",
+      "width": 1920,
+      "documentWidth": 1905,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Products & applications"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Liquid output"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Matching outputs to demand"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET'S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "dd.",
+          "size": "14px"
+        },
+        {
+          "element": "dd.",
+          "size": "14px"
+        },
+        {
+          "element": "dd.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 730,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 791,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 851,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 968,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1045,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1118,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2301,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2332,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2363,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2394,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2425,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.product-showcase",
+          "x": 0,
+          "y": 94,
+          "w": 1905,
+          "h": 611
+        },
+        {
+          "element": "section.section.product-resources",
+          "x": 383,
+          "y": 745,
+          "w": 1140,
+          "h": 684
+        },
+        {
+          "element": "section.wide.panel.inner-panel",
+          "x": 0,
+          "y": 1477,
+          "w": 1905,
+          "h": 282
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1797,
+          "w": 1905,
+          "h": 354
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/projects/",
+      "width": 1920,
+      "documentWidth": 1905,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Project development"
+        },
+        {
+          "element": "figcaption.",
+          "size": "10px",
+          "text": "A vision for resource recovery in Sri Lanka."
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Proposed project"
+        },
+        {
+          "element": "dt.",
+          "size": "11px",
+          "text": "Design basis in the proposal"
+        },
+        {
+          "element": "dt.",
+          "size": "11px",
+          "text": "Primary output focus"
+        },
+        {
+          "element": "dt.",
+          "size": "11px",
+          "text": "Project approach"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "A documented milestone"
+        },
+        {
+          "element": "p.project-milestone-date",
+          "size": "11px",
+          "text": "30 September 2025"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "How we develop a project"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "LET'S BUILD SOMETHING BETTER"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 730,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 791,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 851,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 968,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1045,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1118,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2751,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2782,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2813,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2844,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2875,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.projects-showcase",
+          "x": 0,
+          "y": 94,
+          "w": 1905,
+          "h": 529
+        },
+        {
+          "element": "section#lindel.section.inner-section.split-section.project-proposal",
+          "x": 383,
+          "y": 688,
+          "w": 1140,
+          "h": 454
+        },
+        {
+          "element": "section.wide.panel.inner-panel.project-milestone",
+          "x": 0,
+          "y": 1207,
+          "w": 1905,
+          "h": 531
+        },
+        {
+          "element": "section#project-foundations.section.inner-section",
+          "x": 383,
+          "y": 1803,
+          "w": 1140,
+          "h": 379
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 2247,
+          "w": 1905,
+          "h": 354
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/partnerships/",
+      "width": 1920,
+      "documentWidth": 1905,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "figcaption.",
+          "size": "10px",
+          "text": "CONNECTING PEOPLE, RESOURCES AND OPPORTUNITY."
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Partnerships"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "01 / Waste generators"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "02 / Industrial customers"
+        },
+        {
+          "element": "span.step-number",
+          "size": "10px",
+          "text": "03 / Project & investment partners"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "The first conversation"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "li.",
+          "size": "13px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        },
+        {
+          "element": "p.",
+          "size": "14px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 730,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 791,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 851,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 968,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1045,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1118,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 1999,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2030,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2061,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2092,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2123,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.partnership-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1905,
+          "h": 612
+        },
+        {
+          "element": "section.section.inner-section.partnership-opportunities",
+          "x": 383,
+          "y": 771,
+          "w": 1140,
+          "h": 570
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner.partnership-conversation",
+          "x": 0,
+          "y": 1406,
+          "w": 1905,
+          "h": 444
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/contact/",
+      "width": 1920,
+      "documentWidth": 1905,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Contact BCF Lanka"
+        },
+        {
+          "element": "figcaption.",
+          "size": "10px",
+          "text": "A cleaner, brighter tomorrow starts with a conversation."
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Your enquiry"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Get in touch"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p.",
+          "size": "15px"
+        },
+        {
+          "element": "p#form-help.form-intro",
+          "size": "14px"
+        },
+        {
+          "element": "p#form-status.form-status",
+          "size": "13px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 730,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 791,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 851,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 968,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1045,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1118,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2038,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2069,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2100,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2131,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2162,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.contact-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1905,
+          "h": 552
+        },
+        {
+          "element": "section.section.inner-section.contact-layout",
+          "x": 383,
+          "y": 711,
+          "w": 1140,
+          "h": 822
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1598,
+          "w": 1905,
+          "h": 291
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/privacy/",
+      "width": 1920,
+      "documentWidth": 1905,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "Privacy"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Explore"
+        },
+        {
+          "element": "h2.",
+          "size": "11px",
+          "text": "Start a conversation"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "© 2026 BCF LANKA (Private) Limited. Privacy"
+        },
+        {
+          "element": "a.",
+          "size": "11px",
+          "text": "Privacy"
+        },
+        {
+          "element": "p.",
+          "size": "11px",
+          "text": "Prosperity & well-being for people and planet"
+        },
+        {
+          "element": "p.site-footer-signoff",
+          "size": "10px",
+          "text": "Waste into industrial value · Based in Sri Lanka · Built for partnersh"
+        }
+      ],
+      "smallBody": [],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [
+        {
+          "element": "a.",
+          "x": 730,
+          "y": 31,
+          "w": 35,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 791,
+          "y": 31,
+          "w": 34,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 851,
+          "y": 31,
+          "w": 91,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 968,
+          "y": 31,
+          "w": 51,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1045,
+          "y": 31,
+          "w": 47,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 1118,
+          "y": 31,
+          "w": 73,
+          "h": 33
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2253,
+          "w": 37,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2284,
+          "w": 71,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2315,
+          "w": 55,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2346,
+          "w": 51,
+          "h": 16
+        },
+        {
+          "element": "a.",
+          "x": 916,
+          "y": 2377,
+          "w": 79,
+          "h": 16
+        }
+      ],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [
+        {
+          "element": "section.inner-hero.wide.privacy-hero",
+          "x": 0,
+          "y": 94,
+          "w": 1905,
+          "h": 389
+        },
+        {
+          "element": "section.section.inner-section.privacy-layout",
+          "x": 383,
+          "y": 548,
+          "w": 1140,
+          "h": 1198
+        },
+        {
+          "element": "section.contact.wide.home-contact-banner.bottom-page-banner",
+          "x": 0,
+          "y": 1811,
+          "w": 1905,
+          "h": 292
+        }
+      ],
+      "menuVisible": 0,
+      "font": "Arial, Helvetica, sans-serif"
+    },
+    {
+      "route": "/404.html",
+      "width": 1920,
+      "documentWidth": 1920,
+      "overflow": [],
+      "smallText": [
+        {
+          "element": "p.eyebrow",
+          "size": "10px",
+          "text": "404 / Page not found"
+        }
+      ],
+      "smallBody": [
+        {
+          "element": "p.",
+          "size": "15px"
+        }
+      ],
+      "clippedText": [],
+      "media": [],
+      "smallTargets": [],
+      "headerOverlap": false,
+      "h1Count": 1,
+      "brokenImages": [],
+      "featureHeadings": [],
+      "sectionGeometry": [],
+      "menuVisible": null,
+      "font": "Arial, Helvetica, sans-serif"
+    }
+  ],
+  "functionality": {
+    "productTabs": true,
+    "carousel": true,
+    "process": true,
+    "contact": true,
+    "legacyRedirect": true,
+    "keyboardProcess": true,
+    "nativeTouchProcess": true,
+    "nativeTouchMenu": true,
+    "landscapeMenu": true,
+    "revealAnimations": true,
+    "existingBrowser": true
+  },
+  "runtimeErrors": [],
+  "desktopComparison": [
+    {
+      "route": "/",
+      "width": 1440,
+      "changedSections": []
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "changedSections": []
+    },
+    {
+      "route": "/technology/",
+      "width": 1440,
+      "changedSections": []
+    },
+    {
+      "route": "/products/",
+      "width": 1440,
+      "changedSections": []
+    },
+    {
+      "route": "/projects/",
+      "width": 1440,
+      "changedSections": []
+    },
+    {
+      "route": "/partnerships/",
+      "width": 1440,
+      "changedSections": []
+    },
+    {
+      "route": "/contact/",
+      "width": 1440,
+      "changedSections": [
+        "section.inner-hero.wide.contact-hero"
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "changedSections": []
+    },
+    {
+      "route": "/404.html",
+      "width": 1440,
+      "changedSections": []
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "changedSections": []
+    },
+    {
+      "route": "/about/",
+      "width": 1920,
+      "changedSections": []
+    },
+    {
+      "route": "/technology/",
+      "width": 1920,
+      "changedSections": []
+    },
+    {
+      "route": "/products/",
+      "width": 1920,
+      "changedSections": []
+    },
+    {
+      "route": "/projects/",
+      "width": 1920,
+      "changedSections": []
+    },
+    {
+      "route": "/partnerships/",
+      "width": 1920,
+      "changedSections": []
+    },
+    {
+      "route": "/contact/",
+      "width": 1920,
+      "changedSections": []
+    },
+    {
+      "route": "/privacy/",
+      "width": 1920,
+      "changedSections": []
+    },
+    {
+      "route": "/404.html",
+      "width": 1920,
+      "changedSections": []
+    }
+  ]
+}

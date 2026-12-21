@@ -4,7 +4,7 @@ $root=[System.IO.Path]::GetFullPath($PSScriptRoot)
 $listener=[System.Net.Sockets.TcpListener]::new([System.Net.IPAddress]::Loopback,$Port)
 $listener.Start()
 Write-Output "BCF LANKA: http://localhost:$Port (Ctrl+C to stop)"
-$types=@{'.html'='text/html; charset=utf-8';'.css'='text/css; charset=utf-8';'.js'='text/javascript; charset=utf-8';'.png'='image/png';'.svg'='image/svg+xml';'.jpg'='image/jpeg';'.webp'='image/webp';'.ico'='image/x-icon'}
+$types=@{'.html'='text/html; charset=utf-8';'.css'='text/css; charset=utf-8';'.js'='text/javascript; charset=utf-8';'.png'='image/png';'.svg'='image/svg+xml';'.jpg'='image/jpeg';'.jpeg'='image/jpeg';'.webp'='image/webp';'.ico'='image/x-icon';'.mp4'='video/mp4'}
 try {
  while($true){
   $client=$listener.AcceptTcpClient()

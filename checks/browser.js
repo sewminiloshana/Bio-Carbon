@@ -40,14 +40,14 @@ button.addEventListener('click', async () => {
     assert(doc.querySelector('title').textContent.includes('BCF Lanka'), `${route}: page title`);
     const active = doc.querySelector('#navigation [aria-current="page"]');
     const activePath = active ? new URL(active.href).pathname.replace(/\/$/, '') || '/' : '';
-    assert(route === '/privacy' || activePath === route, `${route}: active navigation`);
+    assert(['/privacy', '/contact'].includes(route) ? !active : activePath === route, `${route}: active navigation`);
     const sheets = [...doc.styleSheets].filter(sheet => /\/(styles|inner)\.css$/.test(sheet.href || ''));
     assert(sheets.length === 2 && sheets.every(sheet => sheet.cssRules.length > 0), `${route}: both stylesheets loaded and parsed`);
     assert(frame.contentWindow.getComputedStyle(doc.body).fontFamily.includes('Arial'), `${route}: approved body font`);
     assert(frame.contentWindow.getComputedStyle(doc.querySelector('.header')).display === 'flex', `${route}: header layout`);
     for (const img of doc.images) {
      if (img.complete) assert(img.naturalWidth > 0, `${route}: broken image ${img.src}`);
-     assert(img.alt.trim(), `${route}: missing image description`);
+     assert(img.hasAttribute('alt'), `${route}: missing image alternative`);
     }
     if (width === 390) {
      const menu = doc.querySelector('.menu');

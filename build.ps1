@@ -20,7 +20,7 @@ $routes=@(
  @{slug='contact';label='Contact';file='contact';title='Contact BCF Lanka — Start a Conversation';description='Contact BCF Lanka about materials, recovered products, technology, project information and partnerships. Prepare an enquiry email.'},
  @{slug='privacy';label='Privacy';file='privacy';title='Privacy Notice — BCF Lanka';description='Learn how the BCF Lanka website handles enquiry information, email preparation, browser storage and hosting.'}
 )
-$cta='<section class="contact wide home-contact-banner bottom-page-banner"><img class="home-contact-image" src="/{{CTA_IMAGE}}" alt="{{CTA_ALT}}" loading="lazy"><div class="home-contact-copy"><p class="eyebrow">A cleaner, brighter tomorrow</p><h2>Let''s turn shared purpose<br>into a conversation.</h2><p>Explore how your organisation could be part of a more circular future.</p><div class="actions"><a class="button" href="/contact">Let''s talk <span>&rarr;</span></a><a class="button outline" href="/partnerships">Partner with us <span>&rarr;</span></a></div></div></section>'
+$cta='<section class="contact wide home-contact-banner bottom-page-banner"><img class="home-contact-image" src="/{{CTA_IMAGE}}" alt="{{CTA_ALT}}" loading="lazy"><div class="home-contact-copy"><p class="eyebrow">A cleaner, brighter tomorrow</p><h2>Let''s turn shared purpose<br> into a conversation.</h2><p>Explore how your organisation could be part of a more circular future.</p><div class="actions"><a class="button" href="/contact">Let''s talk <span>&rarr;</span></a><a class="button outline" href="/partnerships">Partner with us <span>&rarr;</span></a></div></div></section>'
 $ctaImages=@{
  about=@{image='assets/Collaborative Recycling Plant Inspection.png';alt='Colleagues inspecting a recycling facility'}
  technology=@{image='assets/technology.png';alt='Industrial thermal conversion and resource recovery equipment'}
@@ -47,7 +47,7 @@ foreach($route in $routes){
 <!doctype html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="$description"><meta name="theme-color" content="#003f34"><meta property="og:type" content="website"><meta property="og:title" content="$title"><meta property="og:description" content="$description"><title>$title</title><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/inner.css"><link rel="stylesheet" href="/redesign.css"><script src="/script.js" defer></script></head><body class="$pageClass">$header<main id="main-content">$body</main>$footer</body></html>
 "@
- $html=$html.Replace('</head>',$processAssets+'</head>')
+ $html=$html.Replace('</head>',$processAssets+'<link rel="stylesheet" href="/responsive.css"></head>')
  # Resolve from the document, not the drive/domain root. This supports both
  # direct file previews and deployment under a directory prefix.
  $prefix=if($route.slug){'../'}else{'./'}

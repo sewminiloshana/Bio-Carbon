@@ -9,3 +9,7 @@ chrome-*-dom.html
 chrome-dom.html
 *-file.png
 process-build-fixture/
+responsive/before/*-1440.png
+responsive/before/*-1920.png
+responsive/after/*-1440.png
+responsive/after/*-1920.png

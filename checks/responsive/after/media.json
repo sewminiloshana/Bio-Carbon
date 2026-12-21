@@ -1,0 +1,62 @@
+[
+  {
+    "route": "/",
+    "videos": [
+      {
+        "src": "assets/Create-a-SINGLE-15-second-premium-indust.mp4",
+        "readyState": 4,
+        "width": 836,
+        "height": 480,
+        "duration": 49.25,
+        "error": null,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "route": "/projects/",
+    "videos": [
+      {
+        "src": "../assets/Drone_video_of_industrial_facility_20261026152526.mp4",
+        "readyState": 4,
+        "width": 1280,
+        "height": 720,
+        "duration": 8,
+        "error": null,
+        "fits": true
+      }
+    ]
+  },
+  {
+    "route": "/products/",
+    "videos": [
+      {
+        "src": "../assets/Rotating_glass_flask_animation_20261026124826.mp4",
+        "readyState": 4,
+        "width": 1280,
+        "height": 720,
+        "duration": 8,
+        "error": null,
+        "fits": true
+      },
+      {
+        "src": "../assets/BCF_Lanka_industrial_video_creation_20261026124317.mp4",
+        "readyState": 4,
+        "width": 1280,
+        "height": 720,
+        "duration": 8,
+        "error": null,
+        "fits": true
+      },
+      {
+        "src": "../assets/Carbon_char_product_video_20261026121942.mp4",
+        "readyState": 4,
+        "width": 1280,
+        "height": 720,
+        "duration": 8,
+        "error": null,
+        "fits": true
+      }
+    ]
+  }
+]
