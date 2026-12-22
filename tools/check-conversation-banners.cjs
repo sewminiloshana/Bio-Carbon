@@ -41,10 +41,10 @@ const cases=[
    await slow.goto(origin+'/'+item.route+'/',{waitUntil:'domcontentloaded',timeout:60000});
    await slow.$eval('.conversation-photo-banner',section=>{section.scrollIntoView({block:'start',behavior:'instant'});section.querySelector('img').loading='eager';});
    await slow.waitForFunction(()=>{const img=document.querySelector('.conversation-photo-banner img');return img.complete&&img.naturalWidth>0;},{timeout:60000});
-   const compact=await slow.$eval('.conversation-photo-banner img',img=>img.currentSrc);check(/-480\./.test(compact),item.route+': throttled 2G loads compact image on a 2x screen',compact);await slow.close();
+   const compact=await slow.$eval('.conversation-photo-banner img',img=>img.currentSrc);check(/-768\./.test(compact),item.route+': throttled 2G loads compact image on a 2x screen',compact);await slow.close();
   }
   await page.setViewport({width:1920,height:1080,deviceScaleFactor:2});await page.goto(origin+'/products/',{waitUntil:'load'});await page.$eval('.conversation-photo-banner img',img=>{img.loading='eager';img.scrollIntoView({behavior:'instant'});});await page.waitForFunction(()=>document.querySelector('.conversation-photo-banner img').complete);
-  const sharp=await page.$eval('.conversation-photo-banner img',img=>({src:img.currentSrc,width:img.naturalWidth}));check(/-1920\./.test(sharp.src)&&sharp.width>0,'Desktop high-density display gets the largest rendition',sharp);
+  const sharp=await page.$eval('.conversation-photo-banner img',img=>({src:img.currentSrc,width:img.naturalWidth}));check(/-2172\./.test(sharp.src)&&sharp.width>0,'Desktop high-density display gets the largest rendition',sharp);
   await page.setJavaScriptEnabled(false);await page.goto(origin+'/projects/',{waitUntil:'load'});await page.$eval('.conversation-photo-banner img',img=>img.scrollIntoView({behavior:'instant'}));await page.waitForFunction(()=>{const img=document.querySelector('.conversation-photo-banner img');return img.complete&&img.naturalWidth>0;});check(true,'Native responsive image remains visible without JavaScript');
   check(errors.length===0,'No page script errors',errors);
  }finally{await browser.close();fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({results,failures},null,2));}

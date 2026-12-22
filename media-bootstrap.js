@@ -1,7 +1,8 @@
 // Runs before the image parser; slow connections use one compact rendition.
 (() => {
  const connection=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
- const slow=()=>!!(connection?.saveData||/^(slow-)?2g$/.test(connection?.effectiveType||'')||connection?.effectiveType==='3g'||connection?.downlink>0&&connection.downlink<1.5);
+ // A 3G estimate does not justify stretching tiny images on a high-density phone.
+ const slow=()=>!!(connection?.saveData||/^(slow-)?2g$/.test(connection?.effectiveType||''));
  document.documentElement.classList.add('media-enabled');
  document.documentElement.classList.toggle('media-save-data',slow());
  const compact=element=>{

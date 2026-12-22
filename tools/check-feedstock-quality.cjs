@@ -13,9 +13,10 @@ async function loadImage(page,selector){
 }
 async function details(page,selector){return page.$eval(selector,img=>{
  const rect=img.getBoundingClientRect(),width=Number(img.currentSrc.match(/-(\d+)\.(avif|webp)/)?.[1]);
- const required=Math.max(rect.width,rect.height*img.width/img.height)*devicePixelRatio;
+ const originalWidth=Number(img.getAttribute('width')),originalHeight=Number(img.getAttribute('height'));
+ const required=Math.max(rect.width,rect.height*originalWidth/originalHeight)*devicePixelRatio;
  const timing=performance.getEntriesByName(img.currentSrc).at(-1);
- return {src:img.currentSrc,sizes:img.sizes,pixels:width,required:Math.round(required),originalWidth:img.width,
+ return {src:img.currentSrc,sizes:img.sizes,pixels:width,required:Math.round(required),originalWidth,
   rect:{width:Math.round(rect.width),height:Math.round(rect.height)},bytes:timing?.encodedBodySize,durationMs:Math.round(timing?.duration||0)};
 });}
 (async()=>{

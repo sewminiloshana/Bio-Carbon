@@ -46,7 +46,7 @@ const origin=process.env.QA_ORIGIN||'http://127.0.0.1:4174';
   await slow.goto(origin,{waitUntil:'domcontentloaded',timeout:60000});
   await slow.evaluate(()=>{document.querySelector('#contact').scrollIntoView({behavior:'instant'});document.querySelector('#contact img').loading='eager';});
   await slow.waitForFunction(()=>{const i=document.querySelector('#contact img');return i.complete&&i.naturalWidth>0;},{timeout:60000});
-  const compact=await slow.$eval('#contact img',img=>({src:img.currentSrc,srcset:img.srcset}));check(/-480\./.test(compact.src),'Throttled 2G / Save-Data banner loads compact 480px image',compact);
+  const compact=await slow.$eval('#contact img',img=>({src:img.currentSrc,srcset:img.srcset}));check(/-768\./.test(compact.src),'Throttled 2G / Save-Data banner loads compact 768px image',compact);
   // Nested pages must retain local image fallback paths.
   await page.goto(origin+'/about/',{waitUntil:'load'});const nested=await page.$$eval('img[data-original]',images=>images.every(img=>img.dataset.original.startsWith('../')&&img.dataset.smallSrc.startsWith('../')));check(nested,'Nested-page image recovery uses document-relative URLs');
   check(!errors.length,'No page JavaScript errors',errors);

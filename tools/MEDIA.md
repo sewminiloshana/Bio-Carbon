@@ -22,15 +22,30 @@ mobile cover images reserve enough source pixels for their taller crop. Meeting
 photos receive landscape renditions through their source resolution. Query strings
 do not prevent an image from receiving responsive renditions.
 
-media-bootstrap.js runs inline before the parser discovers images. Save-Data,
-2G/3G, and reported downlinks below 1.5 Mbps select a single compact image up to
-480px, including on high-density screens. The large homepage cause photo uses
-768px (about 49 KB AVIF) to retain detail in its larger crop. Native lazy loading and reserved image
+media-bootstrap.js runs inline before the parser discovers images. Ordinary 3G
+estimates and low reported downlinks retain native responsive image selection;
+they no longer force a 480px image on a high-density phone. Save-Data and genuine
+2G select compact images: up to 480px for small images, 768px for large content
+photos and closing banners. Dense mobile screens also receive the full-detail
+hero background unless data saving is active. Native lazy loading and reserved image
 dimensions remain in place. Failed AVIFs try WebP, a compact WebP, then the original;
 failed images retry the compact version when the browser returns online. The page
 content and calls to action remain usable while imagery is loading.
 When connection information improves, native image srcsets are restored so the
 browser can load a sharper rendition. Explicit Save-Data keeps compact images.
+
+The homepage process video has a direct Play/Pause button for mobile playback.
+Dragging the marker seeks and continues playing; native frame callbacks keep the
+ring in sync without pausing the video on every update. Seeks are coalesced while
+another seek is pending. The button can attach the video immediately even if a
+lazy observer has not fired, and blocked playback has a visible direct-tap retry.
+
+The `seek-v2` MP4 renditions contain no audio, use fast-start metadata and keyframes
+every half second, and are published at new immutable URLs. The homepage has 240p,
+360p, and 480p versions; the 240p version is selected for Save-Data/2G. Playback
+streams with byte ranges and does not need to download the complete video first.
+Run `node tools/check-mobile-media.cjs` to check 3x mobile imagery, decoded frames
+after Play and drag, Pause/retry, observer fallback, and throttled 2G playback.
 
 Images are sized by their role, not by a filename shared between unrelated
 layouts. The cause photo, circular technology thumbnails, and Technology process

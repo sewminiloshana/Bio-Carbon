@@ -368,3 +368,14 @@ body #main-content>.home-partnership.section{margin-block:0}
  }
 }
 @media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
+
+/* Keep mobile closing photos clear without magnifying them behind tall copy. */
+@media(max-width:760px){
+ body #main-content>.contact.home-contact-banner:not(.about-final-banner):not(.conversation-photo-banner){padding-bottom:260px}
+ body #main-content>.contact.home-contact-banner:not(.about-final-banner):not(.conversation-photo-banner) .home-contact-image{
+  inset:auto 0 0;height:240px;object-fit:cover;object-position:right center;
+ }
+ body #main-content>.contact.home-contact-banner:not(.about-final-banner):not(.conversation-photo-banner)::before{
+  background:linear-gradient(180deg,#ecf5f7 0%,#ecf5f7fa calc(100% - 230px),#ecf5f700 calc(100% - 160px));
+ }
+}

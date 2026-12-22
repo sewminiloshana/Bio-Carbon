@@ -213,62 +213,6 @@
         }
       ]
     },
-    "assets/hero.png": {
-      "hash": "c191d37500cd",
-      "width": 1938,
-      "height": 812,
-      "bytes": 2217580,
-      "variants": [
-        {
-          "width": 128,
-          "webp": "assets/optimized/hero-c191d37500cd-128.webp",
-          "avif": "assets/optimized/hero-c191d37500cd-128.avif"
-        },
-        {
-          "width": 256,
-          "webp": "assets/optimized/hero-c191d37500cd-256.webp",
-          "avif": "assets/optimized/hero-c191d37500cd-256.avif"
-        },
-        {
-          "width": 480,
-          "webp": "assets/optimized/hero-c191d37500cd-480.webp",
-          "avif": "assets/optimized/hero-c191d37500cd-480.avif"
-        },
-        {
-          "width": 768,
-          "webp": "assets/optimized/hero-c191d37500cd-768.webp",
-          "avif": "assets/optimized/hero-c191d37500cd-768.avif"
-        },
-        {
-          "width": 1280,
-          "webp": "assets/optimized/hero-c191d37500cd-1280.webp",
-          "avif": "assets/optimized/hero-c191d37500cd-1280.avif"
-        },
-        {
-          "width": 1920,
-          "webp": "assets/optimized/hero-c191d37500cd-1920.webp",
-          "avif": "assets/optimized/hero-c191d37500cd-1920.avif"
-        }
-      ]
-    },
-    "assets/leaves.png": {
-      "hash": "e3a5d54e0639",
-      "width": 151,
-      "height": 134,
-      "bytes": 52110,
-      "variants": [
-        {
-          "width": 128,
-          "webp": "assets/optimized/leaves-e3a5d54e0639-128.webp",
-          "avif": "assets/optimized/leaves-e3a5d54e0639-128.avif"
-        },
-        {
-          "width": 151,
-          "webp": "assets/optimized/leaves-e3a5d54e0639-151.webp",
-          "avif": "assets/optimized/leaves-e3a5d54e0639-151.avif"
-        }
-      ]
-    },
     "assets/Kirby.jpg": {
       "hash": "632dee781030",
       "width": 1500,
@@ -294,6 +238,24 @@
           "width": 768,
           "webp": "assets/optimized/kirby-632dee781030-768.webp",
           "avif": "assets/optimized/kirby-632dee781030-768.avif"
+        }
+      ]
+    },
+    "assets/leaves.png": {
+      "hash": "e3a5d54e0639",
+      "width": 151,
+      "height": 134,
+      "bytes": 52110,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/leaves-e3a5d54e0639-128.webp",
+          "avif": "assets/optimized/leaves-e3a5d54e0639-128.avif"
+        },
+        {
+          "width": 151,
+          "webp": "assets/optimized/leaves-e3a5d54e0639-151.webp",
+          "avif": "assets/optimized/leaves-e3a5d54e0639-151.avif"
         }
       ]
     },
@@ -411,6 +373,44 @@
           "width": 1672,
           "webp": "assets/optimized/partnerships-meeting-091e54d98dc2-1672.webp",
           "avif": "assets/optimized/partnerships-meeting-091e54d98dc2-1672.avif"
+        }
+      ]
+    },
+    "assets/privacy-leaves.png": {
+      "hash": "7fc42e91b0bf",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1987229,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/privacy-leaves-7fc42e91b0bf-128.webp",
+          "avif": "assets/optimized/privacy-leaves-7fc42e91b0bf-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/privacy-leaves-7fc42e91b0bf-256.webp",
+          "avif": "assets/optimized/privacy-leaves-7fc42e91b0bf-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/privacy-leaves-7fc42e91b0bf-480.webp",
+          "avif": "assets/optimized/privacy-leaves-7fc42e91b0bf-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/privacy-leaves-7fc42e91b0bf-768.webp",
+          "avif": "assets/optimized/privacy-leaves-7fc42e91b0bf-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/privacy-leaves-7fc42e91b0bf-1280.webp",
+          "avif": "assets/optimized/privacy-leaves-7fc42e91b0bf-1280.avif"
+        },
+        {
+          "width": 1536,
+          "webp": "assets/optimized/privacy-leaves-7fc42e91b0bf-1536.webp",
+          "avif": "assets/optimized/privacy-leaves-7fc42e91b0bf-1536.avif"
         }
       ]
     },
@@ -642,6 +642,49 @@
         }
       ]
     },
+    "assets/hero.png": {
+      "hash": "c191d37500cd",
+      "width": 1938,
+      "height": 812,
+      "bytes": 2217580,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/hero-c191d37500cd-128.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/hero-c191d37500cd-256.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/hero-c191d37500cd-480.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/hero-c191d37500cd-768.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/hero-c191d37500cd-1280.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-1280.avif"
+        },
+        {
+          "width": 1920,
+          "webp": "assets/optimized/hero-c191d37500cd-1920.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-1920.avif"
+        },
+        {
+          "width": 1938,
+          "webp": "assets/optimized/hero-c191d37500cd-1938.webp",
+          "avif": "assets/optimized/hero-c191d37500cd-1938.avif"
+        }
+      ]
+    },
     "assets/products-hero-scene.png": {
       "hash": "10d4cb810482",
       "width": 1860,
@@ -791,6 +834,11 @@
           "width": 1920,
           "webp": "assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.webp",
           "avif": "assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif"
+        },
+        {
+          "width": 2172,
+          "webp": "assets/optimized/products-conversation-banner-4d5a0d8e3633-2172.webp",
+          "avif": "assets/optimized/products-conversation-banner-4d5a0d8e3633-2172.avif"
         }
       ]
     },
@@ -829,6 +877,54 @@
           "width": 1920,
           "webp": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.webp",
           "avif": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif"
+        },
+        {
+          "width": 2172,
+          "webp": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-2172.webp",
+          "avif": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-2172.avif"
+        }
+      ]
+    },
+    "assets/Sri Lankan Resource Recovery Partnership.png": {
+      "hash": "d235df879dd4",
+      "width": 2172,
+      "height": 724,
+      "bytes": 2066472,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif"
+        },
+        {
+          "width": 1920,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif"
+        },
+        {
+          "width": 2172,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-2172.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-2172.avif"
         }
       ]
     },
@@ -867,44 +963,11 @@
           "width": 1920,
           "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-1920.webp",
           "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-1920.avif"
-        }
-      ]
-    },
-    "assets/Sunlit customer service desk call.png": {
-      "hash": "f3709fa74a0b",
-      "width": 2061,
-      "height": 763,
-      "bytes": 1924870,
-      "variants": [
-        {
-          "width": 128,
-          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-128.webp",
-          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-128.avif"
         },
         {
-          "width": 256,
-          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-256.webp",
-          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-256.avif"
-        },
-        {
-          "width": 480,
-          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-480.webp",
-          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-480.avif"
-        },
-        {
-          "width": 768,
-          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-768.webp",
-          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-768.avif"
-        },
-        {
-          "width": 1280,
-          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1280.webp",
-          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1280.avif"
-        },
-        {
-          "width": 1920,
-          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1920.webp",
-          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1920.avif"
+          "width": 2172,
+          "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-2172.webp",
+          "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-2172.avif"
         }
       ]
     },
@@ -1174,41 +1237,46 @@
         }
       ]
     },
-    "assets/Sri Lankan Resource Recovery Partnership.png": {
-      "hash": "d235df879dd4",
-      "width": 2172,
-      "height": 724,
-      "bytes": 2066472,
+    "assets/Sunlit customer service desk call.png": {
+      "hash": "f3709fa74a0b",
+      "width": 2061,
+      "height": 763,
+      "bytes": 1924870,
       "variants": [
         {
           "width": 128,
-          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp",
-          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif"
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-128.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-128.avif"
         },
         {
           "width": 256,
-          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp",
-          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif"
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-256.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-256.avif"
         },
         {
           "width": 480,
-          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp",
-          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-480.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-480.avif"
         },
         {
           "width": 768,
-          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp",
-          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif"
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-768.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-768.avif"
         },
         {
           "width": 1280,
-          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp",
-          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif"
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1280.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1280.avif"
         },
         {
           "width": 1920,
-          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp",
-          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif"
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1920.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-1920.avif"
+        },
+        {
+          "width": 2061,
+          "webp": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-2061.webp",
+          "avif": "assets/optimized/sunlit-customer-service-desk-call-f3709fa74a0b-2061.avif"
         }
       ]
     }
@@ -1270,16 +1338,22 @@
       "bytes": 5220097,
       "variants": [
         {
+          "height": 240,
+          "src": "assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-240.mp4",
+          "bytes": 1535351
+        },
+        {
           "height": 360,
-          "src": "assets/optimized/create-a-single-15-second-premium-indust-911416c30638-360.mp4",
-          "bytes": 3294677
+          "src": "assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "bytes": 2738068
         },
         {
           "height": 480,
-          "src": "assets/optimized/create-a-single-15-second-premium-indust-911416c30638-480.mp4",
-          "bytes": 5030950
+          "src": "assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+          "bytes": 4378717
         }
-      ]
+      ],
+      "encoding": "seek-v2"
     },
     "assets/Drone_video_of_industrial_facility_20261026152526.mp4": {
       "hash": "b94e40b963ce",

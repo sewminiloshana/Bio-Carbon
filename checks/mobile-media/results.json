@@ -1,0 +1,340 @@
+{
+  "results": [
+    {
+      "name": "Sharp 3x images on ordinary mobile 3G: /",
+      "passed": true,
+      "detail": {
+        "undersized": [],
+        "sourceLimited": [
+          {
+            "src": "http://127.0.0.1:4174/assets/optimized/char-ae045205112f-600.avif",
+            "pixels": 600,
+            "required": 1035,
+            "original": 600
+          },
+          {
+            "src": "http://127.0.0.1:4174/assets/optimized/hero-c191d37500cd-1938.avif",
+            "pixels": 1938,
+            "required": 3508,
+            "original": 1938
+          }
+        ],
+        "compact": false,
+        "overflow": false,
+        "hero": "linear-gradient(rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.94) 40%, rgba(255, 255, 255, 0.72) 65%, rgba(255, 255, 255, 0.125) 82%), image-set(url(\"http://127.0.0.1:4174/assets/optimized/hero-c191d37500cd-1920.avif\") 1dppx type(\"image/avif\"), url(\"http://127.0.0.1:4174/assets/optimized/hero-c191d37500cd-1920.webp\") 1dppx type(\"image/webp\"))"
+      }
+    },
+    {
+      "name": "High-density mobile hero uses the detailed source",
+      "passed": true,
+      "detail": "linear-gradient(rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.94) 40%, rgba(255, 255, 255, 0.72) 65%, rgba(255, 255, 255, 0.125) 82%), image-set(url(\"http://127.0.0.1:4174/assets/optimized/hero-c191d37500cd-1920.avif\") 1dppx type(\"image/avif\"), url(\"http://127.0.0.1:4174/assets/optimized/hero-c191d37500cd-1920.webp\") 1dppx type(\"image/webp\"))"
+    },
+    {
+      "name": "Sharp 3x images on ordinary mobile 3G: /about",
+      "passed": true,
+      "detail": {
+        "undersized": [],
+        "sourceLimited": [
+          {
+            "src": "http://127.0.0.1:4174/assets/optimized/collaborative-recycling-plant-inspection-d982e100e27a-1672.avif",
+            "pixels": 1672,
+            "required": 2310,
+            "original": 1672
+          },
+          {
+            "src": "http://127.0.0.1:4174/assets/optimized/manju-haththotuwa-a93c1232dd0c-199.avif",
+            "pixels": 199,
+            "required": 406,
+            "original": 199
+          },
+          {
+            "src": "http://127.0.0.1:4174/assets/optimized/project-8b4eb11a17fe-1915.avif",
+            "pixels": 1915,
+            "required": 2215,
+            "original": 1915
+          }
+        ],
+        "compact": false,
+        "overflow": false,
+        "hero": null
+      }
+    },
+    {
+      "name": "Sharp 3x images on ordinary mobile 3G: /technology",
+      "passed": true,
+      "detail": {
+        "undersized": [],
+        "sourceLimited": [
+          {
+            "src": "http://127.0.0.1:4174/assets/optimized/project-8b4eb11a17fe-1915.avif",
+            "pixels": 1915,
+            "required": 4557,
+            "original": 1915
+          }
+        ],
+        "compact": false,
+        "overflow": false,
+        "hero": null
+      }
+    },
+    {
+      "name": "Sharp 3x images on ordinary mobile 3G: /products",
+      "passed": true,
+      "detail": {
+        "undersized": [],
+        "sourceLimited": [],
+        "compact": false,
+        "overflow": false,
+        "hero": null
+      }
+    },
+    {
+      "name": "Sharp 3x images on ordinary mobile 3G: /projects",
+      "passed": true,
+      "detail": {
+        "undersized": [],
+        "sourceLimited": [
+          {
+            "src": "http://127.0.0.1:4174/assets/optimized/project-8b4eb11a17fe-1915.avif",
+            "pixels": 1915,
+            "required": 4038,
+            "original": 1915
+          }
+        ],
+        "compact": false,
+        "overflow": false,
+        "hero": null
+      }
+    },
+    {
+      "name": "Sharp 3x images on ordinary mobile 3G: /partnerships",
+      "passed": true,
+      "detail": {
+        "undersized": [],
+        "sourceLimited": [
+          {
+            "src": "http://127.0.0.1:4174/assets/optimized/partnerships-meeting-091e54d98dc2-1672.avif",
+            "pixels": 1672,
+            "required": 2896,
+            "original": 1672
+          }
+        ],
+        "compact": false,
+        "overflow": false,
+        "hero": null
+      }
+    },
+    {
+      "name": "Sharp 3x images on ordinary mobile 3G: /contact",
+      "passed": true,
+      "detail": {
+        "undersized": [],
+        "sourceLimited": [],
+        "compact": false,
+        "overflow": false,
+        "hero": null
+      }
+    },
+    {
+      "name": "Sharp 3x images on ordinary mobile 3G: /privacy",
+      "passed": true,
+      "detail": {
+        "undersized": [],
+        "sourceLimited": [],
+        "compact": false,
+        "overflow": false,
+        "hero": null
+      }
+    },
+    {
+      "name": "Play button advances real decoded video frames",
+      "passed": true,
+      "detail": {
+        "before": {
+          "time": 0.1111,
+          "paused": false,
+          "frames": 7,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.0014233502538071065,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        },
+        "after": {
+          "time": 0.5203,
+          "paused": false,
+          "frames": 17,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.01009746192893401,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        }
+      }
+    },
+    {
+      "name": "Pause button stops the video",
+      "passed": true,
+      "detail": {
+        "paused": {
+          "time": 0.5663,
+          "paused": true,
+          "frames": 18,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.011132994923857869,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        },
+        "still": {
+          "time": 0.5663,
+          "paused": true,
+          "frames": 18,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.011132994923857869,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        }
+      }
+    },
+    {
+      "name": "Touch drag seeks and continues playing real frames",
+      "passed": true,
+      "detail": {
+        "before": {
+          "time": 14.7792,
+          "paused": false,
+          "frames": 104,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.30000943387695744,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        },
+        "after": {
+          "time": 15.1959,
+          "paused": false,
+          "frames": 114,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.3081015228426396,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        }
+      }
+    },
+    {
+      "name": "Blocked mobile playback offers a Play retry",
+      "passed": true
+    },
+    {
+      "name": "A direct tap retries blocked playback successfully",
+      "passed": true,
+      "detail": {
+        "before": {
+          "time": 15.2686,
+          "paused": false,
+          "frames": 116,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.30878578680203045,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        },
+        "after": {
+          "time": 15.6783,
+          "paused": false,
+          "frames": 126,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.3179553299492386,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        }
+      }
+    },
+    {
+      "name": "Play starts even when lazy-loading observers do not fire",
+      "passed": true,
+      "detail": {
+        "before": {
+          "time": 0,
+          "paused": false,
+          "frames": 0,
+          "ready": 0,
+          "quality": "360",
+          "progress": 0,
+          "status": "Loading video…",
+          "src": "",
+          "buffered": 0,
+          "duration": null
+        },
+        "after": {
+          "time": 0.4156,
+          "paused": false,
+          "frames": 14,
+          "ready": 4,
+          "quality": "360",
+          "progress": 0.008335025380710659,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        }
+      }
+    },
+    {
+      "name": "Throttled 2G streams the light video before full download",
+      "passed": true,
+      "detail": {
+        "before": {
+          "time": 0,
+          "paused": false,
+          "frames": 0,
+          "ready": 0,
+          "quality": "240",
+          "progress": 0,
+          "status": "Loading video…",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-240.mp4",
+          "buffered": 0,
+          "duration": null
+        },
+        "after": {
+          "time": 1.019,
+          "paused": false,
+          "frames": 30,
+          "ready": 3,
+          "quality": "240",
+          "progress": 0.020245685279187818,
+          "status": "",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-240.mp4",
+          "buffered": 3.346,
+          "duration": 49.25
+        }
+      }
+    },
+    {
+      "name": "No mobile script errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "failures": []
+}

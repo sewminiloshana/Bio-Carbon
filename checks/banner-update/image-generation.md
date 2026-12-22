@@ -12,7 +12,7 @@ The two supplied photographs are used unchanged:
 
 All three images have AVIF and WebP renditions at 128, 256, 480, 768, 1280,
 and 1920px, recorded in `content/media-manifest.json`. Slow connections use
-the compact 480px rendition; normal connections use native responsive selection.
+the compact 768px rendition; normal connections use native responsive selection.
 The original images and the other page imagery are preserved.
 
 ## Final generation prompt

@@ -119,6 +119,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
   functionality.keyboardProcess=await evaluate(`document.querySelector('#circular-process').dataset.stage===String(document.querySelectorAll('.process-chapters button').length)`);
   await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Home',code:'Home',windowsVirtualKeyCode:36});
   await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Home',code:'Home',windowsVirtualKeyCode:36});
+  await evaluate(`(async()=>{const p=document.querySelector('#circular-process').circularProcess;if(p.pauseVideo)p.pauseVideo();for(let i=0;i<200&&p.video&&(p.video.seeking||p.video.currentTime>.25);i++)await new Promise(r=>setTimeout(r,25));})()`);
   const ring=await evaluate(`(()=>{const e=document.querySelector('.process-orbit');e.scrollIntoView({block:'center',behavior:'instant'});const r=e.getBoundingClientRect(),m=document.querySelector('.process-marker').getBoundingClientRect();return {x:m.x+m.width/2,y:m.y+m.height/2,cx:r.x+r.width/2,cy:r.y+r.height/2,radius:r.width*.433333}})()`);
   await send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:ring.x,y:ring.y,id:1}]});
   for(let i=1;i<=6;i++) {const angle=(-90+15*i)*Math.PI/180;await send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:ring.cx+ring.radius*Math.cos(angle),y:ring.cy+ring.radius*Math.sin(angle),id:1}]});await delay(20);}

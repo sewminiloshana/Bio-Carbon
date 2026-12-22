@@ -17,6 +17,8 @@ for(const file of cssFiles){let source=fs.readFileSync(path.join(root,file),'utf
 for(const [width,media]of [[1920,''],[768,'@media(max-width:760px)'],[1280,'@media(min-width:761px) and (max-width:1280px)']]){
  css+=(media?media+'{':'')+':root{'+[...backgrounds].map(([key,e])=>`${key}:${urlSet(e,e===manifest.images['assets/hero.png']&&width===768?1280:width)};`).join('')+'}'+(media?'}':'')+'\n';
 }
+// Dense mobile screens need the original hero detail, not a stretched 480px photo.
+css+='@media(max-width:760px) and (min-resolution:1.5dppx){:root{'+[...backgrounds].filter(([,e])=>e===manifest.images['assets/hero.png']).map(([key,e])=>`${key}:${urlSet(e,1920)};`).join('')+'}}\n';
 css+='@media(prefers-reduced-data:reduce){:root{'+[...backgrounds].map(([key,e])=>`${key}:${urlSet(e,480)};`).join('')+'}}\n';
 css+=':root.media-save-data{'+[...backgrounds].map(([key,e])=>`${key}:${urlSet(e,480)};`).join('')+'}\n';
 // Preserve gradients and every other background layer while deferring photos.
@@ -37,7 +39,7 @@ html=html.replace(/<img\b([^>]*?)\bsrc="([^"]+)"([^>]*)>/g,(tag,before,source,af
  const critical=/fetchpriority="high"/.test(tag)||/class="[^"]*logo/.test(tag)||(!/loading="lazy"/.test(tag)&&/hero/.test(classes));
  const variants=entry.variants;const fallback=variants.find(v=>v.width>=768)||variants.at(-1);const srcset=format=>variants.map(v=>`/${v[format]} ${v.width}w`).join(', ');
  // Large content photos need more pixels than thumbnails, even on slow links.
- const smallWidth=/cause-photo-image/.test(classes)?768:480;
+ const smallWidth=/cause-photo-image|home-contact-image/.test(classes)?768:480;
  const small=variants.filter(v=>v.width<=smallWidth).at(-1)||variants[0];
  return `<picture data-bcf-image><source media="(prefers-reduced-data: reduce)" type="image/avif" srcset="/${small.avif}"><source media="(prefers-reduced-data: reduce)" type="image/webp" srcset="/${small.webp}"><source type="image/avif" srcset="${srcset('avif')}" sizes="${sizes}" data-small-src="/${small.avif}"><source type="image/webp" srcset="${srcset('webp')}" sizes="${sizes}" data-small-src="/${small.webp}"><img${attrs} src="/${fallback.webp}" srcset="${srcset('webp')}" sizes="${sizes}" width="${entry.width}" height="${entry.height}" loading="${critical?'eager':'lazy'}" decoding="async" data-small-src="/${small.webp}" data-original="${escape(source)}"></picture>`;
 });

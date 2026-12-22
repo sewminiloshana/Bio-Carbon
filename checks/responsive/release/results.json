@@ -98,7 +98,7 @@
           "x": 0,
           "y": 7647,
           "w": 320,
-          "h": 562
+          "h": 642
         }
       ],
       "menuVisible": true,
@@ -218,7 +218,7 @@
           "x": 0,
           "y": 7575,
           "w": 320,
-          "h": 470
+          "h": 550
         }
       ],
       "menuVisible": true,
@@ -423,7 +423,7 @@
           "x": 0,
           "y": 2380,
           "w": 320,
-          "h": 437
+          "h": 517
         }
       ],
       "menuVisible": true,
@@ -469,7 +469,7 @@
           "x": 0,
           "y": 2735,
           "w": 320,
-          "h": 377
+          "h": 457
         }
       ],
       "menuVisible": true,
@@ -572,7 +572,7 @@
           "x": 0,
           "y": 7193,
           "w": 360,
-          "h": 504
+          "h": 584
         }
       ],
       "menuVisible": true,
@@ -692,7 +692,7 @@
           "x": 0,
           "y": 6827,
           "w": 360,
-          "h": 444
+          "h": 524
         }
       ],
       "menuVisible": true,
@@ -897,7 +897,7 @@
           "x": 0,
           "y": 2295,
           "w": 360,
-          "h": 437
+          "h": 517
         }
       ],
       "menuVisible": true,
@@ -943,7 +943,7 @@
           "x": 0,
           "y": 2529,
           "w": 360,
-          "h": 377
+          "h": 457
         }
       ],
       "menuVisible": true,
@@ -1046,7 +1046,7 @@
           "x": 0,
           "y": 7188,
           "w": 375,
-          "h": 504
+          "h": 584
         }
       ],
       "menuVisible": true,
@@ -1166,7 +1166,7 @@
           "x": 0,
           "y": 6616,
           "w": 375,
-          "h": 444
+          "h": 524
         }
       ],
       "menuVisible": true,
@@ -1371,7 +1371,7 @@
           "x": 0,
           "y": 2238,
           "w": 375,
-          "h": 437
+          "h": 517
         }
       ],
       "menuVisible": true,
@@ -1417,7 +1417,7 @@
           "x": 0,
           "y": 2476,
           "w": 375,
-          "h": 377
+          "h": 457
         }
       ],
       "menuVisible": true,
@@ -1520,7 +1520,7 @@
           "x": 0,
           "y": 7208,
           "w": 390,
-          "h": 504
+          "h": 584
         }
       ],
       "menuVisible": true,
@@ -1640,7 +1640,7 @@
           "x": 0,
           "y": 6493,
           "w": 390,
-          "h": 444
+          "h": 524
         }
       ],
       "menuVisible": true,
@@ -1845,7 +1845,7 @@
           "x": 0,
           "y": 2212,
           "w": 390,
-          "h": 405
+          "h": 485
         }
       ],
       "menuVisible": true,
@@ -1891,7 +1891,7 @@
           "x": 0,
           "y": 2450,
           "w": 390,
-          "h": 377
+          "h": 457
         }
       ],
       "menuVisible": true,
@@ -1994,7 +1994,7 @@
           "x": 0,
           "y": 7186,
           "w": 414,
-          "h": 444
+          "h": 524
         }
       ],
       "menuVisible": true,
@@ -2114,7 +2114,7 @@
           "x": 0,
           "y": 6242,
           "w": 414,
-          "h": 444
+          "h": 524
         }
       ],
       "menuVisible": true,
@@ -2319,7 +2319,7 @@
           "x": 0,
           "y": 2212,
           "w": 414,
-          "h": 405
+          "h": 485
         }
       ],
       "menuVisible": true,
@@ -2365,7 +2365,7 @@
           "x": 0,
           "y": 2339,
           "w": 414,
-          "h": 377
+          "h": 457
         }
       ],
       "menuVisible": true,
@@ -2468,7 +2468,7 @@
           "x": 0,
           "y": 7225,
           "w": 430,
-          "h": 447
+          "h": 527
         }
       ],
       "menuVisible": true,
@@ -2588,7 +2588,7 @@
           "x": 0,
           "y": 6244,
           "w": 430,
-          "h": 447
+          "h": 527
         }
       ],
       "menuVisible": true,
@@ -2793,7 +2793,7 @@
           "x": 0,
           "y": 2220,
           "w": 430,
-          "h": 406
+          "h": 486
         }
       ],
       "menuVisible": true,
@@ -2839,7 +2839,7 @@
           "x": 0,
           "y": 2289,
           "w": 430,
-          "h": 380
+          "h": 460
         }
       ],
       "menuVisible": true,
@@ -2942,7 +2942,7 @@
           "x": 0,
           "y": 7177,
           "w": 540,
-          "h": 464
+          "h": 544
         }
       ],
       "menuVisible": true,
@@ -3062,7 +3062,7 @@
           "x": 0,
           "y": 5814,
           "w": 540,
-          "h": 464
+          "h": 544
         }
       ],
       "menuVisible": true,
@@ -3267,7 +3267,7 @@
           "x": 0,
           "y": 2164,
           "w": 540,
-          "h": 355
+          "h": 435
         }
       ],
       "menuVisible": true,
@@ -3313,7 +3313,7 @@
           "x": 0,
           "y": 2038,
           "w": 540,
-          "h": 397
+          "h": 477
         }
       ],
       "menuVisible": true,
@@ -3416,7 +3416,7 @@
           "x": 0,
           "y": 7004,
           "w": 600,
-          "h": 465
+          "h": 545
         }
       ],
       "menuVisible": true,
@@ -3536,7 +3536,7 @@
           "x": 0,
           "y": 5720,
           "w": 600,
-          "h": 465
+          "h": 545
         }
       ],
       "menuVisible": true,
@@ -3741,7 +3741,7 @@
           "x": 0,
           "y": 2171,
           "w": 600,
-          "h": 355
+          "h": 435
         }
       ],
       "menuVisible": true,
@@ -3787,7 +3787,7 @@
           "x": 0,
           "y": 1943,
           "w": 600,
-          "h": 398
+          "h": 478
         }
       ],
       "menuVisible": true,
@@ -3890,7 +3890,7 @@
           "x": 0,
           "y": 6960,
           "w": 760,
-          "h": 465
+          "h": 545
         }
       ],
       "menuVisible": true,
@@ -4010,7 +4010,7 @@
           "x": 0,
           "y": 5716,
           "w": 760,
-          "h": 465
+          "h": 545
         }
       ],
       "menuVisible": true,
@@ -4215,7 +4215,7 @@
           "x": 0,
           "y": 2144,
           "w": 760,
-          "h": 355
+          "h": 435
         }
       ],
       "menuVisible": true,
@@ -4261,7 +4261,7 @@
           "x": 0,
           "y": 1682,
           "w": 760,
-          "h": 398
+          "h": 478
         }
       ],
       "menuVisible": true,
@@ -19653,10 +19653,38 @@
     "legacyRedirect": true,
     "keyboardProcess": true,
     "nativeTouchProcess": true,
-    "nativeTouchMenu": false,
+    "nativeTouchMenu": true,
     "landscapeMenu": true,
     "revealAnimations": true,
     "existingBrowser": true
+  },
+  "interactionDetails": {
+    "beforeTouchMenu": {
+      "point": {
+        "x": 346.5625,
+        "y": 40
+      },
+      "hit": "<button class=\"menu\" aria-expanded=\"false\" aria-controls=\"navigation\" aria-label=\"Toggle navigation\">☰</button>",
+      "scrollY": 0,
+      "expanded": "false",
+      "focused": "process-marker",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "visualWidth": 390,
+        "visualHeight": 844
+      }
+    },
+    "afterTouchMenu": {
+      "expanded": "true",
+      "inert": false,
+      "scrollY": 0
+    },
+    "afterEscape": {
+      "expanded": "false",
+      "inert": true,
+      "scrollY": 0
+    }
   },
   "runtimeErrors": [],
   "desktopComparison": [
