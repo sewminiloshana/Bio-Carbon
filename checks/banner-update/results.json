@@ -1,0 +1,649 @@
+{
+  "results": [
+    {
+      "name": "products: framing, requested image, preserved hero, footer at 320px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/products-conversation-banner.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif",
+        "hero": "../assets/products-hero-scene.png",
+        "fit": "cover",
+        "position": "100% 50%",
+        "imageHeight": 240,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.avif 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.avif 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.avif 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.webp 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.webp 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.webp 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.webp 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "projects: framing, requested image, preserved hero, footer at 320px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan Resource Recovery Partnership.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif",
+        "hero": "../assets/project.png",
+        "fit": "cover",
+        "position": "100% 50%",
+        "imageHeight": 240,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "partnerships: framing, requested image, preserved hero, footer at 320px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan partners discuss recovered materials.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif",
+        "hero": "../assets/partnerships-meeting.png",
+        "fit": "cover",
+        "position": "80% 50%",
+        "imageHeight": 200,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.avif 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.avif 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.avif 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.webp 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.webp 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.webp 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.webp 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "products: framing, requested image, preserved hero, footer at 390px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/products-conversation-banner.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif",
+        "hero": "../assets/products-hero-scene.png",
+        "fit": "cover",
+        "position": "100% 50%",
+        "imageHeight": 240,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.avif 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.avif 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.avif 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.webp 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.webp 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.webp 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.webp 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "projects: framing, requested image, preserved hero, footer at 390px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan Resource Recovery Partnership.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif",
+        "hero": "../assets/project.png",
+        "fit": "cover",
+        "position": "100% 50%",
+        "imageHeight": 240,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "partnerships: framing, requested image, preserved hero, footer at 390px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan partners discuss recovered materials.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif",
+        "hero": "../assets/partnerships-meeting.png",
+        "fit": "cover",
+        "position": "80% 50%",
+        "imageHeight": 200,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.avif 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.avif 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.avif 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.webp 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.webp 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.webp 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.webp 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "products: framing, requested image, preserved hero, footer at 768px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/products-conversation-banner.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif",
+        "hero": "../assets/products-hero-scene.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 336.375,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.avif 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.avif 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.avif 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.webp 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.webp 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.webp 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.webp 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "projects: framing, requested image, preserved hero, footer at 768px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan Resource Recovery Partnership.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif",
+        "hero": "../assets/project.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 299.578125,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "partnerships: framing, requested image, preserved hero, footer at 768px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan partners discuss recovered materials.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif",
+        "hero": "../assets/partnerships-meeting.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 421.140625,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.avif 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.avif 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.avif 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.webp 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.webp 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.webp 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.webp 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "products: framing, requested image, preserved hero, footer at 1024px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/products-conversation-banner.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif",
+        "hero": "../assets/products-hero-scene.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 340.5,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.avif 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.avif 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.avif 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.webp 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.webp 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.webp 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.webp 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "projects: framing, requested image, preserved hero, footer at 1024px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan Resource Recovery Partnership.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif",
+        "hero": "../assets/project.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 340.5,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "partnerships: framing, requested image, preserved hero, footer at 1024px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan partners discuss recovered materials.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif",
+        "hero": "../assets/partnerships-meeting.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 462.0625,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.avif 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.avif 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.avif 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.webp 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.webp 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.webp 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.webp 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "products: framing, requested image, preserved hero, footer at 1440px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/products-conversation-banner.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif",
+        "hero": "../assets/products-hero-scene.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 352.03125,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.avif 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.avif 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.avif 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.webp 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.webp 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.webp 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.webp 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "projects: framing, requested image, preserved hero, footer at 1440px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan Resource Recovery Partnership.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif",
+        "hero": "../assets/project.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 352.03125,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "partnerships: framing, requested image, preserved hero, footer at 1440px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan partners discuss recovered materials.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif",
+        "hero": "../assets/partnerships-meeting.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 441.53125,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.avif 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.avif 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.avif 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.webp 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.webp 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.webp 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.webp 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "products: framing, requested image, preserved hero, footer at 1920px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/products-conversation-banner.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif",
+        "hero": "../assets/products-hero-scene.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 352.03125,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.avif 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.avif 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.avif 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/products-conversation-banner-4d5a0d8e3633-128.webp 128w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-256.webp 256w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp 480w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-768.webp 768w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.webp 1280w, ../assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "projects: framing, requested image, preserved hero, footer at 1920px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan Resource Recovery Partnership.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif",
+        "hero": "../assets/project.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 352.03125,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp 128w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp 256w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp 480w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp 768w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp 1280w, ../assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "partnerships: framing, requested image, preserved hero, footer at 1920px",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "original": "../assets/Sri Lankan partners discuss recovered materials.png",
+        "src": "http://127.0.0.1:4174/assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif",
+        "hero": "../assets/partnerships-meeting.png",
+        "fit": "contain",
+        "position": "100% 50%",
+        "imageHeight": 441.53125,
+        "actionInside": true,
+        "separatePhoto": true,
+        "renditions": [
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp"
+          },
+          {
+            "type": "image/avif",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.avif 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.avif 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.avif 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif 1920w"
+          },
+          {
+            "type": "image/webp",
+            "set": "../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.webp 128w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.webp 256w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp 480w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.webp 768w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.webp 1280w, ../assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.webp 1920w"
+          }
+        ]
+      }
+    },
+    {
+      "name": "products: throttled 2G loads compact image on a 2x screen",
+      "passed": true,
+      "detail": "http://127.0.0.1:4174/assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif"
+    },
+    {
+      "name": "projects: throttled 2G loads compact image on a 2x screen",
+      "passed": true,
+      "detail": "http://127.0.0.1:4174/assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+    },
+    {
+      "name": "partnerships: throttled 2G loads compact image on a 2x screen",
+      "passed": true,
+      "detail": "http://127.0.0.1:4174/assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif"
+    },
+    {
+      "name": "Desktop high-density display gets the largest rendition",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif",
+        "width": 1920
+      }
+    },
+    {
+      "name": "Native responsive image remains visible without JavaScript",
+      "passed": true
+    },
+    {
+      "name": "No page script errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "failures": []
+}

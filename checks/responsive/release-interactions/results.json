@@ -1,0 +1,49 @@
+{
+  "phase": "after",
+  "origin": "http://127.0.0.1:4174",
+  "widths": [],
+  "results": [],
+  "functionality": {
+    "productTabs": true,
+    "carousel": true,
+    "process": true,
+    "contact": true,
+    "legacyRedirect": true,
+    "keyboardProcess": true,
+    "nativeTouchProcess": true,
+    "nativeTouchMenu": true,
+    "landscapeMenu": true,
+    "revealAnimations": true,
+    "existingBrowser": true
+  },
+  "interactionDetails": {
+    "beforeTouchMenu": {
+      "point": {
+        "x": 346.5625,
+        "y": 40
+      },
+      "hit": "<button class=\"menu\" aria-expanded=\"false\" aria-controls=\"navigation\" aria-label=\"Toggle navigation\">☰</button>",
+      "scrollY": 0,
+      "expanded": "false",
+      "focused": "process-marker",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "visualWidth": 390,
+        "visualHeight": 844
+      }
+    },
+    "afterTouchMenu": {
+      "expanded": "true",
+      "inert": false,
+      "scrollY": 0
+    },
+    "afterEscape": {
+      "expanded": "false",
+      "inert": true,
+      "scrollY": 0
+    }
+  },
+  "runtimeErrors": [],
+  "desktopComparison": []
+}

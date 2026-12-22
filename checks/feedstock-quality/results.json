@@ -1,0 +1,820 @@
+{
+  "results": [
+    {
+      "name": "large-photo: sufficient pixels at 320px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-768.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 768,
+        "required": 280,
+        "originalWidth": 280,
+        "rect": {
+          "width": 280,
+          "height": 280
+        },
+        "bytes": 49947,
+        "durationMs": 7
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 320px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-768.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 768,
+        "required": 83,
+        "originalWidth": 77,
+        "rect": {
+          "width": 83,
+          "height": 83
+        },
+        "bytes": 49947,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 320px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-768.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 768,
+        "required": 278,
+        "originalWidth": 278,
+        "rect": {
+          "width": 278,
+          "height": 200
+        },
+        "bytes": 49947,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 320px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1280,
+        "required": 560,
+        "originalWidth": 280,
+        "rect": {
+          "width": 280,
+          "height": 280
+        },
+        "bytes": 89687,
+        "durationMs": 6
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 320px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1280,
+        "required": 165,
+        "originalWidth": 77,
+        "rect": {
+          "width": 83,
+          "height": 83
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 320px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1280,
+        "required": 556,
+        "originalWidth": 278,
+        "rect": {
+          "width": 278,
+          "height": 200
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 390px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1280,
+        "required": 347,
+        "originalWidth": 347,
+        "rect": {
+          "width": 347,
+          "height": 280
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 390px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1280,
+        "required": 105,
+        "originalWidth": 99,
+        "rect": {
+          "width": 105,
+          "height": 105
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 390px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1280,
+        "required": 345,
+        "originalWidth": 345,
+        "rect": {
+          "width": 345,
+          "height": 200
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 390px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1280,
+        "required": 694,
+        "originalWidth": 347,
+        "rect": {
+          "width": 347,
+          "height": 280
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 390px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1280,
+        "required": 210,
+        "originalWidth": 99,
+        "rect": {
+          "width": 105,
+          "height": 105
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 390px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1280,
+        "required": 690,
+        "originalWidth": 345,
+        "rect": {
+          "width": 345,
+          "height": 200
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 768px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1280,
+        "required": 343,
+        "originalWidth": 343,
+        "rect": {
+          "width": 343,
+          "height": 450
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 768px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1280,
+        "required": 128,
+        "originalWidth": 122,
+        "rect": {
+          "width": 128,
+          "height": 128
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 768px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1280,
+        "required": 718,
+        "originalWidth": 718,
+        "rect": {
+          "width": 718,
+          "height": 261
+        },
+        "bytes": 89687,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 768px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1672,
+        "required": 685,
+        "originalWidth": 343,
+        "rect": {
+          "width": 343,
+          "height": 450
+        },
+        "bytes": 121597,
+        "durationMs": 6
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 768px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1672,
+        "required": 255,
+        "originalWidth": 122,
+        "rect": {
+          "width": 128,
+          "height": 128
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 768px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1672,
+        "required": 1437,
+        "originalWidth": 718,
+        "rect": {
+          "width": 718,
+          "height": 261
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 1024px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1672,
+        "required": 476,
+        "originalWidth": 476,
+        "rect": {
+          "width": 476,
+          "height": 348
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 1024px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1672,
+        "required": 179,
+        "originalWidth": 173,
+        "rect": {
+          "width": 179,
+          "height": 179
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 1024px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1672,
+        "required": 974,
+        "originalWidth": 974,
+        "rect": {
+          "width": 974,
+          "height": 300
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 1024px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1672,
+        "required": 952,
+        "originalWidth": 476,
+        "rect": {
+          "width": 476,
+          "height": 348
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 1024px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1672,
+        "required": 358,
+        "originalWidth": 173,
+        "rect": {
+          "width": 179,
+          "height": 179
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 1024px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1672,
+        "required": 1948,
+        "originalWidth": 974,
+        "rect": {
+          "width": 974,
+          "height": 300
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 1440px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1672,
+        "required": 561,
+        "originalWidth": 561,
+        "rect": {
+          "width": 561,
+          "height": 351
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 1440px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1672,
+        "required": 215,
+        "originalWidth": 209,
+        "rect": {
+          "width": 215,
+          "height": 215
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 1440px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1672,
+        "required": 343,
+        "originalWidth": 343,
+        "rect": {
+          "width": 343,
+          "height": 195
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 1440px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1672,
+        "required": 1122,
+        "originalWidth": 561,
+        "rect": {
+          "width": 561,
+          "height": 351
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 1440px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1672,
+        "required": 430,
+        "originalWidth": 209,
+        "rect": {
+          "width": 215,
+          "height": 215
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 1440px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1672,
+        "required": 687,
+        "originalWidth": 343,
+        "rect": {
+          "width": 343,
+          "height": 195
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 1920px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1672,
+        "required": 561,
+        "originalWidth": 561,
+        "rect": {
+          "width": 561,
+          "height": 351
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: sharper source with unchanged layout",
+      "passed": true,
+      "detail": {
+        "before": {
+          "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-256.avif",
+          "sizes": "(max-width: 760px) 150px, 220px",
+          "pixels": 256,
+          "required": 561,
+          "originalWidth": 561,
+          "rect": {
+            "width": 561,
+            "height": 351
+          },
+          "bytes": 10783,
+          "durationMs": 25
+        },
+        "after": {
+          "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+          "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+          "pixels": 1672,
+          "required": 561,
+          "originalWidth": 561,
+          "rect": {
+            "width": 561,
+            "height": 351
+          },
+          "bytes": 121597,
+          "durationMs": 0
+        }
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 1920px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1672,
+        "required": 215,
+        "originalWidth": 209,
+        "rect": {
+          "width": 215,
+          "height": 215
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sharper source with unchanged layout",
+      "passed": true,
+      "detail": {
+        "before": {
+          "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-256.avif",
+          "sizes": "(max-width: 760px) 150px, 220px",
+          "pixels": 256,
+          "required": 215,
+          "originalWidth": 209,
+          "rect": {
+            "width": 215,
+            "height": 215
+          },
+          "bytes": 10783,
+          "durationMs": 0
+        },
+        "after": {
+          "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+          "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+          "pixels": 1672,
+          "required": 215,
+          "originalWidth": 209,
+          "rect": {
+            "width": 215,
+            "height": 215
+          },
+          "bytes": 121597,
+          "durationMs": 0
+        }
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 1920px / 1x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1672,
+        "required": 343,
+        "originalWidth": 343,
+        "rect": {
+          "width": 343,
+          "height": 195
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sharper source with unchanged layout",
+      "passed": true,
+      "detail": {
+        "before": {
+          "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-256.avif",
+          "sizes": "(max-width: 760px) 150px, 220px",
+          "pixels": 256,
+          "required": 343,
+          "originalWidth": 343,
+          "rect": {
+            "width": 343,
+            "height": 195
+          },
+          "bytes": 10783,
+          "durationMs": 0
+        },
+        "after": {
+          "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+          "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+          "pixels": 1672,
+          "required": 343,
+          "originalWidth": 343,
+          "rect": {
+            "width": 343,
+            "height": 195
+          },
+          "bytes": 121597,
+          "durationMs": 0
+        }
+      }
+    },
+    {
+      "name": "large-photo: sufficient pixels at 1920px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1672,
+        "required": 1122,
+        "originalWidth": 561,
+        "rect": {
+          "width": 561,
+          "height": 351
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "feedstock-circle: sufficient pixels at 1920px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 1672,
+        "required": 430,
+        "originalWidth": 209,
+        "rect": {
+          "width": 215,
+          "height": 215
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "technology-stage: sufficient pixels at 1920px / 2x",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1672.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1672,
+        "required": 687,
+        "originalWidth": 343,
+        "rect": {
+          "width": 343,
+          "height": 195
+        },
+        "bytes": 121597,
+        "durationMs": 0
+      }
+    },
+    {
+      "name": "large-photo: loaded successfully on throttled 2G",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-768.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 768,
+        "required": 694,
+        "originalWidth": 347,
+        "rect": {
+          "width": 347,
+          "height": 280
+        },
+        "bytes": 49947,
+        "durationMs": 5262
+      }
+    },
+    {
+      "name": "large-photo: returns to sharp images when connection improves",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 760px) max(560px, calc(100vw - 48px)), 720px",
+        "pixels": 1280,
+        "required": 694,
+        "originalWidth": 347,
+        "rect": {
+          "width": 347,
+          "height": 280
+        },
+        "bytes": 89687,
+        "durationMs": 9
+      }
+    },
+    {
+      "name": "feedstock-circle: loaded successfully on throttled 2G",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-480.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 480,
+        "required": 210,
+        "originalWidth": 99,
+        "rect": {
+          "width": 105,
+          "height": 105
+        },
+        "bytes": 27939,
+        "durationMs": 4729
+      }
+    },
+    {
+      "name": "feedstock-circle: returns to sharp images when connection improves",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-480.avif",
+        "sizes": "(max-width: 760px) max(160px, calc((100vw - 80px) * .6)), (max-width: 1100px) 320px, 384px",
+        "pixels": 480,
+        "required": 210,
+        "originalWidth": 99,
+        "rect": {
+          "width": 105,
+          "height": 105
+        },
+        "bytes": 27939,
+        "durationMs": 4729
+      }
+    },
+    {
+      "name": "technology-stage: loaded successfully on throttled 2G",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-480.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 480,
+        "required": 690,
+        "originalWidth": 345,
+        "rect": {
+          "width": 345,
+          "height": 200
+        },
+        "bytes": 27939,
+        "durationMs": 3065
+      }
+    },
+    {
+      "name": "technology-stage: returns to sharp images when connection improves",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/technology-feedstock-90af1c3ac981-1280.avif",
+        "sizes": "(max-width: 1024px) max(570px, calc(100vw - 48px)), (max-width: 1200px) 50vw, 570px",
+        "pixels": 1280,
+        "required": 690,
+        "originalWidth": 345,
+        "rect": {
+          "width": 345,
+          "height": 200
+        },
+        "bytes": 89687,
+        "durationMs": 16
+      }
+    },
+    {
+      "name": "No page script errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "failures": []
+}

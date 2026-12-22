@@ -8,9 +8,13 @@ function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(d=>d
 const sources=[...files(path.join(root,'pages')),...files(path.join(root,'partials')),...files(path.join(root,'content')),...fs.readdirSync(root).filter(n=>/\.(css|js)$/.test(n)).map(n=>path.join(root,n))].filter(f=>!f.endsWith('media-manifest.json')).map(f=>fs.readFileSync(f,'utf8')).join('\n');
 const assets=files(path.join(root,'assets')).filter(f=>/\.(png|jpe?g|webp|mp4)$/i.test(f)&&sources.includes(path.basename(f)));
 function name(file){const relative=path.relative(root,file).replaceAll('\\','/');const hash=crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0,12);return {relative,hash,stem:path.basename(file,path.extname(file)).toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,65)+'-'+hash};}
-async function image(file){const {relative,hash,stem}=name(file);if(old.images?.[relative]?.hash===hash&&old.images[relative].variants.every(v=>fs.existsSync(path.join(root,v.webp))&&fs.existsSync(path.join(root,v.avif)))){manifest.images[relative]=old.images[relative];return;}
- const m=await sharp(file).metadata();const portrait=/partner|kirby|leader|founder|board|director/i.test(relative);const widths=[128,256,480,768,1280,1920].filter(w=>w<m.width&&(!portrait||w<=768));widths.push(Math.min(m.width,portrait?768:1920));const variants=[];
- for(const width of [...new Set(widths)]){const base=`assets/optimized/${stem}-${width}`;await sharp(file).rotate().resize({width,withoutEnlargement:true}).webp({quality:84,effort:5}).toFile(path.join(root,base+'.webp'));await sharp(file).rotate().resize({width,withoutEnlargement:true}).avif({quality:57,effort:4}).toFile(path.join(root,base+'.avif'));variants.push({width,webp:base+'.webp',avif:base+'.avif'});}
+async function image(file){const {relative,hash,stem}=name(file);
+ const m=await sharp(file).metadata();const portrait=/kirby|gunawardene|haththotuwa|kurumbalapitiya|portrait|founder|director/i.test(relative);const widths=[128,256,480,768,1280,1920].filter(w=>w<m.width&&(!portrait||w<=768));widths.push(Math.min(m.width,portrait?768:1920));
+ const previous=old.images?.[relative]?.hash===hash?old.images[relative]:null;
+ const variants=previous?.variants.filter(v=>fs.existsSync(path.join(root,v.webp))&&fs.existsSync(path.join(root,v.avif)))||[];
+ if([...new Set(widths)].every(width=>variants.some(v=>v.width===width))){manifest.images[relative]=previous;return;}
+ for(const width of [...new Set(widths)]){if(variants.some(v=>v.width===width))continue;const base=`assets/optimized/${stem}-${width}`;await sharp(file).rotate().resize({width,withoutEnlargement:true}).webp({quality:84,effort:5}).toFile(path.join(root,base+'.webp'));await sharp(file).rotate().resize({width,withoutEnlargement:true}).avif({quality:57,effort:4}).toFile(path.join(root,base+'.avif'));variants.push({width,webp:base+'.webp',avif:base+'.avif'});}
+ variants.sort((a,b)=>a.width-b.width);
  manifest.images[relative]={hash,width:m.width,height:m.height,bytes:fs.statSync(file).size,variants};console.log('Image',relative,variants.length);
 }
 function video(file){const {relative,hash,stem}=name(file);if(old.videos?.[relative]?.hash===hash&&old.videos[relative].variants.every(v=>fs.existsSync(path.join(root,v.src)))){manifest.videos[relative]=old.videos[relative];return;}

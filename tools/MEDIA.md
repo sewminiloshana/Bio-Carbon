@@ -17,6 +17,32 @@ Do not overwrite the source images/videos. If encoder settings change, version
 the generated filename suffix before publishing: immutable URLs must never be
 reused for different encodings. The regular build needs only Node and PowerShell.
 
+Wide banners use their full rendered width when selecting responsive images;
+mobile cover images reserve enough source pixels for their taller crop. Meeting
+photos receive landscape renditions through their source resolution. Query strings
+do not prevent an image from receiving responsive renditions.
+
+media-bootstrap.js runs inline before the parser discovers images. Save-Data,
+2G/3G, and reported downlinks below 1.5 Mbps select a single compact image up to
+480px, including on high-density screens. The large homepage cause photo uses
+768px (about 49 KB AVIF) to retain detail in its larger crop. Native lazy loading and reserved image
+dimensions remain in place. Failed AVIFs try WebP, a compact WebP, then the original;
+failed images retry the compact version when the browser returns online. The page
+content and calls to action remain usable while imagery is loading.
+When connection information improves, native image srcsets are restored so the
+browser can load a sharper rendition. Explicit Save-Data keeps compact images.
+
+Images are sized by their role, not by a filename shared between unrelated
+layouts. The cause photo, circular technology thumbnails, and Technology process
+photos have separate sizes rules that allow for cover cropping and display density.
+Run `node tools/check-feedstock-quality.cjs` for pixel coverage checks at 1x/2x,
+before/after screenshots, and throttled 2G plus connection-recovery checks.
+
+Focused closing-section and delivery regression checks:
+node tools/check-home-refresh.cjs
+Screenshots and results: checks/home-refresh/. Requires the temporary Puppeteer
+tools and a local Edge installation; runs against port 4174 by default.
+
 The performance scripts require a headless Chromium/Edge remote debugging port.
 Network tests use four isolated browsers at 9225–9228; layout tests use 9229 and
 delivery fallbacks use 9230. QA_ORIGIN selects the preview. Save the original

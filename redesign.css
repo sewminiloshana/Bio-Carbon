@@ -61,10 +61,15 @@
 .home-page .products .product-card .text-link span{color:#eebc00;font-size:23px}
 .home-page .live-project-banner{max-width:none;border-radius:0}
 .home-page .live-project-banner .project-banner-slide{min-height:370px;padding:48px max(7.5%,calc((100vw - 1140px)/2)) 65px}
-.home-page .home-partnership.section{max-width:none;margin:0;border-radius:0;padding:46px max(7.5%,calc((100vw - 1140px)/2));background:linear-gradient(90deg,#003f38ed,#003f38aa),url('assets/project.png') center/cover;gap:70px}
-.home-page main>.home-partnership.section:not(#circular-process) .eyebrow{color:#fff}
-.home-page .home-partnership h2{font-size:40px}
-.home-page .home-partnership-detail>p{font-size:15px;line-height:1.6}
+.home-page .home-partnership.section{max-width:none;margin:0;border-radius:0;padding:58px max(7.5%,calc((100vw - 1140px)/2));background:#f3f7f2;color:#07353b;border-block:1px solid #dce7dc;gap:70px}
+.home-page main>.home-partnership.section:not(#circular-process) .eyebrow{color:#17665d}
+.home-page .home-partnership h2{font-size:40px;line-height:1.14;letter-spacing:-1.5px}
+.home-page .home-partnership h2 span{color:#17665d}
+.home-page .home-partnership-detail{border-left:1px solid #cadbd1;padding-left:36px}
+.home-page .home-partnership-detail>p{font-size:15px;line-height:1.75;color:#526c65;margin-bottom:24px}
+.home-partnership-types{display:flex;flex-wrap:wrap;gap:10px 18px;list-style:none;margin:22px 0 0;padding:0}
+.home-partnership-types li{display:flex;align-items:center;gap:7px;font-size:12px;line-height:1.5;color:#426559}
+.home-partnership-types li::before{content:'';width:6px;height:6px;flex-shrink:0;border-radius:50%;background:#17665d;box-shadow:0 0 0 3px #ffd21a55}
 .home-page .contact.home-contact-banner{max-width:none;border-radius:0;margin:0;padding:48px max(7.5%,calc((100vw - 1140px)/2));min-height:310px}
 /* Inner-page refresh excludes Technology to retain the protected section's position. */
 .inner-page:not(.page-technology) .header .button,.inner-page:not(.page-technology) main>.section:not(.tech-process-section) .button{background:#ffd322;color:#123d46;border-color:#ffd322}

@@ -1,0 +1,407 @@
+{
+  "results": [
+    {
+      "name": "Joined footer, no overflow or partnership photo: 320 /",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": "none"
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 320 /about/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 320 /technology/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 320 /products/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 320 /projects/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 320 /partnerships/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 320 /contact/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 320 /privacy/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 390 /",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": "none"
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 390 /about/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 390 /technology/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 390 /products/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 390 /projects/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 390 /partnerships/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 390 /contact/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 390 /privacy/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 768 /",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": "none"
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 768 /about/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 768 /technology/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 768 /products/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 768 /projects/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 768 /partnerships/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 768 /contact/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 768 /privacy/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1440 /",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": "none"
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1440 /about/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1440 /technology/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1440 /products/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1440 /projects/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1440 /partnerships/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1440 /contact/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1440 /privacy/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1920 /",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": "none"
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1920 /about/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1920 /technology/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1920 /products/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1920 /projects/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1920 /partnerships/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1920 /contact/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Joined footer, no overflow or partnership photo: 1920 /privacy/",
+      "passed": true,
+      "detail": {
+        "overflow": false,
+        "gap": 0,
+        "background": null
+      }
+    },
+    {
+      "name": "Desktop banner uses full-width rendition",
+      "passed": true,
+      "detail": {
+        "current": "http://127.0.0.1:4174/assets/optimized/project-8b4eb11a17fe-1915.avif",
+        "sizes": "(max-width: 760px) 900px, 100vw",
+        "width": 1438
+      }
+    },
+    {
+      "name": "Failed AVIF recovers with WebP",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/project-8b4eb11a17fe-1280.webp",
+        "step": "1"
+      }
+    },
+    {
+      "name": "Failed optimized images recover with original",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/project.png",
+        "step": "3"
+      }
+    },
+    {
+      "name": "Throttled 2G / Save-Data banner loads compact 480px image",
+      "passed": true,
+      "detail": {
+        "src": "http://127.0.0.1:4174/assets/optimized/project-8b4eb11a17fe-480.avif",
+        "srcset": "./assets/optimized/project-8b4eb11a17fe-480.webp"
+      }
+    },
+    {
+      "name": "Nested-page image recovery uses document-relative URLs",
+      "passed": true
+    },
+    {
+      "name": "No page JavaScript errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "failures": []
+}

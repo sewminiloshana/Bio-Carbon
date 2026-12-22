@@ -33,34 +33,6 @@
         }
       ]
     },
-    "assets/char.png": {
-      "hash": "ae045205112f",
-      "width": 600,
-      "height": 375,
-      "bytes": 158429,
-      "variants": [
-        {
-          "width": 128,
-          "webp": "assets/optimized/char-ae045205112f-128.webp",
-          "avif": "assets/optimized/char-ae045205112f-128.avif"
-        },
-        {
-          "width": 256,
-          "webp": "assets/optimized/char-ae045205112f-256.webp",
-          "avif": "assets/optimized/char-ae045205112f-256.avif"
-        },
-        {
-          "width": 480,
-          "webp": "assets/optimized/char-ae045205112f-480.webp",
-          "avif": "assets/optimized/char-ae045205112f-480.avif"
-        },
-        {
-          "width": 600,
-          "webp": "assets/optimized/char-ae045205112f-600.webp",
-          "avif": "assets/optimized/char-ae045205112f-600.avif"
-        }
-      ]
-    },
     "assets/Aelian Gunawardene.jpg": {
       "hash": "875f3ef52972",
       "width": 1500,
@@ -96,6 +68,34 @@
           "width": 1500,
           "webp": "assets/optimized/aelian-gunawardene-875f3ef52972-1500.webp",
           "avif": "assets/optimized/aelian-gunawardene-875f3ef52972-1500.avif"
+        }
+      ]
+    },
+    "assets/char.png": {
+      "hash": "ae045205112f",
+      "width": 600,
+      "height": 375,
+      "bytes": 158429,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/char-ae045205112f-128.webp",
+          "avif": "assets/optimized/char-ae045205112f-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/char-ae045205112f-256.webp",
+          "avif": "assets/optimized/char-ae045205112f-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/char-ae045205112f-480.webp",
+          "avif": "assets/optimized/char-ae045205112f-480.avif"
+        },
+        {
+          "width": 600,
+          "webp": "assets/optimized/char-ae045205112f-600.webp",
+          "avif": "assets/optimized/char-ae045205112f-600.avif"
         }
       ]
     },
@@ -213,80 +213,6 @@
         }
       ]
     },
-    "assets/Kirby.jpg": {
-      "hash": "632dee781030",
-      "width": 1500,
-      "height": 1920,
-      "bytes": 320799,
-      "variants": [
-        {
-          "width": 128,
-          "webp": "assets/optimized/kirby-632dee781030-128.webp",
-          "avif": "assets/optimized/kirby-632dee781030-128.avif"
-        },
-        {
-          "width": 256,
-          "webp": "assets/optimized/kirby-632dee781030-256.webp",
-          "avif": "assets/optimized/kirby-632dee781030-256.avif"
-        },
-        {
-          "width": 480,
-          "webp": "assets/optimized/kirby-632dee781030-480.webp",
-          "avif": "assets/optimized/kirby-632dee781030-480.avif"
-        },
-        {
-          "width": 768,
-          "webp": "assets/optimized/kirby-632dee781030-768.webp",
-          "avif": "assets/optimized/kirby-632dee781030-768.avif"
-        }
-      ]
-    },
-    "assets/leaves.png": {
-      "hash": "e3a5d54e0639",
-      "width": 151,
-      "height": 134,
-      "bytes": 52110,
-      "variants": [
-        {
-          "width": 128,
-          "webp": "assets/optimized/leaves-e3a5d54e0639-128.webp",
-          "avif": "assets/optimized/leaves-e3a5d54e0639-128.avif"
-        },
-        {
-          "width": 151,
-          "webp": "assets/optimized/leaves-e3a5d54e0639-151.webp",
-          "avif": "assets/optimized/leaves-e3a5d54e0639-151.avif"
-        }
-      ]
-    },
-    "assets/logo.png": {
-      "hash": "4018c7801239",
-      "width": 748,
-      "height": 328,
-      "bytes": 40583,
-      "variants": [
-        {
-          "width": 128,
-          "webp": "assets/optimized/logo-4018c7801239-128.webp",
-          "avif": "assets/optimized/logo-4018c7801239-128.avif"
-        },
-        {
-          "width": 256,
-          "webp": "assets/optimized/logo-4018c7801239-256.webp",
-          "avif": "assets/optimized/logo-4018c7801239-256.avif"
-        },
-        {
-          "width": 480,
-          "webp": "assets/optimized/logo-4018c7801239-480.webp",
-          "avif": "assets/optimized/logo-4018c7801239-480.avif"
-        },
-        {
-          "width": 748,
-          "webp": "assets/optimized/logo-4018c7801239-748.webp",
-          "avif": "assets/optimized/logo-4018c7801239-748.avif"
-        }
-      ]
-    },
     "assets/hero.png": {
       "hash": "c191d37500cd",
       "width": 1938,
@@ -322,6 +248,80 @@
           "width": 1920,
           "webp": "assets/optimized/hero-c191d37500cd-1920.webp",
           "avif": "assets/optimized/hero-c191d37500cd-1920.avif"
+        }
+      ]
+    },
+    "assets/leaves.png": {
+      "hash": "e3a5d54e0639",
+      "width": 151,
+      "height": 134,
+      "bytes": 52110,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/leaves-e3a5d54e0639-128.webp",
+          "avif": "assets/optimized/leaves-e3a5d54e0639-128.avif"
+        },
+        {
+          "width": 151,
+          "webp": "assets/optimized/leaves-e3a5d54e0639-151.webp",
+          "avif": "assets/optimized/leaves-e3a5d54e0639-151.avif"
+        }
+      ]
+    },
+    "assets/Kirby.jpg": {
+      "hash": "632dee781030",
+      "width": 1500,
+      "height": 1920,
+      "bytes": 320799,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/kirby-632dee781030-128.webp",
+          "avif": "assets/optimized/kirby-632dee781030-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/kirby-632dee781030-256.webp",
+          "avif": "assets/optimized/kirby-632dee781030-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/kirby-632dee781030-480.webp",
+          "avif": "assets/optimized/kirby-632dee781030-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/kirby-632dee781030-768.webp",
+          "avif": "assets/optimized/kirby-632dee781030-768.avif"
+        }
+      ]
+    },
+    "assets/logo.png": {
+      "hash": "4018c7801239",
+      "width": 748,
+      "height": 328,
+      "bytes": 40583,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/logo-4018c7801239-128.webp",
+          "avif": "assets/optimized/logo-4018c7801239-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/logo-4018c7801239-256.webp",
+          "avif": "assets/optimized/logo-4018c7801239-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/logo-4018c7801239-480.webp",
+          "avif": "assets/optimized/logo-4018c7801239-480.avif"
+        },
+        {
+          "width": 748,
+          "webp": "assets/optimized/logo-4018c7801239-748.webp",
+          "avif": "assets/optimized/logo-4018c7801239-748.avif"
         }
       ]
     },
@@ -401,6 +401,16 @@
           "width": 768,
           "webp": "assets/optimized/partnerships-meeting-091e54d98dc2-768.webp",
           "avif": "assets/optimized/partnerships-meeting-091e54d98dc2-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/partnerships-meeting-091e54d98dc2-1280.webp",
+          "avif": "assets/optimized/partnerships-meeting-091e54d98dc2-1280.avif"
+        },
+        {
+          "width": 1672,
+          "webp": "assets/optimized/partnerships-meeting-091e54d98dc2-1672.webp",
+          "avif": "assets/optimized/partnerships-meeting-091e54d98dc2-1672.avif"
         }
       ]
     },
@@ -708,41 +718,117 @@
         }
       ]
     },
-    "assets/Pyrolysis Outputs Product Still Life.png": {
-      "hash": "d82bc3fad0d3",
-      "width": 1448,
-      "height": 1086,
-      "bytes": 1980323,
+    "assets/Richard Gunawardene.jpg": {
+      "hash": "8a54faf45d05",
+      "width": 1500,
+      "height": 1920,
+      "bytes": 330134,
       "variants": [
         {
           "width": 128,
-          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-128.webp",
-          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-128.avif"
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-128.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-128.avif"
         },
         {
           "width": 256,
-          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-256.webp",
-          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-256.avif"
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-256.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-256.avif"
         },
         {
           "width": 480,
-          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-480.webp",
-          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-480.avif"
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-480.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-480.avif"
         },
         {
           "width": 768,
-          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-768.webp",
-          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-768.avif"
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-768.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-768.avif"
         },
         {
           "width": 1280,
-          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-1280.webp",
-          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-1280.avif"
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-1280.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-1280.avif"
         },
         {
-          "width": 1448,
-          "webp": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-1448.webp",
-          "avif": "assets/optimized/pyrolysis-outputs-product-still-life-d82bc3fad0d3-1448.avif"
+          "width": 1500,
+          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-1500.webp",
+          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-1500.avif"
+        }
+      ]
+    },
+    "assets/products-conversation-banner.png": {
+      "hash": "4d5a0d8e3633",
+      "width": 2172,
+      "height": 724,
+      "bytes": 1839127,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/products-conversation-banner-4d5a0d8e3633-128.webp",
+          "avif": "assets/optimized/products-conversation-banner-4d5a0d8e3633-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/products-conversation-banner-4d5a0d8e3633-256.webp",
+          "avif": "assets/optimized/products-conversation-banner-4d5a0d8e3633-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/products-conversation-banner-4d5a0d8e3633-480.webp",
+          "avif": "assets/optimized/products-conversation-banner-4d5a0d8e3633-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/products-conversation-banner-4d5a0d8e3633-768.webp",
+          "avif": "assets/optimized/products-conversation-banner-4d5a0d8e3633-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.webp",
+          "avif": "assets/optimized/products-conversation-banner-4d5a0d8e3633-1280.avif"
+        },
+        {
+          "width": 1920,
+          "webp": "assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.webp",
+          "avif": "assets/optimized/products-conversation-banner-4d5a0d8e3633-1920.avif"
+        }
+      ]
+    },
+    "assets/Sri Lankan partners discuss recovered materials.png": {
+      "hash": "97a03bcf31c9",
+      "width": 2172,
+      "height": 724,
+      "bytes": 2095028,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.webp",
+          "avif": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.webp",
+          "avif": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.webp",
+          "avif": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.webp",
+          "avif": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.webp",
+          "avif": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1280.avif"
+        },
+        {
+          "width": 1920,
+          "webp": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.webp",
+          "avif": "assets/optimized/sri-lankan-partners-discuss-recovered-materials-97a03bcf31c9-1920.avif"
         }
       ]
     },
@@ -781,44 +867,6 @@
           "width": 1920,
           "webp": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-1920.webp",
           "avif": "assets/optimized/sunlit-charcoal-office-phone-still-life-441bafe5551e-1920.avif"
-        }
-      ]
-    },
-    "assets/Richard Gunawardene.jpg": {
-      "hash": "8a54faf45d05",
-      "width": 1500,
-      "height": 1920,
-      "bytes": 330134,
-      "variants": [
-        {
-          "width": 128,
-          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-128.webp",
-          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-128.avif"
-        },
-        {
-          "width": 256,
-          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-256.webp",
-          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-256.avif"
-        },
-        {
-          "width": 480,
-          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-480.webp",
-          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-480.avif"
-        },
-        {
-          "width": 768,
-          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-768.webp",
-          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-768.avif"
-        },
-        {
-          "width": 1280,
-          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-1280.webp",
-          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-1280.avif"
-        },
-        {
-          "width": 1500,
-          "webp": "assets/optimized/richard-gunawardene-8a54faf45d05-1500.webp",
-          "avif": "assets/optimized/richard-gunawardene-8a54faf45d05-1500.avif"
         }
       ]
     },
@@ -1123,6 +1171,44 @@
           "width": 1672,
           "webp": "assets/optimized/technology-6ed75b85792a-1672.webp",
           "avif": "assets/optimized/technology-6ed75b85792a-1672.avif"
+        }
+      ]
+    },
+    "assets/Sri Lankan Resource Recovery Partnership.png": {
+      "hash": "d235df879dd4",
+      "width": 2172,
+      "height": 724,
+      "bytes": 2066472,
+      "variants": [
+        {
+          "width": 128,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-128.avif"
+        },
+        {
+          "width": 256,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-256.avif"
+        },
+        {
+          "width": 480,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-480.avif"
+        },
+        {
+          "width": 768,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-768.avif"
+        },
+        {
+          "width": 1280,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1280.avif"
+        },
+        {
+          "width": 1920,
+          "webp": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.webp",
+          "avif": "assets/optimized/sri-lankan-resource-recovery-partnership-d235df879dd4-1920.avif"
         }
       ]
     }

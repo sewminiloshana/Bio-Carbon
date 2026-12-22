@@ -4,14 +4,14 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const phase = process.argv[2] || 'after';
-const widths = [320, 360, 375, 390, 414, 430, 768, 1024, 1440, 1920];
+const widths = process.env.QA_INTERACTIONS_ONLY ? [] : process.env.QA_WIDTHS ? process.env.QA_WIDTHS.split(',').map(Number) : [320, 360, 375, 390, 414, 430, 768, 1024, 1440, 1920];
 const routes = ['/', '/about/', '/technology/', '/products/', '/projects/', '/partnerships/', '/contact/', '/privacy/', '/404.html'];
 const origin = process.env.QA_ORIGIN || 'http://localhost:4173';
-const out = path.join(__dirname, 'responsive', phase);
+const out = process.env.QA_OUTPUT || path.join(__dirname, 'responsive', phase);
 fs.mkdirSync(out, { recursive: true });
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 (async () => {
- const targets = await (await fetch('http://127.0.0.1:9225/json')).json();
+ const targets = await (await fetch('http://127.0.0.1:'+(process.env.CDP_PORT||9225)+'/json')).json();
  const target = targets.find(t => t.type === 'page' && (t.url === 'about:blank' || t.url.startsWith(origin)));
  if (!target) throw Error('No responsive test tab available');
  const ws = new WebSocket(target.webSocketDebuggerUrl);
@@ -47,7 +47,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
   listeners.delete('Page.loadEventFired');
   await evaluate(`(async()=>{await document.fonts.ready;document.querySelectorAll('img[loading=lazy]').forEach(i=>i.loading='eager');await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));document.querySelectorAll('video').forEach(v=>v.pause());await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))})()`);
  };
- await send('Page.enable'); await send('Runtime.enable');
+ await send('Page.enable'); await send('Page.bringToFront'); await send('Runtime.enable');
  await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
  if (phase==='preview') {
   await send('Emulation.setDeviceMetricsOverride',{width:1440,height:1080,deviceScaleFactor:1,mobile:false});
@@ -100,7 +100,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
   }
   console.log(phase + ': checked all 9 pages at ' + width + 'px');
  }
- const functionality = {};
+ const functionality = {},interactionDetails={};
  await load('/products/');
  functionality.productTabs = await evaluate(`(()=>{const tabs=[...document.querySelectorAll('.resource-tabs a')];return tabs.length===3&&tabs.every(t=>{t.click();return t.getAttribute('aria-selected')==='true'&&!document.getElementById(t.getAttribute('aria-controls')).hidden})})()`);
  await load('/');
@@ -113,7 +113,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
   await send('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});
   await load('/');
-  await evaluate(`document.querySelector('.process-marker').focus()`);
+  await evaluate(`(async()=>{const root=document.querySelector('#circular-process');root.scrollIntoView({block:'center',behavior:'instant'});await Promise.race([root.circularProcess.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('Process media did not become ready')),15000))]);document.querySelector('.process-marker').focus();await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))})()`);
   await send('Input.dispatchKeyEvent',{type:'keyDown',key:'End',code:'End',windowsVirtualKeyCode:35});
   await send('Input.dispatchKeyEvent',{type:'keyUp',key:'End',code:'End',windowsVirtualKeyCode:35});
   functionality.keyboardProcess=await evaluate(`document.querySelector('#circular-process').dataset.stage===String(document.querySelectorAll('.process-chapters button').length)`);
@@ -125,14 +125,19 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
   await send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
   await delay(50);
   functionality.nativeTouchProcess=await evaluate(`Number(document.querySelector('#circular-process').dataset.progress)>.15&&Number(document.querySelector('#circular-process').dataset.progress)<.4`);
-  const menuPoint=await evaluate(`(()=>{scrollTo({top:0,behavior:'instant'});const r=document.querySelector('.menu').getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()`);
+  // Start an unrelated tap after the preceding captured drag has fully ended.
+  await delay(600);
+  const menuPoint=await evaluate(`(async()=>{scrollTo({top:0,behavior:'instant'});await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));const r=document.querySelector('.menu').getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()`);
+  interactionDetails.beforeTouchMenu=await evaluate(`({point:${JSON.stringify(menuPoint)},hit:document.elementFromPoint(${menuPoint.x},${menuPoint.y})?.outerHTML.slice(0,350),scrollY,expanded:document.querySelector('.menu').getAttribute('aria-expanded'),focused:document.activeElement?.className,viewport:{width:innerWidth,height:innerHeight,visualWidth:visualViewport.width,visualHeight:visualViewport.height}})`);
   await send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{...menuPoint,id:1}]});
   await send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
-  await delay(250);
+  await delay(450);
   functionality.nativeTouchMenu=await evaluate(`document.querySelector('.menu').getAttribute('aria-expanded')==='true'&&!document.querySelector('#navigation').inert`);
+  interactionDetails.afterTouchMenu=await evaluate(`({expanded:document.querySelector('.menu').getAttribute('aria-expanded'),inert:document.querySelector('#navigation').inert,scrollY})`);
   await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
   await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
   functionality.nativeTouchMenu=functionality.nativeTouchMenu&&await evaluate(`document.querySelector('.menu').getAttribute('aria-expanded')==='false'&&document.querySelector('#navigation').inert`);
+  interactionDetails.afterEscape=await evaluate(`({expanded:document.querySelector('.menu').getAttribute('aria-expanded'),inert:document.querySelector('#navigation').inert,scrollY})`);
   await send('Emulation.setDeviceMetricsOverride',{width:768,height:360,deviceScaleFactor:1,mobile:true});
   await load('/projects/');
   functionality.landscapeMenu=await evaluate(`(()=>{document.querySelector('.menu').click();const n=document.querySelector('#navigation'),r=n.getBoundingClientRect();return r.bottom<=innerHeight&&n.scrollHeight>=n.clientHeight&&getComputedStyle(n).overflowY==='auto'})()`);
@@ -154,8 +159,8 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
  }
  const baselinePath=path.join(__dirname,'responsive','before','results.json');
  const baseline=phase==='after'&&fs.existsSync(baselinePath)?JSON.parse(fs.readFileSync(baselinePath,'utf8')):null;
- const desktopComparison=baseline?results.filter(r=>r.width>=1440).map(r=>({route:r.route,width:r.width,changedSections:r.sectionGeometry.filter((s,i)=>JSON.stringify(s)!==JSON.stringify(baseline.results.find(b=>b.route===r.route&&b.width===r.width).sectionGeometry[i])).map(s=>s.element)})):[];
- const report = { phase, origin, widths, results, functionality, runtimeErrors,desktopComparison };
+ const desktopComparison=baseline?results.filter(r=>r.width>=1440).map(r=>{const previous=baseline.results.find(b=>b.route===r.route&&b.width===r.width);return {route:r.route,width:r.width,referenceAvailable:!!previous,changedSections:previous?r.sectionGeometry.filter((s,i)=>JSON.stringify(s)!==JSON.stringify(previous.sectionGeometry[i])).map(s=>s.element):[]};}):[];
+ const report = { phase, origin, widths, results, functionality, interactionDetails,runtimeErrors,desktopComparison };
  fs.writeFileSync(path.join(out,'results.json'), JSON.stringify(report,null,2));
  const features=['Recover resources','Create industrial value','Develop local partnerships'];
  const issues = results.filter(r=>r.documentWidth>r.width+1||r.overflow.length||r.headerOverlap||r.brokenImages.length||r.clippedText.length||r.h1Count!==1||r.navigation&&(!r.navigation.open||!r.navigation.links||!r.navigation.escape)||phase==='after'&&(r.width<=1024&&r.smallTargets.length||r.width<=768&&(r.smallText.length||r.smallBody.length)||r.route==='/'&&JSON.stringify(r.featureHeadings)!==JSON.stringify(features)));
