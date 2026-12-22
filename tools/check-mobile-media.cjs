@@ -1,4 +1,4 @@
-// High-density mobile image selection and actual decoded video playback.
+// High-density images and paused video frames driven only by circle dragging.
 const fs=require('node:fs'),path=require('node:path');
 const puppeteer=require(path.join(process.env.TEMP,'bcf-performance-tools/node_modules/puppeteer-core'));
 const out=path.join(__dirname,'../checks/mobile-media');fs.mkdirSync(out,{recursive:true});
@@ -10,8 +10,17 @@ async function phone(browser,connection={saveData:false,effectiveType:'3g',downl
  await page.evaluateOnNewDocument(value=>{const connection=new EventTarget();Object.assign(connection,value);Object.defineProperty(navigator,'connection',{value:connection,configurable:true});},connection);
  await page.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);return page;
 }
-async function videoState(page){return page.$eval('#circular-process',root=>{const video=root.circularProcess.video;return {time:video.currentTime,paused:video.paused,frames:video.getVideoPlaybackQuality?.().totalVideoFrames||video.webkitDecodedFrameCount||0,ready:video.readyState,quality:video.dataset.quality,progress:Number(root.dataset.progress),status:root.querySelector('.process-video-status').textContent,src:video.currentSrc,buffered:video.buffered.length?video.buffered.end(video.buffered.length-1):0,duration:video.duration};});}
-async function moving(page,seconds=.4){const before=await videoState(page);await page.waitForFunction(({time,frames,seconds})=>{const v=document.querySelector('#circular-process video');return !v.paused&&v.currentTime>time+seconds&&(v.getVideoPlaybackQuality?.().totalVideoFrames||v.webkitDecodedFrameCount||0)>frames+2;},{timeout:45000},{time:before.time,frames:before.frames,seconds});return {before,after:await videoState(page)};}
+async function videoState(page){return page.$eval('#circular-process',root=>{const video=root.circularProcess.video;return {time:video.currentTime,paused:video.paused,seeking:video.seeking,frames:video.getVideoPlaybackQuality?.().totalVideoFrames||video.webkitDecodedFrameCount||0,ready:video.readyState,quality:video.dataset.quality,progress:Number(root.dataset.progress),timeline:root.querySelector('.process-time').textContent,src:video.currentSrc,buffered:video.buffered.length?video.buffered.end(video.buffered.length-1):0,duration:video.duration};});}
+async function dragTo(page,progress){
+ await page.$eval('.process-orbit',e=>e.scrollIntoView({block:'center',behavior:'instant'}));
+ const client=await page.createCDPSession(),ring=await page.$eval('.process-orbit',e=>{const r=e.getBoundingClientRect(),m=e.querySelector('.process-marker').getBoundingClientRect();return {x:m.x+m.width/2,y:m.y+m.height/2,cx:r.x+r.width/2,cy:r.y+r.height/2,radius:r.width*.433333,progress:Number(e.closest('section').dataset.progress)};});
+ await client.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:ring.x,y:ring.y,id:1}]});
+ for(let i=1;i<=10;i++){const p=ring.progress+(progress-ring.progress)*i/10,angle=(-90+p*360)*Math.PI/180;await client.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:ring.cx+ring.radius*Math.cos(angle),y:ring.cy+ring.radius*Math.sin(angle),id:1}]});await delay(35);}
+ await client.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await client.detach();
+ await page.waitForFunction(progress=>{const v=document.querySelector('#circular-process video');return v.readyState>=2&&!v.seeking&&v.paused&&Math.abs(v.currentTime-v.duration*progress)<.15&&(v.getVideoPlaybackQuality?.().totalVideoFrames||v.webkitDecodedFrameCount||0)>0;},{timeout:60000},progress);
+ return videoState(page);
+}
+async function holds(page,name){const before=await videoState(page);await delay(800);const after=await videoState(page);check(after.paused&&Math.abs(after.time-before.time)<.025&&after.progress===before.progress,name,{before,after});}
 (async()=>{
  const browser=await puppeteer.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--disable-gpu','--no-first-run'],userDataDir:path.join(process.env.TEMP,'bcf-mobile-media-qa')});
  try{
@@ -34,21 +43,16 @@ async function moving(page,seconds=.4){const before=await videoState(page);await
    check(!quality.undersized.length&&!quality.compact&&!quality.overflow,'Sharp 3x images on ordinary mobile 3G: /'+route,quality);
    if(!route)check(/-1920\./.test(quality.hero),'High-density mobile hero uses the detailed source',quality.hero);
   }
-  await page.goto(origin,{waitUntil:'load'});await page.$eval('.process-orbit',e=>e.scrollIntoView({block:'center',behavior:'instant'}));await page.tap('.process-play-toggle');
-  const started=await moving(page);check(started.after.frames>started.before.frames&&started.after.time>started.before.time,'Play button advances real decoded video frames',started);
-  await page.tap('.process-play-toggle');const paused=await videoState(page);await delay(650);const still=await videoState(page);check(still.paused&&Math.abs(still.time-paused.time)<.08,'Pause button stops the video',{paused,still});
-  const client=await page.createCDPSession();const ring=await page.$eval('.process-orbit',e=>{const r=e.getBoundingClientRect(),m=e.querySelector('.process-marker').getBoundingClientRect(),p=Number(e.closest('section').dataset.progress);return {x:m.x+m.width/2,y:m.y+m.height/2,cx:r.x+r.width/2,cy:r.y+r.height/2,radius:r.width*.433333,progress:p};});
-  await client.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:ring.x,y:ring.y,id:1}]});
-  for(let i=1;i<=8;i++){const progress=ring.progress+(.3-ring.progress)*i/8,angle=(-90+progress*360)*Math.PI/180;await client.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:ring.cx+ring.radius*Math.cos(angle),y:ring.cy+ring.radius*Math.sin(angle),id:1}]});await delay(30);}
-  await client.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});const dragged=await moving(page);check(dragged.after.progress>.27&&dragged.after.progress<.4&&!dragged.after.paused,'Touch drag seeks and continues playing real frames',dragged);
-  await page.tap('.process-play-toggle');await page.$eval('.process-orbit',e=>{const v=e.querySelector('video');window.originalPlay=v.play;v.play=()=>Promise.reject(new DOMException('Gesture required','NotAllowedError'));});
-  await page.tap('.process-play-toggle');await page.waitForFunction(()=>document.querySelector('.process-video-status').textContent.includes('Tap Play'));check((await videoState(page)).paused,'Blocked mobile playback offers a Play retry');
-  await page.$eval('.process-orbit video',v=>v.play=window.originalPlay);await page.tap('.process-play-toggle');const retried=await moving(page);check(!retried.after.paused,'A direct tap retries blocked playback successfully',retried);
-  await page.tap('.process-play-toggle');await page.screenshot({path:path.join(out,'mobile-process.png')});
-  // A user gesture must start playback even if a lazy observer never fires.
-  const manual=await phone(browser);await manual.evaluateOnNewDocument(()=>{window.IntersectionObserver=class{observe(){}unobserve(){}disconnect(){}};});await manual.goto(origin,{waitUntil:'load'});await manual.$eval('.process-orbit',e=>e.scrollIntoView({block:'center',behavior:'instant'}));await manual.tap('.process-play-toggle');const forced=await moving(manual);check(forced.after.frames>2,'Play starts even when lazy-loading observers do not fire',forced);await manual.close();
+  await page.goto(origin,{waitUntil:'load'});
+  check(await page.evaluate(()=>!document.querySelector('.process-play-toggle')&&!document.querySelector('#circular-process video').autoplay&&!document.querySelector('#circular-process video').controls),'Original drag-only UI has no Play control or autoplay');
+  const forward=await dragTo(page,.3);check(Math.abs(forward.progress-.3)<.01&&forward.paused,'Touch drag decodes the matching paused frame',forward);check(forward.quality==='480','Normal mobile dragging uses the sharpest available video source',forward);await holds(page,'Video and circle stay still after release');
+  const reverse=await dragTo(page,.1);check(reverse.frames>forward.frames&&reverse.time<forward.time&&reverse.paused,'Reverse dragging decodes earlier frames',reverse);await holds(page,'Reversed frame stays still after release');
+  const format=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0');check(reverse.timeline===format(reverse.progress*reverse.duration)+' / '+format(reverse.duration),'Circle and timeline describe the same selected frame',reverse);
+  await page.screenshot({path:path.join(out,'mobile-process.png')});
+  const manual=await phone(browser);await manual.evaluateOnNewDocument(()=>{window.IntersectionObserver=class{observe(){}unobserve(){}disconnect(){}};});await manual.goto(origin,{waitUntil:'load'});const forced=await dragTo(manual,.2);check(forced.paused&&forced.frames>0,'First drag loads and seeks even when lazy observers do not fire',forced);await manual.close();
+  const ios=await phone(browser);await ios.evaluateOnNewDocument(()=>Object.defineProperty(navigator,'userAgent',{value:'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile Safari/604.1',configurable:true}));await ios.goto(origin,{waitUntil:'load'});const primed=await dragTo(ios,.25);check(primed.paused&&primed.frames>0,'iOS decoder preparation ends on the requested paused frame',primed);await holds(ios,'iOS preparation never continues playing after release');await ios.close();
   const slow=await phone(browser,{saveData:true,effectiveType:'2g',downlink:.28});const network=await slow.createCDPSession();await network.send('Network.enable');await network.send('Network.setCacheDisabled',{cacheDisabled:true});await network.send('Network.emulateNetworkConditions',{offline:false,latency:200,downloadThroughput:35*1024,uploadThroughput:15*1024});
-  await slow.goto(origin,{waitUntil:'domcontentloaded',timeout:60000});await slow.waitForSelector('.process-play-toggle');await slow.$eval('.process-orbit',e=>e.scrollIntoView({block:'center',behavior:'instant'}));await slow.tap('.process-play-toggle');const streamed=await moving(slow,1);check(streamed.after.quality==='240'&&!streamed.after.paused&&streamed.after.buffered<streamed.after.duration-1,'Throttled 2G streams the light video before full download',streamed);await slow.close();
+  await slow.goto(origin,{waitUntil:'domcontentloaded',timeout:60000});await slow.waitForSelector('.process-marker');const selected=await dragTo(slow,.18);check(selected.quality==='240'&&selected.paused,'Throttled 2G drag loads a matching lightweight frame',selected);await holds(slow,'Slow-network release does not start playback');await slow.close();
   check(!errors.length,'No mobile script errors',errors);
  }finally{await browser.close();fs.writeFileSync(path.join(out,'results.json'),JSON.stringify({results,failures},null,2));}
  console.log(JSON.stringify({checks:results.length,failures},null,2));if(failures.length)process.exitCode=1;

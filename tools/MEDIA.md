@@ -34,18 +34,21 @@ content and calls to action remain usable while imagery is loading.
 When connection information improves, native image srcsets are restored so the
 browser can load a sharper rendition. Explicit Save-Data keeps compact images.
 
-The homepage process video has a direct Play/Pause button for mobile playback.
-Dragging the marker seeks and continues playing; native frame callbacks keep the
-ring in sync without pausing the video on every update. Seeks are coalesced while
-another seek is pending. The button can attach the video immediately even if a
-lazy observer has not fired, and blocked playback has a visible direct-tap retry.
+The homepage process video is controlled only by the original draggable marker,
+stage links and keyboard. It has no Play button and never continues playing after
+a drag. The marker, selected frame and timestamp use the same progress value.
+Requests are coalesced while a previous seek is pending, and metadata/data/seek
+events retry the latest requested frame. A first touch attaches media immediately
+even when the lazy observer has not fired. iOS prepares its decoder within that
+gesture, immediately pauses, and reapplies the selected frame.
 
 The `seek-v2` MP4 renditions contain no audio, use fast-start metadata and keyframes
 every half second, and are published at new immutable URLs. The homepage has 240p,
 360p, and 480p versions; the 240p version is selected for Save-Data/2G. Playback
 streams with byte ranges and does not need to download the complete video first.
-Run `node tools/check-mobile-media.cjs` to check 3x mobile imagery, decoded frames
-after Play and drag, Pause/retry, observer fallback, and throttled 2G playback.
+Run `node tools/check-mobile-media.cjs` to check 3x imagery, decoded paused frames
+after forward/reverse touch dragging, timestamp alignment, release-to-hold,
+observer fallback, iOS decoder preparation and throttled 2G frame seeking.
 
 Images are sized by their role, not by a filename shared between unrelated
 layouts. The cause photo, circular technology thumbnails, and Technology process

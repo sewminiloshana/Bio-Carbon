@@ -33,9 +33,14 @@ const normalize=html=>html.replace(/\r\n/g,'\n').trim();
   await page.setViewport({width:390,height:844,deviceScaleFactor:1,isMobile:true,hasTouch:true});await page.goto(origin,{waitUntil:'load'});await page.tap('.menu');
   check(await page.$eval('.menu',button=>button.getAttribute('aria-expanded')==='true'),'Live mobile menu opens with touch');
   await page.keyboard.press('Escape');check(await page.$eval('#navigation',nav=>nav.inert),'Live mobile menu closes with Escape');
-  await page.$eval('.process-orbit',orbit=>orbit.scrollIntoView({block:'center',behavior:'instant'}));await page.tap('.process-play-toggle');
-  await page.waitForFunction(()=>{const video=document.querySelector('#circular-process video');return !video.paused&&video.currentTime>.4&&(video.getVideoPlaybackQuality?.().totalVideoFrames||0)>3;},{timeout:45000});
-  check(true,'Live mobile Play advances real decoded frames');await page.tap('.process-play-toggle');check(await page.$eval('#circular-process video',video=>video.paused),'Live mobile Pause stops playback');
+  await page.$eval('.process-orbit',orbit=>orbit.scrollIntoView({block:'center',behavior:'instant'}));
+  check(await page.evaluate(()=>!document.querySelector('.process-play-toggle')),'Live process retains the original drag-only controls');
+  const cdp=await page.createCDPSession(),ring=await page.$eval('.process-orbit',e=>{const r=e.getBoundingClientRect(),m=e.querySelector('.process-marker').getBoundingClientRect();return {x:m.x+m.width/2,y:m.y+m.height/2,cx:r.x+r.width/2,cy:r.y+r.height/2,radius:r.width*.433333};});
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:ring.x,y:ring.y,id:1}]});
+  for(let i=1;i<=10;i++){const angle=(-90+i*9)*Math.PI/180;await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:ring.cx+ring.radius*Math.cos(angle),y:ring.cy+ring.radius*Math.sin(angle),id:1}]});await new Promise(r=>setTimeout(r,30));}
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  await page.waitForFunction(()=>{const v=document.querySelector('#circular-process video');return v.paused&&!v.seeking&&Math.abs(v.currentTime-v.duration*.25)<.15&&(v.getVideoPlaybackQuality?.().totalVideoFrames||0)>0;},{timeout:45000});
+  check(true,'Live touch drag decodes the selected paused frame');const selected=await page.$eval('#circular-process video',v=>v.currentTime);await new Promise(r=>setTimeout(r,800));check(await page.$eval('#circular-process video',(v,time)=>v.paused&&Math.abs(v.currentTime-time)<.025,selected),'Live video stays on the selected frame after release');
   check(!errors.length,'No live page script errors',errors);
  }finally{await browser.close();}
  fs.writeFileSync(path.join(__dirname,'production-results.json'),JSON.stringify({origin,results,failures},null,2));

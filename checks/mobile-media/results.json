@@ -147,185 +147,252 @@
       }
     },
     {
-      "name": "Play button advances real decoded video frames",
-      "passed": true,
-      "detail": {
-        "before": {
-          "time": 0.1111,
-          "paused": false,
-          "frames": 7,
-          "ready": 4,
-          "quality": "360",
-          "progress": 0.0014233502538071065,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
-          "buffered": 49.25,
-          "duration": 49.25
-        },
-        "after": {
-          "time": 0.5203,
-          "paused": false,
-          "frames": 17,
-          "ready": 4,
-          "quality": "360",
-          "progress": 0.01009746192893401,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
-          "buffered": 49.25,
-          "duration": 49.25
-        }
-      }
-    },
-    {
-      "name": "Pause button stops the video",
-      "passed": true,
-      "detail": {
-        "paused": {
-          "time": 0.5663,
-          "paused": true,
-          "frames": 18,
-          "ready": 4,
-          "quality": "360",
-          "progress": 0.011132994923857869,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
-          "buffered": 49.25,
-          "duration": 49.25
-        },
-        "still": {
-          "time": 0.5663,
-          "paused": true,
-          "frames": 18,
-          "ready": 4,
-          "quality": "360",
-          "progress": 0.011132994923857869,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
-          "buffered": 49.25,
-          "duration": 49.25
-        }
-      }
-    },
-    {
-      "name": "Touch drag seeks and continues playing real frames",
-      "passed": true,
-      "detail": {
-        "before": {
-          "time": 14.7792,
-          "paused": false,
-          "frames": 104,
-          "ready": 4,
-          "quality": "360",
-          "progress": 0.30000943387695744,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
-          "buffered": 49.25,
-          "duration": 49.25
-        },
-        "after": {
-          "time": 15.1959,
-          "paused": false,
-          "frames": 114,
-          "ready": 4,
-          "quality": "360",
-          "progress": 0.3081015228426396,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
-          "buffered": 49.25,
-          "duration": 49.25
-        }
-      }
-    },
-    {
-      "name": "Blocked mobile playback offers a Play retry",
+      "name": "Original drag-only UI has no Play control or autoplay",
       "passed": true
     },
     {
-      "name": "A direct tap retries blocked playback successfully",
+      "name": "Touch drag decodes the matching paused frame",
+      "passed": true,
+      "detail": {
+        "time": 14.775,
+        "paused": true,
+        "seeking": false,
+        "frames": 125,
+        "ready": 4,
+        "quality": "480",
+        "progress": 0.3000000037263689,
+        "timeline": "00:14 / 00:49",
+        "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+        "buffered": 49.25,
+        "duration": 49.25
+      }
+    },
+    {
+      "name": "Normal mobile dragging uses the sharpest available video source",
+      "passed": true,
+      "detail": {
+        "time": 14.775,
+        "paused": true,
+        "seeking": false,
+        "frames": 125,
+        "ready": 4,
+        "quality": "480",
+        "progress": 0.3000000037263689,
+        "timeline": "00:14 / 00:49",
+        "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+        "buffered": 49.25,
+        "duration": 49.25
+      }
+    },
+    {
+      "name": "Video and circle stay still after release",
       "passed": true,
       "detail": {
         "before": {
-          "time": 15.2686,
-          "paused": false,
-          "frames": 116,
+          "time": 14.775,
+          "paused": true,
+          "seeking": false,
+          "frames": 125,
           "ready": 4,
-          "quality": "360",
-          "progress": 0.30878578680203045,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "quality": "480",
+          "progress": 0.3000000037263689,
+          "timeline": "00:14 / 00:49",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
           "buffered": 49.25,
           "duration": 49.25
         },
         "after": {
-          "time": 15.6783,
-          "paused": false,
-          "frames": 126,
+          "time": 14.775,
+          "paused": true,
+          "seeking": false,
+          "frames": 125,
           "ready": 4,
-          "quality": "360",
-          "progress": 0.3179553299492386,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "quality": "480",
+          "progress": 0.3000000037263689,
+          "timeline": "00:14 / 00:49",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
           "buffered": 49.25,
           "duration": 49.25
         }
       }
     },
     {
-      "name": "Play starts even when lazy-loading observers do not fire",
+      "name": "Reverse dragging decodes earlier frames",
+      "passed": true,
+      "detail": {
+        "time": 4.924997,
+        "paused": true,
+        "seeking": false,
+        "frames": 246,
+        "ready": 4,
+        "quality": "480",
+        "progress": 0.09999995421171048,
+        "timeline": "00:04 / 00:49",
+        "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+        "buffered": 49.25,
+        "duration": 49.25
+      }
+    },
+    {
+      "name": "Reversed frame stays still after release",
       "passed": true,
       "detail": {
         "before": {
-          "time": 0,
-          "paused": false,
-          "frames": 0,
-          "ready": 0,
-          "quality": "360",
-          "progress": 0,
-          "status": "Loading video…",
-          "src": "",
-          "buffered": 0,
-          "duration": null
+          "time": 4.924997,
+          "paused": true,
+          "seeking": false,
+          "frames": 246,
+          "ready": 4,
+          "quality": "480",
+          "progress": 0.09999995421171048,
+          "timeline": "00:04 / 00:49",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
         },
         "after": {
-          "time": 0.4156,
-          "paused": false,
-          "frames": 14,
+          "time": 4.924997,
+          "paused": true,
+          "seeking": false,
+          "frames": 246,
           "ready": 4,
-          "quality": "360",
-          "progress": 0.008335025380710659,
-          "status": "",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-360.mp4",
+          "quality": "480",
+          "progress": 0.09999995421171048,
+          "timeline": "00:04 / 00:49",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
           "buffered": 49.25,
           "duration": 49.25
         }
       }
     },
     {
-      "name": "Throttled 2G streams the light video before full download",
+      "name": "Circle and timeline describe the same selected frame",
+      "passed": true,
+      "detail": {
+        "time": 4.924997,
+        "paused": true,
+        "seeking": false,
+        "frames": 246,
+        "ready": 4,
+        "quality": "480",
+        "progress": 0.09999995421171048,
+        "timeline": "00:04 / 00:49",
+        "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+        "buffered": 49.25,
+        "duration": 49.25
+      }
+    },
+    {
+      "name": "First drag loads and seeks even when lazy observers do not fire",
+      "passed": true,
+      "detail": {
+        "time": 9.849999,
+        "paused": true,
+        "seeking": false,
+        "frames": 135,
+        "ready": 4,
+        "quality": "480",
+        "progress": 0.1999999962736311,
+        "timeline": "00:09 / 00:49",
+        "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+        "buffered": 49.25,
+        "duration": 49.25
+      }
+    },
+    {
+      "name": "iOS decoder preparation ends on the requested paused frame",
+      "passed": true,
+      "detail": {
+        "time": 12.3125,
+        "paused": true,
+        "seeking": false,
+        "frames": 104,
+        "ready": 4,
+        "quality": "480",
+        "progress": 0.25,
+        "timeline": "00:12 / 00:49",
+        "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+        "buffered": 49.25,
+        "duration": 49.25
+      }
+    },
+    {
+      "name": "iOS preparation never continues playing after release",
       "passed": true,
       "detail": {
         "before": {
-          "time": 0,
-          "paused": false,
-          "frames": 0,
-          "ready": 0,
-          "quality": "240",
-          "progress": 0,
-          "status": "Loading video…",
-          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-240.mp4",
-          "buffered": 0,
-          "duration": null
+          "time": 12.3125,
+          "paused": true,
+          "seeking": false,
+          "frames": 104,
+          "ready": 4,
+          "quality": "480",
+          "progress": 0.25,
+          "timeline": "00:12 / 00:49",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
         },
         "after": {
-          "time": 1.019,
-          "paused": false,
-          "frames": 30,
+          "time": 12.3125,
+          "paused": true,
+          "seeking": false,
+          "frames": 104,
+          "ready": 4,
+          "quality": "480",
+          "progress": 0.25,
+          "timeline": "00:12 / 00:49",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-480.mp4",
+          "buffered": 49.25,
+          "duration": 49.25
+        }
+      }
+    },
+    {
+      "name": "Throttled 2G drag loads a matching lightweight frame",
+      "passed": true,
+      "detail": {
+        "time": 8.864999,
+        "paused": true,
+        "seeking": false,
+        "frames": 12,
+        "ready": 3,
+        "quality": "240",
+        "progress": 0.1799999963776069,
+        "timeline": "00:08 / 00:49",
+        "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-240.mp4",
+        "buffered": 10.552,
+        "duration": 49.25
+      }
+    },
+    {
+      "name": "Slow-network release does not start playback",
+      "passed": true,
+      "detail": {
+        "before": {
+          "time": 8.864999,
+          "paused": true,
+          "seeking": false,
+          "frames": 12,
           "ready": 3,
           "quality": "240",
-          "progress": 0.020245685279187818,
-          "status": "",
+          "progress": 0.1799999963776069,
+          "timeline": "00:08 / 00:49",
           "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-240.mp4",
-          "buffered": 3.346,
+          "buffered": 10.552,
+          "duration": 49.25
+        },
+        "after": {
+          "time": 8.864999,
+          "paused": true,
+          "seeking": false,
+          "frames": 12,
+          "ready": 3,
+          "quality": "240",
+          "progress": 0.1799999963776069,
+          "timeline": "00:08 / 00:49",
+          "src": "http://127.0.0.1:4174/assets/optimized/create-a-single-15-second-premium-indust-911416c30638-seek-v2-240.mp4",
+          "buffered": 11.514,
           "duration": 49.25
         }
       }

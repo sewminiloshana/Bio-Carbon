@@ -14,17 +14,18 @@ full-detail original on dense screens. The 151px privacy leaf image is replaced
 by `assets/privacy-leaves.png` (1536 × 1024), prepared with the built-in imagegen
 tool from the original photograph. Other original photos are retained.
 
-The homepage video has Play/Pause, resumes from a touch-drag position, and can
-start without waiting for a lazy observer. User input calls play synchronously.
-Frame callbacks update the ring without repeatedly pausing playback. Failed or
-blocked playback gives a visible retry; the current seek waits for any earlier
-seek to complete. Silent fast-start MP4 variants use half-second keyframes and
-include a 240p option for slow links.
+The homepage video uses the original drag-only circle and timeline, without
+Play/Pause controls or continuous playback. Dragging seeks to a matching frame;
+releasing holds that frame. A touch can attach media before a lazy observer fires,
+and later media events reapply the latest request. iOS decoder preparation is
+limited to the user gesture and immediately returns to a paused selected frame.
+Silent fast-start MP4 variants use half-second keyframes and include a 240p option
+for slow links. No new image generation is part of this interaction correction.
 
 `tools/check-mobile-media.cjs` tests ordinary 3G on a 3x phone display, image
-pixel coverage, actual decoded frames after Play and touch dragging, Pause,
-blocked-play retry, an observer that never fires, and 2G streaming before the
-whole file is downloaded. Results are in `results.json`. This uses Chromium
+pixel coverage, real decoded paused frames after forward/reverse dragging,
+circle/timestamp alignment, holding after release, an observer that never fires,
+iOS decoder preparation, and 2G seeking. Results are in `results.json`. This uses Chromium
 mobile emulation; it is not a claim of physical-device Safari verification.
 
 Relevant platform documentation:
